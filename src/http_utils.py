@@ -7,11 +7,14 @@ parameters and headers.
 """
 import hashlib
 import json
+import logging
 import time
 from pathlib import Path
 
 import requests
 
+log = logging.getLogger("http")
+MAX_RETRY_AFTER = 60
 RETRY_STATUSES = {429, 500, 502, 503, 504}
 DEFAULT_TIMEOUT = 45
 
@@ -54,9 +57,12 @@ def get_json(url, params=None, headers=None, session=None, retries=3, backoff=1.
                 raise last
             retry_after = resp.headers.get("Retry-After") if hasattr(resp, "headers") else None
             if retry_after and str(retry_after).isdigit() and attempt < retries:
-                sleep(min(float(retry_after), 120.0))
+                wait = min(float(retry_after), MAX_RETRY_AFTER)
+                log.warning("HTTP %s from %s; Retry-After %ss (waiting %ss)", resp.status_code, url, retry_after, wait)
+                sleep(wait)
                 continue
         if attempt < retries:
+            log.warning("retry %d/%d for %s after %s", attempt + 1, retries, url, last.kind)
             sleep(backoff * (2 ** attempt))
     raise last
 
