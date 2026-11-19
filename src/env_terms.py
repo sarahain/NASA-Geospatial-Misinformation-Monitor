@@ -110,6 +110,33 @@ def primary_category(terms):
     return max(terms, key=lambda c: (len(terms[c]), -PRIORITY.index(c) if c in PRIORITY else -99))
 
 
+SENTENCE_RE = re.compile(r"(?<=[.!?])\s+|\n+")
+NEGATION_WINDOW = 40   # characters before a hazard term in which a negation applies
+
+
+def _sentence_reading(sentence, terms, cfg):
+    """How one sentence that contains hazard terms should be read. Cues are
+    scoped to the sentence (and negations to the words just before a hazard
+    term) so a stray "if" or "not" elsewhere in a long post does not discard it."""
+    low = sentence.lower()
+    cues = cfg["cues"]
+    spans = [h["span"] for hits in terms.values() for h in hits if h["span"]]
+    neg = [c for c, rx in cues.get("negation", []) for m in rx.finditer(low)
+           if any(0 <= start - m.end() <= NEGATION_WINDOW for start, _ in spans)]
+    neg += _cue_hits(cues.get("strong_denial", []), low)
+    if neg:
+        return "negated_or_denial", sorted(set(neg))
+    q = [c for c, rx in cues.get("question", []) if c != "?" and rx.search(low)]
+    if low.rstrip().endswith("?") or (q and low.lstrip().startswith(tuple(q))):
+        return "question_or_rumor", q or ["?"]
+    if _cue_hits(cues.get("assertive", []), low):
+        return "asserted", []
+    hedge = _cue_hits(cues.get("hedge", []), low)
+    if hedge:
+        return "hypothetical_or_forecast", hedge
+    return "asserted", []
+
+
 def classify(text, config=None):
     """Transparent claim-relevance classification for one post."""
     cfg = config or load_config()
@@ -120,21 +147,35 @@ def classify(text, config=None):
     hazard_mentions = sum(len(v) for v in terms.values())
     figurative_only = bool(cues.get("figurative")) and hazard_mentions <= len(cues["figurative"])
 
+    readings = []
+    for sent in SENTENCE_RE.split(text or ""):
+        st = extract_terms(sent, cfg)
+        if st:
+            readings.append(_sentence_reading(sent, st, cfg))
+    if not readings and terms:          # hashtag-only match etc.
+        readings = [("asserted", [])]
+    asserted = any(r == "asserted" for r, _ in readings)
+    cues["scoped"] = [r for r, _ in readings]
+
+    def _first(label):
+        return next((c for r, c in readings if r == label), [])
+
     if not terms:
         label, reason = "not_environmental", "no environmental term from config/environmental_terms.yaml"
     elif figurative_only:
         label, reason = "figurative", f"figurative use: {cues['figurative'][:3]}"
-    elif cues.get("negation"):
-        label, reason = "negated_or_denial", f"negation / denial cue: {cues['negation'][:3]}"
-    elif cues.get("question") or cues.get("rumor"):
-        label, reason = "question_or_rumor", f"question / rumour cue: {(cues.get('question') or []) + (cues.get('rumor') or [])}"[:160]
-    elif cues.get("hedge"):
-        label, reason = "hypothetical_or_forecast", f"hedged / hypothetical cue: {cues['hedge'][:3]}"
+    elif cues.get("rumor"):
+        label, reason = "question_or_rumor", f"rumour cue: {cues['rumor'][:3]}"
+    elif not asserted:
+        label = next(lab for lab in ("negated_or_denial", "question_or_rumor", "hypothetical_or_forecast")
+                     if any(r == lab for r, _ in readings))
+        reason = f"{label.replace('_', ' ')} in every hazard sentence: {_first(label)[:3]}"
     elif primary in ("hydrology", "land_change") and not ({"flood", "drought", "wildfire"} & set(cats)) and \
             not (cues.get("rising") or cues.get("falling")):
         label, reason = "unverifiable_mention", f"mentions {primary} without an asserted change or event"
     else:
-        label, reason = "verifiable_claim", f"asserted {primary} event ({hazard_mentions} term match(es))"
+        n = sum(r == "asserted" for r, _ in readings)
+        label, reason = "verifiable_claim", f"asserted {primary} event ({n} asserted sentence(s), {hazard_mentions} term match(es))"
 
     direction = None
     if cues.get("rising") and not cues.get("falling"):

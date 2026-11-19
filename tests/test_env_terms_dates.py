@@ -24,6 +24,25 @@ def test_classification(text, cat, relevance):
     assert r["claim_relevance"] == relevance
 
 
+@pytest.mark.parametrize("text", [
+    "Tornado Warning in Baldwin, AL until 11:45PM. Seek immediate shelter if in affected areas.",
+    "Raging brush fire near San Clemente. Pray the winds calm down, it could get worse.",
+    "Flash flooding is ongoing or expected to begin shortly in Clark County.",
+    "Wildfire burning near Ojai. Officials say they have not ordered evacuations yet",
+])
+def test_cues_are_scoped_to_the_hazard_sentence(text):
+    assert et.classify(text)["claim_relevance"] == "verifiable_claim"
+
+
+@pytest.mark.parametrize("text,label", [
+    ("Reports of a wildfire in Malibu are a hoax.", "negated_or_denial"),
+    ("No flooding on Main Street despite the rain.", "negated_or_denial"),
+    ("Hurricane might make landfall near Tampa. Stay safe!", "hypothetical_or_forecast"),
+])
+def test_unasserted_hazard_sentences(text, label):
+    assert et.classify(text)["claim_relevance"] == label
+
+
 @pytest.mark.parametrize("text", ["My mixtape is on fire", "Great game tonight", "fired up for the playoff",
                                   "A flood of emails this morning"])
 def test_non_environmental_or_figurative(text):
@@ -82,3 +101,11 @@ def test_month_without_year_resolves_to_past():
 
 def test_invalid_date_falls_through():
     assert de.extract_event_date("13/45 was weird", PUB)["method"] == "publication_date"
+
+
+def test_yaml_terms_are_not_coerced_to_booleans():
+    import yaml
+    raw = yaml.safe_load(et.TERMS_PATH.read_text())
+    values = [v for spec in raw["categories"].values() for k in ("terms", "hashtags", "misspellings", "abbreviations")
+              for v in spec.get(k) or []] + [v for vs in raw["cues"].values() for v in vs]
+    assert not [v for v in values if isinstance(v, bool)]

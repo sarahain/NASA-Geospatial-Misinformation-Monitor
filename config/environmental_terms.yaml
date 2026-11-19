@@ -1,5 +1,6 @@
 # Editable environmental terminology for claim detection (Weeks 5-6).
 # Every term matcher in src/env_terms.py reads THIS file; do not scatter
+# Quote YAML keywords such as "no", "yes", "on", "off", "true", "false" -- unquoted they become booleans.
 # keywords through the code. Matching is case-insensitive on word boundaries.
 #   terms:        canonical phrases and synonyms
 #   hashtags:     without '#'; matched both as #tag and inside a run-on hashtag
@@ -67,13 +68,20 @@ categories:
 
 # Linguistic cues that change how a hazard mention should be read.
 cues:
-  negation: [no, not, never, isn't, wasn't, aren't, weren't, didn't, doesn't, don't, no longer, false, fake,
+  negation: ["no", not, never, isn't, wasn't, aren't, weren't, didn't, doesn't, don't, no longer, "false", fake,
              hoax, debunked, not true, there is no, there was no, contrary to reports]
   question: ["?", is there, are there, anyone know, does anyone, can anyone confirm, is it true]
   rumor: [rumor, rumour, unconfirmed, reportedly, allegedly, hearing that, heard that, apparently,
           people are saying, i heard, sources say, claims that]
   hedge: [might, may, could, possibly, probably, perhaps, likely, expected to, forecast, forecasted,
           predicted, if, would, chance of, risk of, threat of, warning of potential, tomorrow, next week, later today]
+  # A sentence with an assertive cue counts as asserted even if it also hedges
+  # ("Flash flooding is ongoing or expected ...").
+  assertive: [right now, happening now, ongoing, is burning, are burning, is flooding, are flooding, raging,
+              evacuation order, evacuations ordered, warning in effect, warning for, made landfall, submerged,
+              destroyed, has spread, is spreading, out of control, under water, underwater]
+  # Denials that apply to the whole sentence, wherever they appear in it.
+  strong_denial: [fake, hoax, debunked, not true, "false", there is no, there was no, contrary to reports, is not real]
   figurative: [on fire, fire sale, fired up, firing, under fire, flood of, flooded with, flooding my,
                drought of, a storm of, perfect storm, brainstorm, heat of the moment, smoke and mirrors,
                mixtape, album, song, game, playoff, stock, crypto]
