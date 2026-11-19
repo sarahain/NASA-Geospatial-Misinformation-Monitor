@@ -38,6 +38,24 @@ TRANSFORMER_LOCATION_LABELS = {"LOC"}
 TRANSFORMER_MODEL = "dslim/bert-base-NER"
 
 
+def inference_device():
+    """-1 = CPU (default, works everywhere); 0 = first CUDA GPU. Set
+    NLP_DEVICE=cuda on a GPU node, NLP_DEVICE=auto to use a GPU only if present."""
+    import os
+    want = os.environ.get("NLP_DEVICE", "cpu").lower()
+    if want == "cpu":
+        return -1
+    try:
+        import torch
+        if torch.cuda.is_available():
+            return 0
+    except Exception:
+        pass
+    if want == "cuda":
+        raise RuntimeError("NLP_DEVICE=cuda but no CUDA GPU is visible (check `nvidia-smi`, Slurm --gres=gpu:1)")
+    return -1
+
+
 class SpacyExtractor:
     """Method A: the preserved spaCy baseline (``en_core_web_sm``)."""
 
@@ -75,6 +93,7 @@ class TransformerExtractor:
                 "ner",
                 model=self.model_name,
                 aggregation_strategy="simple",
+                device=inference_device(),
             )
             return True
         except Exception as exc:  # model weights unavailable / offline

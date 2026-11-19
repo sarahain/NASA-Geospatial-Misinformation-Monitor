@@ -1,5 +1,5 @@
 {
-  "_note": "Multi-hazard taxonomy for environmental misinformation claims. Only 'wildfire' has a working satellite verification pipeline in Week 2. All other categories are planned research extensions and are NOT yet verifiable.",
+  "_note": "Multi-hazard taxonomy. 'wildfire' is verified with NASA FIRMS; 'flood' and 'drought' (river/stream conditions only) are verified with USGS Water Data since Weeks 5-6. Matching vocabulary now lives in config/environmental_terms.yaml; keywords here are descriptive. Other categories are NOT yet verifiable.",
   "categories": {
     "wildfire": {
       "status": "implemented",
@@ -16,17 +16,17 @@
       "relevant_nasa_products": ["VIIRS Aerosol", "MODIS Aerosol Optical Depth"]
     },
     "flood": {
-      "status": "planned",
+      "status": "partial",
       "keywords": ["flood", "flooding", "inundation", "overflow", "levee"],
       "example_hashtags": ["#flood", "#flooding"],
-      "possible_evidence_sources": ["flood extent / surface water products"],
+      "possible_evidence_sources": ["USGS continuous/daily discharge and gage height (river rise; not flood extent)", "flood extent / surface water products"],
       "relevant_nasa_products": ["MODIS NRT Global Flood Mapping", "SRTM elevation"]
     },
     "drought": {
-      "status": "planned",
+      "status": "partial",
       "keywords": ["drought", "dry spell", "water shortage", "reservoir low"],
       "example_hashtags": ["#drought"],
-      "possible_evidence_sources": ["soil moisture / vegetation stress indices"],
+      "possible_evidence_sources": ["USGS daily discharge vs station seasonal percentiles (low flow; not an official drought class)", "soil moisture / vegetation stress indices"],
       "relevant_nasa_products": ["SMAP soil moisture", "MODIS NDVI/EVI", "GRACE groundwater"]
     },
     "air_quality": {

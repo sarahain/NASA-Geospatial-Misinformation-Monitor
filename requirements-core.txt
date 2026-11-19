@@ -1,0 +1,19 @@
+# CPU-only runtime for batch jobs / HPC (no torch, no jupyter). Pin with
+#   pip install -r requirements-core.txt && pip freeze > requirements-lock.txt
+pandas>=2.0
+requests>=2.31
+pyyaml>=6.0
+python-dotenv>=1.0
+geopy>=2.4
+spacy>=3.7,<4
+scikit-learn>=1.3
+openpyxl>=3.1
+# dashboard (only needed where the Streamlit UI runs: laptop, VM, login/OnDemand node)
+streamlit>=1.40
+plotly>=5.20
+folium>=0.17
+streamlit-folium>=0.22
+pydeck>=0.9
+# optional PostGIS persistence (src/db_store.py)
+psycopg[binary]>=3.1
+pytest>=8.0

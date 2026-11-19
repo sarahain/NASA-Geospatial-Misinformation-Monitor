@@ -20,3 +20,8 @@ scikit-learn
 # unavailable instead of fabricating transformer results.
 torch
 transformers
+
+# Weeks 5-6: editable terminology config, 3D terrain view, optional PostGIS store
+pyyaml
+pydeck
+psycopg[binary]  # optional: only for src/db_store.py

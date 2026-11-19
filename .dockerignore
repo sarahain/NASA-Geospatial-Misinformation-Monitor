@@ -1,0 +1,17 @@
+.venv/
+venv/
+.git/
+.env
+.env.*
+!.env.example
+data/processed/
+data/raw/
+data/cache/
+data/live/
+logs/
+secrets/
+credentials/
+**/__pycache__/
+.pytest_cache/
+*.sif
+docs/mentor_package.zip

@@ -398,6 +398,41 @@ streamlit run app.py                               # -> http://localhost:8501
 python -m pytest -q                                # offline tests (mocked NASA / geocoder)
 ```
 
+## Weeks 5-6 — Unified Map, USGS Water Data, Scientific Verification, HPC
+
+- **Unified environmental map** (dashboard page *Unified map*): claims coloured by
+  verification result, NASA FIRMS VIIRS/MODIS detections and USGS streamflow /
+  gage-height / precipitation gauges on one map, with place / coordinate search,
+  date / event / verdict / confidence filters, clustering, heatmap, click-through
+  evidence and station panels with time-series charts, GeoJSON/CSV export.
+- **USGS Water Data OGC API v1** connector (`src/usgs_water.py`) and incremental
+  ingestion jobs (`src/ingest_jobs.py`) that record last successful refresh and
+  newest observation separately.
+- **Environmental NLP**: editable vocabulary `config/environmental_terms.yaml`
+  (`src/env_terms.py`) with negation / question / rumour / forecast / figurative
+  handling, plus event-date extraction (`src/date_extraction.py`).
+- **Verification pipeline** (`src/claim_pipeline.py`): wildfire -> FIRMS,
+  flood / river / drought -> USGS (`src/water_verification.py`); verdicts
+  Supported / Contradicted / Inconclusive / Insufficient evidence / Not verifiable
+  using integrated sources. Missing data never yields "Contradicted".
+- **PostGIS** migration + loader (`database/migrations/`, `src/db_store.py`).
+- **HPC / Linux** (`deploy/`, `src/healthcheck.py`): Slurm, Apptainer, Docker
+  Compose, CPU-only default with optional GPU NER.
+
+```bash
+python src/ingest_jobs.py usgs-stations --region "New Jersey"
+python src/ingest_jobs.py usgs-continuous --region "New Jersey"
+python src/claim_pipeline.py --limit 200          # resumable; writes data/processed/claim_verification.jsonl
+python src/evaluate_env_terms.py                  # rule-vs-LLM agreement (text-free output)
+streamlit run app.py
+python -m pytest -q                               # 225 tests
+```
+
+Docs: [audit](docs/DEVELOPMENT_AUDIT.md) · [Week 5](docs/WEEK5_PROGRESS.md) ·
+[Week 6](docs/WEEK6_PROGRESS.md) · [USGS](docs/USGS_INTEGRATION.md) ·
+[validation rules](docs/SCIENTIFIC_VALIDATION.md) · [data pipeline](docs/DATA_PIPELINE.md) ·
+[HPC](docs/HPC_DEPLOYMENT.md) · [tests](docs/TEST_RESULTS.md)
+
 ## Dataset
 
 `data/wildfire_claims.csv` contains ~30 **synthetic / demo** wildfire-related
@@ -478,18 +513,19 @@ as the dataset grows. They are reported as-is, including a negative result.
 - No human truth labels exist yet, so no accuracy figure is reported for
   misinformation detection; the LLM risk flag is a text-only heuristic.
 - The evidence score is a transparent heuristic, not a validated model.
-- PostGIS is not wired into the live pipeline.
+- PostGIS is optional: `src/db_store.py` loads the file outputs into it; the dashboard still reads files.
+- USGS gauges measure rivers/streams at points; they are not a weather or flood-extent dataset.
+- Severe weather, air quality, land change and GLOBE observations are not yet verifiable.
 
 ## Future Work
 
-- Load data into PostGIS and run the spatial queries from the live pipeline.
 - NASA GLOBE citizen-science observations as an additional evidence layer.
 - Larger, real and properly sourced claim corpora.
 - Improved geographic entity resolution for ambiguous / informal place names.
 - LLM-assisted contextual disambiguation and classification.
 - FIRMS archive retrieval for historical events.
-- Verification pipelines for the other taxonomy categories (flood, drought, air
-  quality, deforestation).
+- Verification for severe weather (NOAA/NWS), air quality (AirNow/TEMPO) and
+  land change; HUC/flowline-based gauge relevance.
 
 ## Setup
 

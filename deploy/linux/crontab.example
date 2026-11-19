@@ -1,0 +1,6 @@
+# Example crontab for a Linux VM (crontab -e). Paths assume the repo at ~/NASA-Geospatial-Misinformation-Monitor.
+# USGS continuous data are published ~every 15 min; daily values once a day; stations change rarely.
+*/30 * * * * cd ~/NASA-Geospatial-Misinformation-Monitor && .venv/bin/python src/ingest_jobs.py usgs-continuous --region "New Jersey" >> logs/cron_usgs.log 2>&1
+15 6 * * *   cd ~/NASA-Geospatial-Misinformation-Monitor && .venv/bin/python src/ingest_jobs.py usgs-daily --region "New Jersey" >> logs/cron_usgs.log 2>&1
+0 3 * * 0    cd ~/NASA-Geospatial-Misinformation-Monitor && .venv/bin/python src/ingest_jobs.py usgs-stations --region "New Jersey" >> logs/cron_usgs.log 2>&1
+0 */3 * * *  cd ~/NASA-Geospatial-Misinformation-Monitor && .venv/bin/python src/ingest_jobs.py firms --region California --days 1 >> logs/cron_firms.log 2>&1

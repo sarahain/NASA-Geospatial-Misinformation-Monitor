@@ -35,11 +35,11 @@ LABELS = (ESRI.format(svc="Reference/World_Boundaries_and_Places"), "Esri")
 
 
 def base_map(center=(34.0, -118.0), zoom=5, imagery_date=None, imagery_layer=None,
-             basemap="Dark (Esri)", relief=True, labels=True):
+             basemap="Dark (Esri)", relief=True, labels=True, prefer_canvas=True):
     """Dark research basemap with optional terrain hillshade (mountains) and
     place / landmark labels, plus optional NASA GIBS daily imagery."""
     tiles, attr = BASEMAPS.get(basemap, BASEMAPS["Dark (Esri)"])
-    m = folium.Map(location=center, zoom_start=zoom, tiles=None, control_scale=True, prefer_canvas=True)
+    m = folium.Map(location=center, zoom_start=zoom, tiles=None, control_scale=True, prefer_canvas=prefer_canvas)
     folium.TileLayer(tiles=tiles, attr=attr or "OpenStreetMap", name=basemap, control=False).add_to(m)
     if relief and basemap in ("Dark (Esri)", "Light (OpenStreetMap)"):
         folium.TileLayer(tiles=HILLSHADE[0], attr=HILLSHADE[1], name="Terrain relief (hillshade)", overlay=True,

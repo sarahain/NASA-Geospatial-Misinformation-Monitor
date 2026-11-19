@@ -1,0 +1,96 @@
+# Editable environmental terminology for claim detection (Weeks 5-6).
+# Every term matcher in src/env_terms.py reads THIS file; do not scatter
+# keywords through the code. Matching is case-insensitive on word boundaries.
+#   terms:        canonical phrases and synonyms
+#   hashtags:     without '#'; matched both as #tag and inside a run-on hashtag
+#   misspellings: common typos / variants
+#   abbreviations: short forms (matched as whole tokens)
+#   verifiable_with: scientific sources that can, in principle, test the claim
+version: "2026-11-19"
+categories:
+  wildfire:
+    terms: [wildfire, forest fire, brush fire, bushfire, grass fire, grassfire, vegetation fire, fire spread,
+            smoke plume, hotspot, hot spot, burning vegetation, evacuation, evacuate, evacuated, ash, ashfall,
+            thermal anomaly, burned area, burn scar, fire perimeter, containment, contained, blaze, flames,
+            firefighters, red flag warning, fire weather]
+    hashtags: [wildfire, wildfires, forestfire, brushfire, bushfire, firewatch, calfire, fire]
+    misspellings: [wild fire, wildfie, wilfire, wildefire, forrest fire]
+    abbreviations: [RFW]
+    verifiable_with: [NASA_FIRMS_VIIRS, NASA_FIRMS_MODIS]
+  flood:
+    terms: [flood, flooding, flooded, flash flood, flash flooding, overflowing river, river overflow,
+            overflowed its banks, flooded road, flooded roads, rising river, river rising, rising water,
+            rising waters, storm surge, river crest, cresting, crested, inundation, inundated,
+            high-water level, high water, flood warning, flood watch, levee breach, under water, underwater]
+    hashtags: [flood, flooding, flashflood, floodwarning, floods]
+    misspellings: [flodding, fllood, floding, flash-flood]
+    abbreviations: [FFW]
+    verifiable_with: [USGS_CONTINUOUS, USGS_DAILY, NWS_ALERTS]
+  drought:
+    terms: [drought, severe drought, extreme drought, dry riverbed, dried up, dry spell, water shortage,
+            low streamflow, low river levels, low river level, low water, groundwater decline, water scarcity,
+            reservoir depletion, reservoir low, vegetation stress, water restrictions]
+    hashtags: [drought, waterscarcity, watercrisis]
+    misspellings: [drougth, drout, drougt]
+    abbreviations: []
+    verifiable_with: [USGS_DAILY, USDM]
+  hydrology:
+    terms: [streamflow, stream flow, river discharge, discharge, gage height, gauge height, water level,
+            water levels, groundwater, river basin, watershed, high flow, low flow, runoff, turbidity,
+            water temperature, river level, river levels, cfs, cubic feet per second, river, creek, stream, brook, reservoir, lake level]
+    hashtags: [streamflow, riverlevels, hydrology]
+    misspellings: [guage height, stream-flow]
+    abbreviations: [CFS]
+    verifiable_with: [USGS_CONTINUOUS, USGS_DAILY]
+  severe_weather:
+    terms: [severe weather, rainstorm, thunderstorm, hurricane, cyclone, typhoon, tropical storm, heavy rainfall,
+            heavy rain, torrential rain, extreme precipitation, downpour, heatwave, heat wave, extreme heat,
+            snowmelt, blizzard, tornado, hail, precipitation]
+    hashtags: [hurricane, severeweather, heatwave, storm, tornado]
+    misspellings: [hurrican, huricane, heat-wave, torando]
+    abbreviations: []
+    verifiable_with: [NWS_ALERTS]
+  air_quality:
+    terms: [air pollution, air quality, smoke, smoky, haze, hazy, smog, pm2.5, pm 2.5, pm10, particulate matter,
+            unhealthy air, air-quality warning, air quality alert, air quality warning, code red air]
+    hashtags: [airquality, aqi, smoke, pollution, airpollution]
+    misspellings: [air qualty, polution]
+    abbreviations: [AQI, PM2.5, PM10]
+    verifiable_with: [NWS_ALERTS]
+  land_change:
+    terms: [deforestation, land-cover change, land cover change, erosion, vegetation loss, environmental damage,
+            landslide, landslides, mudslide, mudslides, debris flow, forest loss, clearcut, logging]
+    hashtags: [deforestation, landslide, mudslide]
+    misspellings: [deforrestation, land slide, mud slide]
+    abbreviations: []
+    verifiable_with: [GLOBE_OBSERVER]
+
+# Linguistic cues that change how a hazard mention should be read.
+cues:
+  negation: [no, not, never, isn't, wasn't, aren't, weren't, didn't, doesn't, don't, no longer, false, fake,
+             hoax, debunked, not true, there is no, there was no, contrary to reports]
+  question: ["?", is there, are there, anyone know, does anyone, can anyone confirm, is it true]
+  rumor: [rumor, rumour, unconfirmed, reportedly, allegedly, hearing that, heard that, apparently,
+          people are saying, i heard, sources say, claims that]
+  hedge: [might, may, could, possibly, probably, perhaps, likely, expected to, forecast, forecasted,
+          predicted, if, would, chance of, risk of, threat of, warning of potential, tomorrow, next week, later today]
+  figurative: [on fire, fire sale, fired up, firing, under fire, flood of, flooded with, flooding my,
+               drought of, a storm of, perfect storm, brainstorm, heat of the moment, smoke and mirrors,
+               mixtape, album, song, game, playoff, stock, crypto]
+  rising: [rising, rise, rose, risen, climbing, increasing, increased, swelling, swollen, cresting, crested,
+           higher, surging, surge]
+  falling: [falling, fell, dropping, dropped, receding, receded, decreasing, decreased, lower, low, dry, dried]
+
+# Regional expressions -> canonical place names used by the geocoder.
+regional_aliases:
+  socal: Southern California
+  norcal: Northern California
+  bay area: San Francisco Bay Area
+  the valley: San Fernando Valley
+  lowcountry: South Carolina Lowcountry
+  pnw: Pacific Northwest
+  tri-state area: New York metropolitan area
+  big easy: New Orleans
+  nyc: New York City
+  philly: Philadelphia
+  la: Los Angeles

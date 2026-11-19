@@ -70,3 +70,8 @@ data/week3_end_to_end_examples.csv
 .pytest_cache/
 
 .DS_Store
+
+# Weeks 5-6: API response caches and live-ingestion stores (regenerable; no post text,
+# but large and machine-specific). Status JSON lives alongside them.
+data/cache/
+data/live/

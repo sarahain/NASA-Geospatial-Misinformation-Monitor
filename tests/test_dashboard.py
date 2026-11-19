@@ -16,7 +16,9 @@ ROOT = Path(__file__).resolve().parent.parent
 PAGES = {"views/overview.py": "Overview", "views/live.py": "Live fire map", "views/map.py": "Claims map",
          "views/claims.py": "Claim explorer", "views/verification.py": "Verification", "views/evaluation.py": "Evaluation",
          "views/cases.py": "Case studies", "views/check.py": "Check a claim", "views/data.py": "Collected data",
-         "views/sources.py": "Data sources & keys", "views/dataset.py": "Annotated dataset"}
+         "views/sources.py": "Data sources & keys", "views/dataset.py": "Annotated dataset",
+         "views/unified.py": "Unified environmental map", "views/usgs.py": "USGS water monitoring",
+         "views/science.py": "Scientific verification", "views/health.py": "System & API health"}
 
 
 def goto(at, page):
@@ -112,6 +114,9 @@ def app(tmp_path, monkeypatch):
     monkeypatch.setattr(dl, "ENV_PATH", root / ".env")
     monkeypatch.setattr(dl.firms, "data_availability", lambda: None)
     monkeypatch.setattr(dl.firms, "fetch_area_status", lambda *a, **k: ([], "ok", ""))
+    import dashboard.unified as du
+    monkeypatch.setattr(du, "PROCESSED", root / "data" / "processed")
+    monkeypatch.setattr(du, "LIVE", root / "data" / "live")
     at = AppTest.from_file(str(ROOT / "app.py"), default_timeout=120)
     return at
 
@@ -155,6 +160,9 @@ def test_pages_show_empty_state_without_data(tmp_path, monkeypatch):
     monkeypatch.setattr(dl, "PROCESSED", tmp_path / "data" / "processed")
     monkeypatch.setattr(dl, "ENV_PATH", tmp_path / ".env")
     monkeypatch.delenv("FIRMS_MAP_KEY", raising=False)
+    import dashboard.unified as du
+    monkeypatch.setattr(du, "PROCESSED", tmp_path / "data" / "processed")
+    monkeypatch.setattr(du, "LIVE", tmp_path / "data" / "live")
     at = AppTest.from_file(str(ROOT / "app.py"), default_timeout=120)
     for page in PAGES:
         goto(at, page)
@@ -174,3 +182,52 @@ def test_annotated_dataset_merges_verdicts_and_exports_excel():
     assert dict(zip(df["post_id"], df["verdict"])) == {"1": "SUPPORTED", "2": "NOT_VERIFIED"}
     back = pd.read_excel(io.BytesIO(to_excel_bytes(df)), dtype={"post_id": str})
     assert len(back) == 2 and {"llm_hazard_type", "verdict", "nearest_detection_km"} <= set(back.columns)
+
+
+def _write_live(root):
+    live = root / "data" / "live"
+    live.mkdir(parents=True, exist_ok=True)
+    (live / "usgs_stations.json").write_text(json.dumps({"USGS-01403060": {
+        "monitoring_location_id": "USGS-01403060", "monitoring_location_name": "Raritan River at Bound Brook NJ",
+        "latitude": 40.55, "longitude": -74.55}}))
+    pd.DataFrame([{"observation_id": "o1", "time_series_id": "ts1", "monitoring_location_id": "USGS-01403060",
+                   "parameter_code": "00060", "parameter_name": "Streamflow (discharge)", "value": 900.0,
+                   "unit_of_measure": "ft^3/s", "time": "2026-11-19T12:00:00+00:00", "approval_status": "Provisional"}
+                  ]).to_csv(live / "usgs_continuous.csv", index=False)
+    (live / "ingestion_status.json").write_text(json.dumps({"usgs-continuous:New Jersey": {
+        "status": "ok", "last_success": "2026-11-19T12:05:00+00:00", "last_attempt": "2026-11-19T12:05:00+00:00",
+        "last_observation": "2026-11-19T12:00:00+00:00", "records_new": 1, "records_total": 1}}))
+    (root / "data" / "processed" / "claim_verification.jsonl").write_text(json.dumps({
+        "claim_id": "3", "original_claim": "Flooding in Houston", "platform": "X",
+        "published_at": "2026-10-21T03:00:00Z", "category": "flood", "location_text": "Houston", "latitude": 29.76,
+        "longitude": -95.37, "location_confidence": 0.8, "verdict": "Insufficient evidence",
+        "explanation": "No gauge", "scientific_sources": "USGS", "distance_km": None,
+        "temporal_difference_hours": None, "model_version": "claim_pipeline-1.0", "evidence": {},
+        "limitations": ["x"], "claim_relevance": "verifiable_claim"}) + "\n")
+
+
+def test_unified_map_counts_claims_and_usgs(app, tmp_path):
+    _write_live(tmp_path)
+    goto(app, "views/unified.py")
+    assert not app.exception
+    labels = {m.label: m.value for m in app.metric}
+    assert labels["Claims in view"] == "0"            # default region New Jersey has no fake claims
+    assert labels["USGS observations in view"] == "1"
+    assert labels["Last successful refresh (UTC)"].startswith("2026-11-19")
+
+
+def test_verification_page_merges_pipeline_records(app, tmp_path):
+    _write_live(tmp_path)
+    goto(app, "views/science.py")
+    assert not app.exception
+    labels = {m.label: m.value for m in app.metric}
+    assert labels["Supported"] == "1" and labels["Insufficient evidence"] == "1"
+    assert labels["Not verifiable using integrated sources"] == "0"
+
+
+def test_health_page_metrics(app, tmp_path):
+    _write_live(tmp_path)
+    goto(app, "views/health.py")
+    labels = {m.label: m.value for m in app.metric}
+    assert labels["Total posts"] == "3" and labels["USGS observations stored"] == "1"
+    assert labels["NASA detections stored"] == "2"

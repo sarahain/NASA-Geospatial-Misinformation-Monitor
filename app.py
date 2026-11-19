@@ -54,6 +54,11 @@ NAV = {
         st.Page("views/overview.py", title="Overview", url_path="overview", default=True),
         st.Page("views/data.py", title="Collected data", url_path="data"),
     ],
+    "Monitoring": [
+        st.Page("views/unified.py", title="Unified map", url_path="unified"),
+        st.Page("views/usgs.py", title="USGS water monitoring", url_path="usgs"),
+        st.Page("views/science.py", title="Scientific verification", url_path="science"),
+    ],
     "Satellite evidence": [
         st.Page("views/live.py", title="Live fire map", url_path="live"),
         st.Page("views/map.py", title="Claims map", url_path="map"),
@@ -66,7 +71,8 @@ NAV = {
         st.Page("views/evaluation.py", title="Evaluation", url_path="evaluation"),
         st.Page("views/cases.py", title="Case studies", url_path="cases"),
     ],
-    "Setup": [st.Page("views/sources.py", title="Data sources & keys", url_path="sources")],
+    "Setup": [st.Page("views/sources.py", title="Data sources & keys", url_path="sources"),
+              st.Page("views/health.py", title="System & API health", url_path="health")],
 }
 
 st.navigation(NAV, position="top").run()

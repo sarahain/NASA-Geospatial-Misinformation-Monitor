@@ -1,0 +1,24 @@
+# Apptainer / Singularity image (CPU). Build on a machine where you have build
+# rights (often NOT the cluster itself):
+#   apptainer build monitor.sif deploy/apptainer/monitor.def
+# Run (repo bind-mounted so data/ and .env stay outside the image):
+#   apptainer exec --bind $PWD:/work --pwd /work monitor.sif python src/claim_pipeline.py --limit 50
+Bootstrap: docker
+From: python:3.11-slim
+
+%files
+    requirements-core.txt /opt/requirements-core.txt
+
+%post
+    pip install --no-cache-dir -r /opt/requirements-core.txt
+    python -m spacy download en_core_web_sm
+    pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu && pip install --no-cache-dir transformers || true
+
+%environment
+    export PYTHONUNBUFFERED=1 NLP_DEVICE=cpu
+
+%runscript
+    exec python "$@"
+
+%test
+    python -c "import pandas, spacy, yaml, requests; spacy.load('en_core_web_sm')"

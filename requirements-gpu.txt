@@ -1,0 +1,6 @@
+# Optional transformer NER (Method B). Install on top of requirements-core.txt.
+# CPU nodes:  pip install torch --index-url https://download.pytorch.org/whl/cpu && pip install transformers
+# GPU nodes:  pick the torch wheel matching the node's CUDA driver (see `nvidia-smi`), e.g.
+#             pip install torch --index-url https://download.pytorch.org/whl/cu121
+torch>=2.1
+transformers>=4.40

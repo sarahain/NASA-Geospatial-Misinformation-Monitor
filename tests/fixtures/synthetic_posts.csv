@@ -1,0 +1,9 @@
+post_id,text,created_at,llm_is_hazard_claim,llm_hazard_type,llm_location,llm_stance,latitude,longitude
+syn-1,SYNTHETIC: The Raritan River is rising fast this morning,2026-11-17T14:00:00Z,true,flood,"Bound Brook, NJ",asserts_event,40.56,-74.53
+syn-2,SYNTHETIC: Assunpink Creek is nearly dry - drought is here,2026-10-01T14:00:00Z,true,drought,"Trenton, NJ",asserts_event,40.22,-74.76
+syn-3,SYNTHETIC: Delaware River flooding downtown Trenton,2026-11-18T14:00:00Z,true,flood,"Trenton, NJ",asserts_event,40.22,-74.76
+syn-4,SYNTHETIC: Is there a flood in Paterson?,2026-11-18T14:00:00Z,true,flood,"Paterson, NJ",questions_event,40.92,-74.17
+syn-5,SYNTHETIC: Huge wildfire burning near Malibu right now #wildfire,2025-01-08T14:00:00Z,true,wildfire,"Malibu, CA",asserts_event,34.03,-118.78
+syn-6,SYNTHETIC: Hurricane slamming Tampa tonight,2024-10-09T14:00:00Z,true,hurricane,"Tampa, FL",asserts_event,27.95,-82.46
+syn-7,SYNTHETIC: Smoke and AQI over 200 in SoCal,2025-01-08T14:00:00Z,true,wildfire,"Los Angeles, CA",asserts_event,34.05,-118.24
+syn-8,SYNTHETIC: Passaic River overflowed its banks yesterday,2026-11-18T14:00:00Z,true,flood,"Little Falls, NJ",asserts_event,40.88,-74.23
