@@ -1,5 +1,7 @@
 # HPC and Linux VM deployment
 
+Step-by-step instructions for Kean (access request email, setup, submit, monitor): `docs/KEAN_HPC_GUIDE.md`.
+
 Nothing here assumes a particular GPU, Linux distribution, scheduler policy or
 hosting permission. No remote system was modified; all files were tested locally
 (Ubuntu 22.04, Python 3.10, 2 CPUs, no GPU).

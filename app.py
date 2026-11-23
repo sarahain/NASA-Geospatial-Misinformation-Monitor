@@ -53,6 +53,7 @@ NAV = {
     "Explore": [
         st.Page("views/explorer.py", title="Evidence map", url_path="map-explorer", icon=":material/public:",
                 default=True),
+        st.Page("views/satellites.py", title="Satellite layers", url_path="satellites", icon=":material/satellite_alt:"),
         st.Page("views/pipeline.py", title="Pipeline", url_path="pipeline", icon=":material/account_tree:"),
     ],
     "Project": [

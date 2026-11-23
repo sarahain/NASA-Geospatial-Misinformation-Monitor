@@ -19,7 +19,8 @@ PAGES = {"views/overview.py": "Overview", "views/live.py": "Live fire map", "vie
          "views/sources.py": "Data sources & keys", "views/dataset.py": "Annotated dataset",
          "views/unified.py": "Unified environmental map", "views/usgs.py": "USGS water monitoring",
          "views/science.py": "Scientific verification", "views/health.py": "System & API health",
-         "views/explorer.py": "Claim evidence map", "views/pipeline.py": "How a post becomes a verdict"}
+         "views/explorer.py": "Claim evidence map", "views/pipeline.py": "How a post becomes a verdict",
+         "views/satellites.py": "Satellite layer map"}
 
 
 def goto(at, page):
