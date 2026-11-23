@@ -85,4 +85,8 @@ non-JSON errors, cache hits/expiry, API-key header, historical percentiles
 - USGS gauges are point measurements on rivers/streams (plus some groundwater and
   rain gauges). They are **not** a weather dataset and do not map flood extent.
 - Most recent values are provisional.
-- Coverage is the US and territories only.
+- Coverage is the US and territories only; the pipeline skips other locations
+  without calling the API.
+- Without `USGS_API_KEY` the API rate-limits bursts (HTTP 429 seen after a few
+  hundred calls in a full-collection run). Get a free key at <https://api.waterdata.usgs.gov/signup/>
+  and put it in `.env`; the client honours `Retry-After` (capped at 60 s) and logs every retry.

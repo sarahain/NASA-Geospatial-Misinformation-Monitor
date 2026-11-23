@@ -156,6 +156,11 @@ def verify_water_claim(claim, client=None, radius_km=SEARCH_RADIUS_KM, today=Non
     if date.fromisoformat(ev) > today:
         rec.update(verdict="Insufficient evidence", explanation="Claim refers to a future date; nothing to measure yet.")
         return rec
+    if not uw.in_usgs_coverage(lat, lon):
+        rec.update(verdict="Insufficient evidence", source_status="outside_coverage",
+                   explanation="Location is outside USGS monitoring coverage (US states and territories only); "
+                               "no integrated water source covers it. Not evidence against the claim.")
+        return rec
     try:
         series, _ = client.series_in_bbox(uw.bbox_around(lat, lon, radius_km), WATER_PARAMS)
     except uw.SourceError as exc:

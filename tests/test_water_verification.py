@@ -165,3 +165,11 @@ def test_pipeline_wildfire_without_key_is_insufficient():
                         "created_at": "2025-01-08T12:00:00Z", "llm_hazard_type": "wildfire",
                         "latitude": 34.03, "longitude": -118.78}, firms_enabled=False)
     assert r["category"] == "wildfire" and r["verdict"] == "Insufficient evidence"
+
+
+def test_outside_usgs_coverage_skips_api():
+    c = FakeClient([], {}, {})
+    r = wv.verify_water_claim(dict(CLAIM, latitude=18.1, longitude=-77.3), client=c, today=TODAY)   # Jamaica
+    assert r["verdict"] == "Insufficient evidence" and r["source_status"] == "outside_coverage" and not c.calls
+    assert uw.in_usgs_coverage(40.56, -74.53) and uw.in_usgs_coverage(61.2, -149.9) and uw.in_usgs_coverage(18.4, -66.1)
+    assert not uw.in_usgs_coverage(13.08, 80.27)    # Chennai

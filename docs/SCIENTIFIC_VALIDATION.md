@@ -29,6 +29,8 @@ Missing data never produces *Contradicted*.
 
 ## Water rules (`src/water_verification.py`)
 
+0. Points outside US states/territories (`usgs_water.in_usgs_coverage`) are not
+   queried: "Insufficient evidence" with `source_status=outside_coverage`.
 1. Candidate gauges = USGS time series for 00060/00065 inside a 25 km box whose
    `begin`/`end` coverage includes the event date (peak-only series ignored).
 2. Gauges on the waterbody named in the post (`"Raritan River"` vs station

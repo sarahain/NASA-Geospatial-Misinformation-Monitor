@@ -428,6 +428,24 @@ class USGSClient:
 
 
 # ------------------------------------------------------------------ helpers
+# Coarse boxes for areas with USGS water monitoring (US states and territories).
+COVERAGE_BOXES = {
+    "contiguous US": (-125.0, 24.3, -66.8, 49.5),
+    "Alaska": (-180.0, 51.0, -129.0, 71.6),
+    "Hawaii": (-160.6, 18.8, -154.7, 22.4),
+    "Puerto Rico + USVI": (-67.5, 17.6, -64.5, 18.6),
+    "Guam + N. Mariana Is.": (144.5, 13.2, 146.1, 20.6),
+    "American Samoa": (-171.2, -14.6, -169.4, -14.1),
+}
+
+
+def in_usgs_coverage(lat, lon):
+    """True when (lat, lon) is inside a coarse US/territory box. Boxes include
+    some neighbouring land/sea (e.g. southern Canada edges), which only costs an
+    API call that returns no gauges; points outside are skipped without a request."""
+    return any(w <= lon <= e and s <= lat <= n for w, s, e, n in COVERAGE_BOXES.values())
+
+
 def haversine_km(lat1, lon1, lat2, lon2):
     from math import asin, cos, radians, sin, sqrt
     lat1, lon1, lat2, lon2 = map(radians, (lat1, lon1, lat2, lon2))
