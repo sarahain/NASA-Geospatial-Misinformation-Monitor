@@ -173,3 +173,43 @@ def test_outside_usgs_coverage_skips_api():
     assert r["verdict"] == "Insufficient evidence" and r["source_status"] == "outside_coverage" and not c.calls
     assert uw.in_usgs_coverage(40.56, -74.53) and uw.in_usgs_coverage(61.2, -149.9) and uw.in_usgs_coverage(18.4, -66.1)
     assert not uw.in_usgs_coverage(13.08, 80.27)    # Chennai
+
+
+class QuotaClient(FakeClient):
+    def __init__(self, fails, *a, **k):
+        super().__init__(*a, **k)
+        self.fails = fails
+
+    def series_in_bbox(self, bbox, codes):
+        if self.fails:
+            self.fails -= 1
+            raise uw.QuotaExhausted(1779, "u")
+        return super().series_in_bbox(bbox, codes)
+
+
+def _one_row_csv(tmp_path):
+    import csv
+    inp = tmp_path / "in.csv"
+    row = {"post_id": "3", "text": "Raritan River rising fast", "created_at": "2026-11-16T12:00:00Z",
+           "llm_is_hazard_claim": "true", "llm_hazard_type": "flood", "latitude": "40.56", "longitude": "-74.53"}
+    with open(inp, "w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(row))
+        w.writeheader()
+        w.writerow(row)
+    return inp
+
+
+def test_pipeline_waits_out_quota_then_retries(tmp_path):
+    c = QuotaClient(1, [_ts("USGS-01403060", "00060", 40.55, -74.55)], NAMED,
+                    {"USGS-01403060": _cont([500, 700, 900, 1200])}, hist=_hist(400.0))
+    slept = []
+    s = cp.run(_one_row_csv(tmp_path), tmp_path / "o.jsonl", usgs_client=c, today=TODAY, sleep=slept.append)
+    assert s["event"] == "finish" and s["verdicts"] == {"Supported": 1} and slept == [1784]
+
+
+def test_pipeline_stops_on_quota_without_writing(tmp_path):
+    c = QuotaClient(5, [], NAMED, {})
+    out = tmp_path / "o.jsonl"
+    s = cp.run(_one_row_csv(tmp_path), out, usgs_client=c, today=TODAY, wait_on_quota=False)
+    assert s["event"] == "paused_on_quota" and s["processed"] == 0
+    assert not out.exists() or out.read_text() == ""

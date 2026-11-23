@@ -31,7 +31,7 @@ import sys
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from http_utils import DiskCache, SourceError, get_json
+from http_utils import DiskCache, SourceError, get_json, QuotaExhausted
 
 BASE_URL = "https://api.waterdata.usgs.gov/ogcapi/v1"
 API_KEY_ENV = "USGS_API_KEY"

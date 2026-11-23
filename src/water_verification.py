@@ -163,6 +163,8 @@ def verify_water_claim(claim, client=None, radius_km=SEARCH_RADIUS_KM, today=Non
         return rec
     try:
         series, _ = client.series_in_bbox(uw.bbox_around(lat, lon, radius_km), WATER_PARAMS)
+    except uw.QuotaExhausted:
+        raise
     except uw.SourceError as exc:
         rec.update(verdict="Insufficient evidence", source_status=exc.kind,
                    explanation=f"USGS API unavailable ({exc.kind}); re-run later. Not evidence against the claim.")
@@ -183,6 +185,8 @@ def verify_water_claim(claim, client=None, radius_km=SEARCH_RADIUS_KM, today=Non
         return rec
     try:
         meta_rows, _ = client.stations(ids=sorted(active), site_type_code=None, max_items=len(active))
+    except uw.QuotaExhausted:
+        raise
     except uw.SourceError:
         meta_rows = []
     names = {m["monitoring_location_id"]: m for m in meta_rows}
@@ -197,6 +201,8 @@ def verify_water_claim(claim, client=None, radius_km=SEARCH_RADIUS_KM, today=Non
         try:
             obs, meta, kind = _series(client, st["monitoring_location_id"], code, ev,
                                       int(claim.get("uncertainty_days") or 0), today)
+        except uw.QuotaExhausted:
+            raise
         except uw.SourceError as exc:
             tried.append(f"{st['monitoring_location_id']}: {exc.kind}")
             continue
@@ -218,6 +224,8 @@ def verify_water_claim(claim, client=None, radius_km=SEARCH_RADIUS_KM, today=Non
                     claim.get("water_direction") == "falling" else peak
                 ctx = uw.historical_context(ref["value"], [h for h in hist if h.get("statistic_id") == "00003"], ev)
                 ctx["compared_value"] = ref["value"]
+            except uw.QuotaExhausted:
+                raise
             except uw.SourceError as exc:
                 ctx = {"status": exc.kind}
         verdict, why = _assess(claim.get("category"), claim.get("water_direction"), tr, ctx, relevance)

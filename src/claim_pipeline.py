@@ -29,6 +29,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import date_extraction
+import http_utils
 import env_terms
 import satellite_verification as sv
 import water_verification as wv
@@ -170,7 +171,10 @@ def load_done(path):
 
 
 def run(input_path=DEFAULT_INPUT, output_path=DEFAULT_OUTPUT, limit=None, shard=0, num_shards=1,
-        only_hazard=True, **kwargs):
+        only_hazard=True, wait_on_quota=True, max_quota_wait=3700, sleep=time.sleep, **kwargs):
+    """``wait_on_quota``: when a source's quota is exhausted (HTTP 429 with a
+    long Retry-After) sleep until it resets and retry the same post, instead of
+    writing a bogus "Insufficient evidence"; otherwise stop the batch (resumable)."""
     with open(input_path, newline="", encoding="utf-8") as fh:
         rows = list(csv.DictReader(fh))
     if only_hazard:
@@ -183,9 +187,25 @@ def run(input_path=DEFAULT_INPUT, output_path=DEFAULT_OUTPUT, limit=None, shard=
     log.info(json.dumps({"event": "start", "rows": len(rows), "already_done": len(done), "todo": len(todo)}))
     with open(output_path, "a", encoding="utf-8") as out:
         for i, row in enumerate(todo, 1):
-            try:
-                rec = verify_post(row, **kwargs)
-            except Exception as exc:   # one bad row must not kill a long batch
+            while True:
+                try:
+                    rec = verify_post(row, **kwargs)
+                    break
+                except http_utils.QuotaExhausted as exc:
+                    log.warning(json.dumps({"event": "quota_exhausted", "url": exc.url, "retry_after_s": exc.retry_after,
+                                            "post_id": row.get("post_id"), "waiting": wait_on_quota}))
+                    if not wait_on_quota:
+                        rec = None
+                        break
+                    sleep(min(exc.retry_after, max_quota_wait) + 5)
+                except Exception as exc:
+                    rec = exc
+                    break
+            if rec is None:
+                counts["paused_on_quota"] = 1
+                break
+            if isinstance(rec, Exception):
+                exc = rec   # one bad row must not kill a long batch
                 log.error(json.dumps({"event": "row_error", "post_id": row.get("post_id"), "error": repr(exc)[:300]}))
                 continue
             out.write(json.dumps(rec, default=str) + "\n")
@@ -193,7 +213,8 @@ def run(input_path=DEFAULT_INPUT, output_path=DEFAULT_OUTPUT, limit=None, shard=
             counts[rec["verdict"]] = counts.get(rec["verdict"], 0) + 1
             if i % 25 == 0:
                 log.info(json.dumps({"event": "progress", "done": i, "of": len(todo), "elapsed_s": round(time.time() - t0, 1)}))
-    summary = {"event": "finish", "processed": sum(counts.values()), "verdicts": counts,
+    paused = bool(counts.pop("paused_on_quota", 0))
+    summary = {"event": "paused_on_quota" if paused else "finish", "processed": sum(counts.values()), "verdicts": counts,
                "elapsed_s": round(time.time() - t0, 1), "output": str(output_path)}
     log.info(json.dumps(summary))
     return summary
@@ -207,12 +228,15 @@ def main(argv=None):
     ap.add_argument("--shard", type=int, default=0)
     ap.add_argument("--num-shards", type=int, default=1)
     ap.add_argument("--all-posts", action="store_true", help="include posts the LLM marked as non-hazard")
+    ap.add_argument("--no-wait-on-quota", action="store_true",
+                    help="stop (resumable) instead of sleeping when an API quota is exhausted")
     a = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s", stream=sys.stderr)
     if not Path(a.input).exists():
         log.error(json.dumps({"event": "missing_input", "path": a.input}))
         return 2
-    run(a.input, a.output, a.limit, a.shard, a.num_shards, only_hazard=not a.all_posts)
+    run(a.input, a.output, a.limit, a.shard, a.num_shards, only_hazard=not a.all_posts,
+        wait_on_quota=not a.no_wait_on_quota)
     return 0
 
 

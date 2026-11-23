@@ -56,8 +56,12 @@ def get_json(url, params=None, headers=None, session=None, retries=3, backoff=1.
             if resp.status_code not in RETRY_STATUSES:
                 raise last
             retry_after = resp.headers.get("Retry-After") if hasattr(resp, "headers") else None
+            if retry_after and str(retry_after).isdigit() and float(retry_after) > MAX_RETRY_AFTER:
+                log.warning("HTTP 429 from %s; Retry-After %ss exceeds %ss -> quota exhausted", url, retry_after,
+                            MAX_RETRY_AFTER)
+                raise QuotaExhausted(float(retry_after), url)
             if retry_after and str(retry_after).isdigit() and attempt < retries:
-                wait = min(float(retry_after), MAX_RETRY_AFTER)
+                wait = float(retry_after)
                 log.warning("HTTP %s from %s; Retry-After %ss (waiting %ss)", resp.status_code, url, retry_after, wait)
                 sleep(wait)
                 continue
@@ -65,6 +69,15 @@ def get_json(url, params=None, headers=None, session=None, retries=3, backoff=1.
             log.warning("retry %d/%d for %s after %s", attempt + 1, retries, url, last.kind)
             sleep(backoff * (2 ** attempt))
     raise last
+
+
+class QuotaExhausted(SourceError):
+    """HTTP 429 whose Retry-After exceeds MAX_RETRY_AFTER (e.g. an hourly quota).
+    Callers should pause the whole batch rather than record a failed lookup."""
+
+    def __init__(self, retry_after, url=None):
+        super().__init__("rate_limited", f"quota exhausted; retry after {retry_after:.0f} s", 429, url)
+        self.retry_after = retry_after
 
 
 class DiskCache:

@@ -199,3 +199,10 @@ def test_trend():
     t = uw.trend(obs)
     assert t["change"] == 4.0 and abs(t["slope_per_hour"] - 1.0) < 1e-9
     assert uw.trend(obs[:2]) is None
+
+
+def test_long_retry_after_raises_quota_exhausted():
+    s = FakeSession([Resp(status=429, text="quota", headers={"Retry-After": "1779"})])
+    with pytest.raises(http_utils.QuotaExhausted) as e:
+        http_utils.get_json("http://x", session=s, sleep=lambda _: pytest.fail("must not sleep"))
+    assert e.value.retry_after == 1779 and e.value.kind == "rate_limited" and len(s.calls) == 1
