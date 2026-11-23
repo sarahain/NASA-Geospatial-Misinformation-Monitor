@@ -56,6 +56,34 @@ cat data/processed/claim_verification.shard*.jsonl > data/processed/claim_verifi
 Edit the commented `--partition/--account` lines. Jobs are restartable: a killed
 or requeued task resumes after its last written record.
 
+To run inside the Apptainer image instead of `.venv`, set `MONITOR_SIF`:
+
+```bash
+apptainer build monitor.sif deploy/apptainer/monitor.def
+MONITOR_SIF=$PWD/monitor.sif sbatch deploy/slurm/claim_pipeline_array.sbatch
+MONITOR_SIF=$PWD/monitor.sif sbatch deploy/slurm/ingest_usgs.sbatch
+```
+
+If Docker Hub rate-limits the base image (`toomanyrequests`), change `From:` in
+the `.def` to `mirror.gcr.io/library/python:3.11-slim`.
+
+### Local Slurm validation (single-node Slurm 21.08.5, 2 CPU, Ubuntu 22.04, 2026-11-23)
+
+These were run on a development VM, **not** on Kean infrastructure.
+
+| Job | Mode | Result |
+|---|---|---|
+| `claim_pipeline_array.sbatch --input tests/fixtures/synthetic_posts.csv` | `.venv` | 4 array tasks, exit 0, 2 posts each, ~2.6 s wall / 0.78 GB peak RSS per task |
+| same, resubmitted | `.venv` | every task reported `already_done: 2, todo: 0` (resume works) |
+| shard merge (`cat ... shard*.jsonl`) | - | 8 records, 8 unique claim IDs |
+| `claim_pipeline_array.sbatch` | Apptainer 1.3.6 image | 4 tasks, exit 0, same verdicts as `.venv` |
+| `ingest_usgs.sbatch` | `.venv` and Apptainer | live USGS continuous data for NJ + NYC written; FIRMS reported `no_key` (no key on the VM) |
+| `ner_gpu.sbatch` | no GPU node | rejected by `sbatch` (`Invalid generic resource`) as expected; forced onto CPU with `--gres=none`, the script ran and stopped because the HumAID corpus (`data/raw/events_set1`) is not on the VM |
+
+Gotcha seen on this VM: `slurmd` crashed with SIGFPE during hardware detection
+(hwloc). Setting `HWLOC_SYNTHETIC="package:1 core:2 pu:1"` in
+`/etc/default/slurmd` fixed it. Kean's admins will not need this on real nodes.
+
 ## GPU vs CPU
 
 The rule classifier, date extraction, USGS/FIRMS matching and spaCy small model

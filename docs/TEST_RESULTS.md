@@ -33,6 +33,8 @@ TEST_DATABASE_URL=postgresql://postgres:devpass@localhost:55432/misinfo_monitor 
 | `healthcheck.py` | OK; USGS 200, Nominatim 200, FIRMS reachable (401 for DEMO key, expected) |
 | Streamlit (`streamlit run app.py`) headless browser | Unified map, USGS monitoring and Health pages render with no JS errors |
 | `docker build -f deploy/docker/Dockerfile .` | built; `healthcheck.py --offline` OK inside the container. A rebuild after adding `.dockerignore` was blocked by Docker Hub rate limiting (HTTP 429) on the base image |
+| Local single-node Slurm 21.08.5: array, resume, ingestion, Apptainer mode | all jobs exit 0; details in `docs/HPC_DEPLOYMENT.md` (not Kean infrastructure) |
+| Streamlit evidence map + pipeline pages (real collection, author's laptop) | both render with no exceptions; 1,109 located claims, 66 USGS evidence gauges resolved |
 | FIRMS live ingestion | not run (no `FIRMS_MAP_KEY` here); covered by mocked tests |
 | `claim_pipeline.py` on the real collection (author's laptop, `FIRMS_MAP_KEY` + `USGS_API_KEY`) | 3,102 hazard posts -> 3,102 records, 0 duplicates, 0 records with a rate-limit/quota error; aggregates in `docs/WEEK6_PROGRESS.md` and `data/evaluation/claim_verification_summary.json` |
 

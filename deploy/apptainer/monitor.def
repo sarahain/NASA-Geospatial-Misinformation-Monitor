@@ -3,6 +3,8 @@
 #   apptainer build monitor.sif deploy/apptainer/monitor.def
 # Run (repo bind-mounted so data/ and .env stay outside the image):
 #   apptainer exec --bind $PWD:/work --pwd /work monitor.sif python src/claim_pipeline.py --limit 50
+# Slurm: MONITOR_SIF=$PWD/monitor.sif sbatch deploy/slurm/claim_pipeline_array.sbatch
+# Docker Hub rate limit? use  From: mirror.gcr.io/library/python:3.11-slim
 Bootstrap: docker
 From: python:3.11-slim
 
