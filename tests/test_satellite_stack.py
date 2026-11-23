@@ -53,3 +53,8 @@ def test_page_renders_whole_map_and_claim_focus(tmp_path):
     focus = at.selectbox(key="ss_focus")
     focus.set_value(focus.options[1]).run()
     assert not at.exception, [e.message for e in at.exception]
+    for mode in ("One satellite", "Compare two (swipe)"):
+        at.radio(key="ss_mode").set_value(mode).run()
+        assert not at.exception, [e.message for e in at.exception]
+    at.multiselect(key="ss_groups").set_value(["Proven"]).run()
+    assert not at.exception, [e.message for e in at.exception]
