@@ -24,7 +24,7 @@ from dashboard.data import load_summary  # noqa: E402
 st.markdown("""
 <style>
   #MainMenu, footer, header[data-testid="stHeader"] {visibility: hidden; height: 0;}
-  .block-container {padding-top: 0.6rem; padding-bottom: 2rem; max-width: 1400px;}
+  .block-container {padding-top: 0.6rem; padding-bottom: 2rem; max-width: 1680px;}
   [data-testid="stSidebarCollapsedControl"] {display: none;}
   h1 {font-size: 1.55rem; font-weight: 600; margin-bottom: 0.2rem;}
   h2 {font-size: 1.2rem; font-weight: 600; margin-top: 1.4rem;}
@@ -50,8 +50,13 @@ st.markdown(f"<div class='site-header'><span class='title'>NASA Geospatial Misin
 
 
 NAV = {
+    "Explore": [
+        st.Page("views/explorer.py", title="Evidence map", url_path="map-explorer", icon=":material/public:",
+                default=True),
+        st.Page("views/pipeline.py", title="Pipeline", url_path="pipeline", icon=":material/account_tree:"),
+    ],
     "Project": [
-        st.Page("views/overview.py", title="Overview", url_path="overview", default=True),
+        st.Page("views/overview.py", title="Overview", url_path="overview"),
         st.Page("views/data.py", title="Collected data", url_path="data"),
     ],
     "Monitoring": [

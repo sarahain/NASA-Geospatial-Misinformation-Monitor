@@ -18,7 +18,8 @@ PAGES = {"views/overview.py": "Overview", "views/live.py": "Live fire map", "vie
          "views/cases.py": "Case studies", "views/check.py": "Check a claim", "views/data.py": "Collected data",
          "views/sources.py": "Data sources & keys", "views/dataset.py": "Annotated dataset",
          "views/unified.py": "Unified environmental map", "views/usgs.py": "USGS water monitoring",
-         "views/science.py": "Scientific verification", "views/health.py": "System & API health"}
+         "views/science.py": "Scientific verification", "views/health.py": "System & API health",
+         "views/explorer.py": "Claim evidence map", "views/pipeline.py": "How a post becomes a verdict"}
 
 
 def goto(at, page):
@@ -131,7 +132,7 @@ def test_each_page_renders_without_exception(app, page):
 
 
 def test_overview_metrics_reflect_dataset(app):
-    app.run()
+    goto(app, "views/overview.py")
     labels = {m.label: m.value for m in app.metric}
     assert labels["Annotated posts"] == "3"
     assert labels["Wildfire posts (FIRMS-checkable)"] == "2"
