@@ -1,0 +1,66 @@
+{
+  "generated": "2026-11-23",
+  "records": 3102,
+  "unique_claims": 3102,
+  "model_version": [
+    "claim_pipeline-1.0+env_terms-1.0+water_verification-1.0"
+  ],
+  "verdicts": {
+    "Not verifiable using integrated sources": 1929,
+    "Supported": 437,
+    "Inconclusive": 427,
+    "Insufficient evidence": 309
+  },
+  "verdicts_by_category": {
+    "air_quality": {
+      "Not verifiable using integrated sources": 7
+    },
+    "flood": {
+      "Insufficient evidence": 280,
+      "Inconclusive": 144,
+      "Not verifiable using integrated sources": 110,
+      "Supported": 27
+    },
+    "hydrology": {
+      "Not verifiable using integrated sources": 1,
+      "Inconclusive": 1
+    },
+    "land_change": {
+      "Not verifiable using integrated sources": 97
+    },
+    "none": {
+      "Not verifiable using integrated sources": 180
+    },
+    "severe_weather": {
+      "Not verifiable using integrated sources": 1454
+    },
+    "wildfire": {
+      "Supported": 410,
+      "Inconclusive": 282,
+      "Not verifiable using integrated sources": 80,
+      "Insufficient evidence": 29
+    }
+  },
+  "scientific_sources": {
+    "None": 1929,
+    "NASA FIRMS (VIIRS + MODIS)": 721,
+    "USGS Water Data OGC API v1": 452
+  },
+  "claim_relevance": {
+    "verifiable_claim": 2487,
+    "not_environmental": 355,
+    "unverifiable_mention": 97,
+    "hypothetical_or_forecast": 88,
+    "question_or_rumor": 50,
+    "negated_or_denial": 17,
+    "figurative": 8
+  },
+  "rule_llm_category_agree": {
+    "True": 2253,
+    "False": 849
+  },
+  "review_status": {
+    "pending": 3102
+  },
+  "note": "Automated, unreviewed verdicts. Aggregates only; no post text. Not an accuracy measure."
+}

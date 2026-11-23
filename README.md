@@ -425,7 +425,7 @@ python src/ingest_jobs.py usgs-continuous --region "New Jersey"
 python src/claim_pipeline.py --limit 200          # resumable; writes data/processed/claim_verification.jsonl
 python src/evaluate_env_terms.py                  # rule-vs-LLM agreement (text-free output)
 streamlit run app.py
-python -m pytest -q                               # 225 tests
+python -m pytest -q                               # 237 tests (3 need TEST_DATABASE_URL)
 ```
 
 Docs: [audit](docs/DEVELOPMENT_AUDIT.md) · [Week 5](docs/WEEK5_PROGRESS.md) ·

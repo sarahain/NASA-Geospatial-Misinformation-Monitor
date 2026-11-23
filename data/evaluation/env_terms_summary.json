@@ -1,0 +1,20 @@
+{
+  "posts": 3329,
+  "llm_labelled_hazard_posts": 2615,
+  "rule_matches_llm_category": 2339,
+  "agreement_rate_vs_llm": 0.8945,
+  "rule_found_no_term": 385,
+  "relevance_counts": {
+    "verifiable_claim": 2620,
+    "not_environmental": 385,
+    "unverifiable_mention": 115,
+    "hypothetical_or_forecast": 104,
+    "question_or_rumor": 56,
+    "negated_or_denial": 39,
+    "figurative": 10
+  },
+  "note": "Agreement with LLM labels, which are NOT ground truth.",
+  "terms_version": "2026-11-19",
+  "classifier_version": "env_terms-1.0",
+  "vs_human_labels": "no human labels (data/annotations/manual_labels.csv) - not computed"
+}

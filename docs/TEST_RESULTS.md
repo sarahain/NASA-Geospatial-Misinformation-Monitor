@@ -1,4 +1,4 @@
-# Test results (2026-11-19)
+# Test results (2026-11-23)
 
 Environment: Ubuntu 22.04 VM, Python 3.10.12, 2 CPUs, no GPU, spaCy
 `en_core_web_sm`, PostGIS `postgis/postgis:16-3.4` in Docker.
@@ -13,13 +13,13 @@ TEST_DATABASE_URL=postgresql://postgres:devpass@localhost:55432/misinfo_monitor 
 | Suite | Tests | Result |
 |---|---|---|
 | Baseline before changes | 142 | 142 passed |
-| `tests/test_usgs_water.py` - stations, pagination, truncation, parameters, continuous/daily parsing, UTC, dates, dedupe, HTTP 400/429/network/non-JSON, cache, API key, percentiles, trend | 21 | passed |
-| `tests/test_env_terms_dates.py` - categories, hashtags, misspellings, abbreviations, negation, questions, rumours, forecasts, figurative, aliases, config-driven terms, LLM merge, event dates | 31 | passed |
-| `tests/test_water_verification.py` - supported / capped-inconclusive / contradicted / no station / inactive series / no data / API failure / future / missing coords / daily path for old events / drought / waterbody matching / pipeline routing + resume / wildfire without key | 13 | passed |
+| `tests/test_usgs_water.py` - stations, pagination, truncation, parameters, continuous/daily parsing, UTC, dates, dedupe, HTTP 400/429/network/non-JSON, cache, API key, percentiles, trend | 22 | passed |
+| `tests/test_env_terms_dates.py` - categories, hashtags, misspellings, abbreviations, negation, questions, rumours, forecasts, figurative, aliases, config-driven terms, sentence-scoped cues, YAML boolean-like terms, LLM merge, event dates | 39 | passed |
+| `tests/test_water_verification.py` - supported / capped-inconclusive / contradicted / no station / inactive series / no data / API failure / future / missing coords / daily path for old events / drought / waterbody matching / outside-US coverage / pipeline routing + resume / quota pause and resume / wildfire without key | 16 | passed |
 | `tests/test_ingest_jobs.py` - incremental USGS, failure bookkeeping, separate daily job, FIRMS retry + dedupe, no key, all products failing, TikTok adapter disabled, health check hides secrets | 8 | passed |
 | `tests/test_db_store.py` (PostGIS) - idempotent migrations, upsert dedupe, daily vs instant columns, ST_DWithin query, verification history, verdict CHECK | 3 | passed (skipped without `TEST_DATABASE_URL`) |
 | `tests/test_dashboard.py` - all 15 pages render, unified-map / verification / health metrics computed from data | 23 (7 new) | passed |
-| **Total** | **225** | **225 passed in 17.5 s** |
+| **Total** | **237** | **234 passed, 3 skipped (PostGIS, no `TEST_DATABASE_URL`) in 19 s; all 237 pass with PostGIS** |
 
 ## Live integration checks (real APIs, not part of the offline suite)
 
@@ -34,6 +34,7 @@ TEST_DATABASE_URL=postgresql://postgres:devpass@localhost:55432/misinfo_monitor 
 | Streamlit (`streamlit run app.py`) headless browser | Unified map, USGS monitoring and Health pages render with no JS errors |
 | `docker build -f deploy/docker/Dockerfile .` | built; `healthcheck.py --offline` OK inside the container. A rebuild after adding `.dockerignore` was blocked by Docker Hub rate limiting (HTTP 429) on the base image |
 | FIRMS live ingestion | not run (no `FIRMS_MAP_KEY` here); covered by mocked tests |
+| `claim_pipeline.py` on the real collection (author's laptop, `FIRMS_MAP_KEY` + `USGS_API_KEY`) | 3,102 hazard posts -> 3,102 records, 0 duplicates, 0 records with a rate-limit/quota error; aggregates in `docs/WEEK6_PROGRESS.md` and `data/evaluation/claim_verification_summary.json` |
 
 ## Model evaluation
 

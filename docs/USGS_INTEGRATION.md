@@ -87,6 +87,11 @@ non-JSON errors, cache hits/expiry, API-key header, historical percentiles
 - Most recent values are provisional.
 - Coverage is the US and territories only; the pipeline skips other locations
   without calling the API.
-- Without `USGS_API_KEY` the API rate-limits bursts (HTTP 429 seen after a few
-  hundred calls in a full-collection run). Get a free key at <https://api.waterdata.usgs.gov/signup/>
-  and put it in `.env`; the client honours `Retry-After` (capped at 60 s) and logs every retry.
+- The API allows 1,000 requests per hour (`x-ratelimit-limit`), counted per IP
+  without a key and per key with `USGS_API_KEY`. A full-collection run without a
+  key exhausted it (HTTP 429, `Retry-After` up to ~1,800 s). Get a free key at
+  <https://api.waterdata.usgs.gov/signup/> and put it in `.env` (the batch CLIs
+  load it). Short `Retry-After` values are waited out; longer ones raise
+  `QuotaExhausted`, and `claim_pipeline.py` sleeps until the reset and retries
+  the same post (or stops with `--no-wait-on-quota`) instead of recording a
+  failed lookup.
