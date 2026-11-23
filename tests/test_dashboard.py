@@ -108,7 +108,7 @@ def app(tmp_path, monkeypatch):
     monkeypatch.setattr(dd, "PROCESSED", root / "data" / "processed")
     monkeypatch.setattr(dd, "EVAL", root / "data" / "evaluation")
     monkeypatch.setattr(dd, "spacy_model", lambda: None)
-    monkeypatch.delenv("FIRMS_MAP_KEY", raising=False)
+    monkeypatch.setenv("FIRMS_MAP_KEY", "")  # empty, so app.py load_dotenv cannot fill it from a real .env
     import dashboard.live as dl
     monkeypatch.setattr(dl, "PROCESSED", root / "data" / "processed")
     monkeypatch.setattr(dl, "ENV_PATH", root / ".env")
@@ -159,7 +159,7 @@ def test_pages_show_empty_state_without_data(tmp_path, monkeypatch):
     monkeypatch.setattr(dd, "EVAL", tmp_path / "data" / "evaluation")
     monkeypatch.setattr(dl, "PROCESSED", tmp_path / "data" / "processed")
     monkeypatch.setattr(dl, "ENV_PATH", tmp_path / ".env")
-    monkeypatch.delenv("FIRMS_MAP_KEY", raising=False)
+    monkeypatch.setenv("FIRMS_MAP_KEY", "")  # empty, so app.py load_dotenv cannot fill it from a real .env
     import dashboard.unified as du
     monkeypatch.setattr(du, "PROCESSED", tmp_path / "data" / "processed")
     monkeypatch.setattr(du, "LIVE", tmp_path / "data" / "live")
