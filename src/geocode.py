@@ -60,7 +60,7 @@ def geocode_candidates(location, limit=5):
         results = _geolocator.geocode(location, exactly_one=False, limit=limit, addressdetails=True)
         time.sleep(REQUEST_DELAY)
     except Exception:
-        results = None
+        return []   # network/geocoder failure: do not cache it as "no such place"
 
     candidates = []
     for r in results or []:

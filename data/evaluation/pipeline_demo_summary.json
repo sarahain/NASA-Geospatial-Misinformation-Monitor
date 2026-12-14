@@ -1,0 +1,236 @@
+{
+  "profile": "demo",
+  "pipeline_version": "pipeline-1.0",
+  "fusion_config_hash": "ad7d98e0ee04",
+  "input": {
+    "path": "/Users/najatorchid/Documents/GitHub/NASA-Geospatial-Misinformation-Monitor/data/processed/x_llm_annotated.csv",
+    "origin": "LIVE_API (X API v2)",
+    "rows_read": 200
+  },
+  "config": {
+    "limit": 200,
+    "seed": 0,
+    "workers": 2,
+    "batch_size": 64,
+    "device": "mps",
+    "device_note": "using mps",
+    "ner_model": "spacy_sm",
+    "online": false,
+    "radius_km": null,
+    "hours": null
+  },
+  "counts": {
+    "rows_read": 200,
+    "duplicate_ids_dropped": 0,
+    "invalid_records": 0,
+    "invalid_reasons": {},
+    "valid_posts": 200,
+    "exact_duplicate_texts": 15,
+    "posts_with_ner_location": 194,
+    "categories": {
+      "wildfire": 59,
+      "land_change": 11,
+      "severe_weather": 86,
+      "flood": 36,
+      "none": 8
+    },
+    "claim_relevance": {
+      "verifiable_claim": 154,
+      "unverifiable_mention": 11,
+      "not_environmental": 22,
+      "hypothetical_or_forecast": 9,
+      "negated_or_denial": 1,
+      "question_or_rumor": 2,
+      "figurative": 1
+    },
+    "checkable_claims": 154,
+    "with_location_text": 200,
+    "location_source": {
+      "existing_annotation": 198,
+      "ner": 2
+    },
+    "date_method": {
+      "publication_date": 117,
+      "relative": 41,
+      "weekday": 19,
+      "explicit_us_numeric": 1,
+      "explicit_month_day": 19,
+      "explicit_day_month": 3
+    },
+    "geocode_status": {
+      "resolved": 185,
+      "not_cached_offline": 7,
+      "unresolved": 8
+    },
+    "geocoded": 185,
+    "geocoded_ambiguous": 16,
+    "evidence_retrieval": {
+      "cached_historical": 144,
+      "not_retrieved_offline": 10,
+      "not_applicable": 46
+    },
+    "claims_with_observations": 117,
+    "observations": 1481,
+    "observations_by_source": {
+      "NASA FIRMS active fire": 993,
+      "Open-Meteo archive (ERA5 reanalysis)": 110,
+      "NWS Local Storm Reports (IEM archive)": 186,
+      "NASA POWER daily meteorology": 178,
+      "USGS Water Data": 11,
+      "FloodNet NYC street sensors": 3
+    }
+  },
+  "rates": {
+    "geographic_resolution_rate_checkable": 0.948,
+    "evidence_retrieval_rate_checkable": 0.76,
+    "abstention_rate_six_outcomes": 0.896
+  },
+  "outcomes": {
+    "SUPPORTED": 16,
+    "CONTRADICTED": 0,
+    "INSUFFICIENT_EVIDENCE": 55,
+    "LOCATION_AMBIGUOUS": 75,
+    "DATE_AMBIGUOUS": 3,
+    "SOURCE_UNAVAILABLE": 5,
+    "OUT_OF_SCOPE": 46
+  },
+  "outcome_labels": {
+    "SUPPORTED": "Supported by available evidence",
+    "CONTRADICTED": "Contradicted by available evidence",
+    "INSUFFICIENT_EVIDENCE": "Insufficient evidence",
+    "LOCATION_AMBIGUOUS": "Location ambiguous",
+    "DATE_AMBIGUOUS": "Date ambiguous",
+    "SOURCE_UNAVAILABLE": "Source unavailable",
+    "OUT_OF_SCOPE": "Not a checkable claim"
+  },
+  "stages": [
+    {
+      "records": 200,
+      "skipped_done": 200,
+      "written": 0,
+      "failed": 0,
+      "interrupted": null,
+      "stage": "01_ingest",
+      "seconds": 0.003,
+      "rss_mb_before": 279.7,
+      "rss_mb_after": 279.8
+    },
+    {
+      "records": 200,
+      "skipped_done": 200,
+      "written": 0,
+      "failed": 0,
+      "interrupted": null,
+      "stage": "02_preprocess",
+      "seconds": 0.001,
+      "rss_mb_before": 279.8,
+      "rss_mb_after": 279.9
+    },
+    {
+      "stage": "03_ner",
+      "records": 200,
+      "skipped_done": 200,
+      "written": 0,
+      "failed": 0,
+      "interrupted": null,
+      "seconds": 0.0,
+      "model": "spacy_sm",
+      "device": "cpu",
+      "note": "",
+      "rss_mb_before": 279.9,
+      "rss_mb_after": 279.9
+    },
+    {
+      "records": 200,
+      "skipped_done": 200,
+      "written": 0,
+      "failed": 0,
+      "interrupted": null,
+      "stage": "04_event",
+      "seconds": 0.001,
+      "rss_mb_before": 279.9,
+      "rss_mb_after": 279.9
+    },
+    {
+      "records": 200,
+      "skipped_done": 200,
+      "written": 0,
+      "failed": 0,
+      "interrupted": null,
+      "stage": "05_location",
+      "seconds": 0.001,
+      "rss_mb_before": 279.9,
+      "rss_mb_after": 279.9
+    },
+    {
+      "records": 200,
+      "skipped_done": 200,
+      "written": 0,
+      "failed": 0,
+      "interrupted": null,
+      "stage": "06_date",
+      "seconds": 0.001,
+      "rss_mb_before": 279.9,
+      "rss_mb_after": 279.9
+    },
+    {
+      "records": 200,
+      "skipped_done": 200,
+      "written": 0,
+      "failed": 0,
+      "interrupted": null,
+      "stage": "07_geocode",
+      "seconds": 0.002,
+      "rss_mb_before": 279.9,
+      "rss_mb_after": 279.9
+    },
+    {
+      "records": 200,
+      "skipped_done": 200,
+      "written": 0,
+      "failed": 0,
+      "interrupted": null,
+      "stage": "08_evidence",
+      "seconds": 0.029,
+      "rss_mb_before": 330.5,
+      "rss_mb_after": 326.6
+    },
+    {
+      "records": 200,
+      "skipped_done": 200,
+      "written": 0,
+      "failed": 0,
+      "interrupted": null,
+      "stage": "09_verify",
+      "seconds": 0.006,
+      "rss_mb_before": 326.7,
+      "rss_mb_after": 328.5
+    }
+  ],
+  "peak_rss_mb": 328.5,
+  "notes": [
+    "Outcomes are automated assessments; none has been checked by a human reviewer.",
+    "Evidence scores are heuristic and uncalibrated; they are not probabilities of truth.",
+    "Offline runs use cached geocodes and stored historical evidence only."
+  ],
+  "started_at": "2026-12-14T13:43:13+00:00",
+  "wall_seconds": 0.47,
+  "hardware": {
+    "platform": "macOS-26.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.13.7",
+    "cpu_count": 8,
+    "torch": "2.14.1",
+    "cuda": false,
+    "cuda_count": 0,
+    "mps": true,
+    "slurm_job_id": null,
+    "slurm_cpus": null,
+    "ram_gb": 8.6
+  },
+  "git": {
+    "commit": "0f84ba7fb510f75930c71633bed5badde45db2ca",
+    "dirty": true
+  },
+  "stage_dir": "/Users/najatorchid/Documents/GitHub/NASA-Geospatial-Misinformation-Monitor/data/processed/pipeline/demo"
+}

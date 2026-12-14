@@ -50,9 +50,14 @@ st.markdown(f"<div class='site-header'><span class='title'>NASA Geospatial Misin
 
 
 NAV = {
+    "Final results": [
+        st.Page("views/overview_final.py", title="Research overview", url_path="research", default=True),
+        st.Page("views/investigate.py", title="Claim investigation", url_path="investigate"),
+        st.Page("views/results.py", title="Experimental results", url_path="results"),
+        st.Page("views/limitations.py", title="Limitations and exports", url_path="limitations"),
+    ],
     "Explore": [
-        st.Page("views/explorer.py", title="Evidence map", url_path="map-explorer", icon=":material/public:",
-                default=True),
+        st.Page("views/explorer.py", title="Evidence map", url_path="map-explorer", icon=":material/public:"),
         st.Page("views/satellites.py", title="Satellite layers", url_path="satellites", icon=":material/satellite_alt:"),
         st.Page("views/pipeline.py", title="Pipeline", url_path="pipeline", icon=":material/account_tree:"),
     ],
@@ -64,6 +69,14 @@ NAV = {
         st.Page("views/unified.py", title="Unified map", url_path="unified"),
         st.Page("views/usgs.py", title="USGS water monitoring", url_path="usgs"),
         st.Page("views/science.py", title="Scientific verification", url_path="science"),
+        st.Page("views/week7.py", title="Week 7 evidence trail", url_path="week7", icon=":material/troubleshoot:"),
+    ],
+    "Research": [
+        st.Page("views/fusion.py", title="Evidence fusion", url_path="fusion", icon=":material/merge_type:"),
+        st.Page("views/graph.py", title="Evidence graph", url_path="graph", icon=":material/hub:"),
+        st.Page("views/research_eval.py", title="Evaluation & data quality", url_path="research-eval",
+                icon=":material/science:"),
+        st.Page("views/hpc.py", title="HPC benchmarks", url_path="hpc", icon=":material/memory:"),
     ],
     "Satellite evidence": [
         st.Page("views/live.py", title="Live fire map", url_path="live"),

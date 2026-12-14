@@ -1,0 +1,22 @@
+# Week 8 topic expansion queries (same format as x_queries.txt: "label :: expression").
+# NOT executed. Preview with:
+#     python src/x_ingestion.py --query-file config/x_queries_week8.txt --dry-run
+# A paid run additionally needs X_BUDGET_USD (src/collection_budget.py) and --confirm-paid-run.
+# Each query requires a specific hazard phrase AND a concrete, checkable impact
+# so figurative uses are not returned (and not billed).
+
+smoke :: ("wildfire smoke" OR "smoke plume" OR "smoke advisory" OR "hazardous smoke") ("air quality" OR "AQI" OR "visibility" OR "school closed" OR "flights" OR "unhealthy" OR "stay indoors")
+
+air_quality :: ("air quality alert" OR "air quality index" OR "AQI" OR "PM2.5" OR "ozone alert") ("unhealthy" OR "hazardous" OR "very unhealthy" OR "code red" OR "code purple" OR "stay indoors")
+
+drought :: ("severe drought" OR "extreme drought" OR "exceptional drought" OR "drought emergency") ("reservoir" OR "water restrictions" OR "crop" OR "wells" OR "river level" OR "lake level" OR "dried up")
+
+extreme_heat :: ("heat wave" OR "heatwave" OR "excessive heat warning" OR "record high temperature" OR "heat dome") ("degrees" OR "record" OR "heat stroke" OR "cooling center" OR "power outage" OR "hospitalized")
+
+river_flood :: ("river flooding" OR "river crested" OR "river overflowed" OR "levee breach" OR "major flood stage") ("evacuation" OR "homes" OR "road closed" OR "feet" OR "gauge" OR "submerged")
+
+emergency_response :: ("search and rescue" OR "national guard deployed" OR "disaster declaration" OR "state of emergency") ("wildfire" OR "flood" OR "hurricane" OR "tornado" OR "storm")
+
+environmental_damage :: ("burn scar" OR "debris flow" OR "landslide" OR "coastal erosion" OR "oil spill") ("homes" OR "road closed" OR "evacuation" OR "acres" OR "destroyed" OR "damage")
+
+disputed_reports :: ("old video" OR "old footage" OR "not from" OR "fake video" OR "AI generated" OR "misleading") ("wildfire" OR "flood" OR "hurricane" OR "tornado") ("video" OR "photo" OR "footage")

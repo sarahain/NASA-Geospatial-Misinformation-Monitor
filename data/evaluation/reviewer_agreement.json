@@ -1,0 +1,9 @@
+{
+  "claims_in_queue": 200,
+  "labelled_by_reviewer1": 0,
+  "labelled_by_reviewer2": 0,
+  "labelled_by_both": 0,
+  "adjudicated": 0,
+  "gold_labels": 0,
+  "status": "blocked: no claim has labels from two reviewers"
+}

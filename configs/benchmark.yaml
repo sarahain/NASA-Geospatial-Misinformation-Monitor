@@ -1,0 +1,11 @@
+# Benchmark configuration (benchmarks/run_benchmarks.py). Override on the command line.
+seed: 0
+# Evidence-fusion scaling: synthetic benchmark claims (labelled SYNTHETIC_BENCHMARK; never
+# mixed with research data). Sizes above ~3,100 exceed the real corpus, so they use fixtures.
+fusion_sizes: [1000, 10000, 50000, 100000]
+fusion_workers: [1, 2, 4, 8]
+# NLP throughput on real posts (text is read locally and never written to results).
+nlp_records: 1000
+embedding_batch_sizes: [32, 128]
+spacy_processes: [1, 4]
+distance_pairs: 100000

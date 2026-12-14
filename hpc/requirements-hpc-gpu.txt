@@ -1,0 +1,6 @@
+# Added on top of requirements-hpc-cpu.txt for transformer NER / embeddings.
+# Install torch first, from the index that matches the node's CUDA driver (see hpc/setup_env.sh);
+# pip's default Linux wheel bundles a CUDA runtime and may not match the cluster.
+# STATUS: UNVERIFIED on Linux/CUDA. The same packages run on Apple Silicon (MPS) locally.
+torch>=2.1
+transformers>=4.40

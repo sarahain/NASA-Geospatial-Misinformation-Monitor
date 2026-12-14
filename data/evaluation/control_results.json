@@ -1,0 +1,40 @@
+{
+  "source": "NWS Local Storm Reports (IEM archive)",
+  "claims": 4,
+  "radius_km": 40.0,
+  "design": "same matcher on the true claim, the claim moved 2 degrees of latitude (~220 km), and the claim moved 30 days earlier",
+  "match_rate": {
+    "true": {
+      "matched": 4,
+      "rate": 1.0,
+      "ci95": [
+        0.51,
+        1.0
+      ]
+    },
+    "wrong_place": {
+      "matched": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.49
+      ]
+    },
+    "wrong_time": {
+      "matched": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.49
+      ]
+    }
+  },
+  "by_category": {
+    "flood": {
+      "true": 4,
+      "wrong_place": 0,
+      "wrong_time": 0,
+      "n": 4
+    }
+  }
+}

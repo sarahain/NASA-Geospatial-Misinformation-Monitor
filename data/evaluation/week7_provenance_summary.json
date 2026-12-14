@@ -1,0 +1,10 @@
+{
+  "claims": 3102,
+  "with_links": 864,
+  "supported": 437,
+  "single_family_dependence": 228,
+  "verdict_changes_as_posted": {
+    "Supported->Inconclusive": 167,
+    "unchanged": 270
+  }
+}

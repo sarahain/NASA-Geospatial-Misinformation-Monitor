@@ -1,0 +1,278 @@
+{
+  "experiment": "firms_controls",
+  "run_id": "firms_controls-20261214T004854Z",
+  "started_at": "2026-12-14T00:48:54+00:00",
+  "git": {
+    "commit": "0f84ba7fb510f75930c71633bed5badde45db2ca",
+    "dirty": true
+  },
+  "config": {
+    "max_keys": 200,
+    "flood_keys": 150,
+    "offline": false,
+    "half_width": 0.75
+  },
+  "config_hash": "196d2e1035d8",
+  "seed": 0,
+  "model": null,
+  "evaluation_split": null,
+  "datasets": {
+    "claim_verification.jsonl": {
+      "sha256": "d04c8961de5e7b58c2bbb8d41da35a431fd01a73d29189965c3cef306d6599de",
+      "bytes": 9133298
+    }
+  },
+  "hardware": {
+    "platform": "macOS-26.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.13.7",
+    "cpu_count": 8,
+    "torch": "2.14.1",
+    "cuda": false,
+    "cuda_count": 0,
+    "mps": true,
+    "slurm_job_id": null,
+    "slurm_cpus": null,
+    "ram_gb": 8.6
+  },
+  "results": {
+    "match_rates": {
+      "true": {
+        "queried": 200,
+        "usable": 199,
+        "by_radius_km": {
+          "5": {
+            "matched": 17,
+            "n": 199,
+            "rate": 0.085,
+            "ci95": [
+              0.054,
+              0.133
+            ]
+          },
+          "10": {
+            "matched": 32,
+            "n": 199,
+            "rate": 0.161,
+            "ci95": [
+              0.116,
+              0.218
+            ]
+          },
+          "25": {
+            "matched": 81,
+            "n": 199,
+            "rate": 0.407,
+            "ci95": [
+              0.341,
+              0.476
+            ]
+          },
+          "50": {
+            "matched": 127,
+            "n": 199,
+            "rate": 0.638,
+            "ci95": [
+              0.569,
+              0.702
+            ]
+          }
+        }
+      },
+      "unrelated_event_flood": {
+        "queried": 150,
+        "usable": 150,
+        "by_radius_km": {
+          "5": {
+            "matched": 4,
+            "n": 150,
+            "rate": 0.027,
+            "ci95": [
+              0.01,
+              0.067
+            ]
+          },
+          "10": {
+            "matched": 6,
+            "n": 150,
+            "rate": 0.04,
+            "ci95": [
+              0.018,
+              0.085
+            ]
+          },
+          "25": {
+            "matched": 24,
+            "n": 150,
+            "rate": 0.16,
+            "ci95": [
+              0.11,
+              0.227
+            ]
+          },
+          "50": {
+            "matched": 51,
+            "n": 150,
+            "rate": 0.34,
+            "ci95": [
+              0.269,
+              0.419
+            ]
+          }
+        }
+      },
+      "wrong_place": {
+        "queried": 200,
+        "usable": 199,
+        "by_radius_km": {
+          "5": {
+            "matched": 0,
+            "n": 199,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.019
+            ]
+          },
+          "10": {
+            "matched": 1,
+            "n": 199,
+            "rate": 0.005,
+            "ci95": [
+              0.001,
+              0.028
+            ]
+          },
+          "25": {
+            "matched": 19,
+            "n": 199,
+            "rate": 0.095,
+            "ci95": [
+              0.062,
+              0.144
+            ]
+          },
+          "50": {
+            "matched": 63,
+            "n": 199,
+            "rate": 0.317,
+            "ci95": [
+              0.256,
+              0.384
+            ]
+          }
+        }
+      },
+      "wrong_time": {
+        "queried": 200,
+        "usable": 200,
+        "by_radius_km": {
+          "5": {
+            "matched": 10,
+            "n": 200,
+            "rate": 0.05,
+            "ci95": [
+              0.027,
+              0.09
+            ]
+          },
+          "10": {
+            "matched": 26,
+            "n": 200,
+            "rate": 0.13,
+            "ci95": [
+              0.09,
+              0.184
+            ]
+          },
+          "25": {
+            "matched": 62,
+            "n": 200,
+            "rate": 0.31,
+            "ci95": [
+              0.25,
+              0.377
+            ]
+          },
+          "50": {
+            "matched": 112,
+            "n": 200,
+            "rate": 0.56,
+            "ci95": [
+              0.491,
+              0.627
+            ]
+          }
+        }
+      },
+      "wrong_year": {
+        "queried": 200,
+        "usable": 199,
+        "by_radius_km": {
+          "5": {
+            "matched": 11,
+            "n": 199,
+            "rate": 0.055,
+            "ci95": [
+              0.031,
+              0.096
+            ]
+          },
+          "10": {
+            "matched": 25,
+            "n": 199,
+            "rate": 0.126,
+            "ci95": [
+              0.087,
+              0.179
+            ]
+          },
+          "25": {
+            "matched": 71,
+            "n": 199,
+            "rate": 0.357,
+            "ci95": [
+              0.294,
+              0.425
+            ]
+          },
+          "50": {
+            "matched": 124,
+            "n": 199,
+            "rate": 0.623,
+            "ci95": [
+              0.554,
+              0.688
+            ]
+          }
+        }
+      }
+    },
+    "coverage_control": {
+      "query_date": "1999-09-28",
+      "archive_starts": [
+        "2000-11-01",
+        "2012-01-20"
+      ],
+      "claims": 50,
+      "firms_status": {
+        "no_coverage": 50
+      },
+      "outcomes": {
+        "SOURCE_UNAVAILABLE": 50
+      },
+      "contradicted": 0,
+      "requests_sent": 0
+    },
+    "requests_sent": 1915,
+    "failed_requests": 10,
+    "status": null
+  },
+  "limitations": [
+    "Posting time stands in for event time, as in the pipeline.",
+    "FIRMS also records persistent heat sources (industry, flares, agriculture); the wrong-time and wrong-year rates estimate how often such a source alone would produce a match.",
+    "Claims are automated extractions; no claim here has a human-verified truth label."
+  ],
+  "status": "completed",
+  "wall_seconds": 1344.927
+}

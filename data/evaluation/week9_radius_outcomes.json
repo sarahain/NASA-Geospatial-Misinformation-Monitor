@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-14T13:46:36+00:00",
+  "claims": 721,
+  "window_hours": 48.0,
+  "stored_detection_box_half_width_deg": 0.25,
+  "by_radius_km": {
+    "5": {
+      "SUPPORTED": 32,
+      "CONTRADICTED": 0,
+      "INSUFFICIENT_EVIDENCE": 498,
+      "LOCATION_AMBIGUOUS": 175,
+      "DATE_AMBIGUOUS": 16,
+      "SOURCE_UNAVAILABLE": 0,
+      "complete": true,
+      "note": ""
+    },
+    "10": {
+      "SUPPORTED": 63,
+      "CONTRADICTED": 0,
+      "INSUFFICIENT_EVIDENCE": 467,
+      "LOCATION_AMBIGUOUS": 175,
+      "DATE_AMBIGUOUS": 16,
+      "SOURCE_UNAVAILABLE": 0,
+      "complete": true,
+      "note": ""
+    },
+    "25": {
+      "SUPPORTED": 122,
+      "CONTRADICTED": 0,
+      "INSUFFICIENT_EVIDENCE": 408,
+      "LOCATION_AMBIGUOUS": 175,
+      "DATE_AMBIGUOUS": 16,
+      "SOURCE_UNAVAILABLE": 0,
+      "complete": true,
+      "note": ""
+    },
+    "50": {
+      "SUPPORTED": 160,
+      "CONTRADICTED": 0,
+      "INSUFFICIENT_EVIDENCE": 370,
+      "LOCATION_AMBIGUOUS": 175,
+      "DATE_AMBIGUOUS": 16,
+      "SOURCE_UNAVAILABLE": 0,
+      "complete": false,
+      "note": "lower bound: stored detections do not cover the full radius"
+    }
+  }
+}

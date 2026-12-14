@@ -1,0 +1,358 @@
+{
+  "generated_at": "2026-12-14T13:46:39+00:00",
+  "note": "No post text. Claim ids are X post ids.",
+  "abstention_reasons_top": [
+    {
+      "outcome": "LOCATION_AMBIGUOUS",
+      "category": "severe_weather",
+      "reason": "'...' is a state- or country-sized area, too coarse to match against point observations",
+      "claims": 661
+    },
+    {
+      "outcome": "INSUFFICIENT_EVIDENCE",
+      "category": "severe_weather",
+      "reason": "sources returned data but no observation matches the claimed place and time; missing observations are not evidence that the event did not occur",
+      "claims": 211
+    },
+    {
+      "outcome": "OUT_OF_SCOPE",
+      "category": "none",
+      "reason": "the post is not an asserted, checkable environmental claim (not_environmental)",
+      "claims": 180
+    },
+    {
+      "outcome": "INSUFFICIENT_EVIDENCE",
+      "category": "wildfire",
+      "reason": "sources returned data but no observation matches the claimed place and time; missing observations are not evidence that the event did not occur",
+      "claims": 167
+    },
+    {
+      "outcome": "INSUFFICIENT_EVIDENCE",
+      "category": "wildfire",
+      "reason": "some observations are consistent with the claim but the post is a forecast, warning or question rather than a report",
+      "claims": 164
+    },
+    {
+      "outcome": "INSUFFICIENT_EVIDENCE",
+      "category": "flood",
+      "reason": "sources returned data but no observation matches the claimed place and time; missing observations are not evidence that the event did not occur",
+      "claims": 159
+    },
+    {
+      "outcome": "SUPPORTED",
+      "category": "wildfire",
+      "reason": "observations from satellite_active_fire match the claimed place and time",
+      "claims": 121
+    },
+    {
+      "outcome": "LOCATION_AMBIGUOUS",
+      "category": "flood",
+      "reason": "'...' is a state- or country-sized area, too coarse to match against point observations",
+      "claims": 112
+    },
+    {
+      "outcome": "LOCATION_AMBIGUOUS",
+      "category": "severe_weather",
+      "reason": "the place '...' could not be resolved to coordinates",
+      "claims": 103
+    },
+    {
+      "outcome": "LOCATION_AMBIGUOUS",
+      "category": "wildfire",
+      "reason": "'...' is a state- or country-sized area, too coarse to match against point observations",
+      "claims": 84
+    },
+    {
+      "outcome": "OUT_OF_SCOPE",
+      "category": "land_change",
+      "reason": "the post is not an asserted, checkable environmental claim (unverifiable_mention)",
+      "claims": 82
+    },
+    {
+      "outcome": "INSUFFICIENT_EVIDENCE",
+      "category": "wildfire",
+      "reason": "some observations are consistent with the claim but they are indirect or too weak to decide",
+      "claims": 77
+    },
+    {
+      "outcome": "OUT_OF_SCOPE",
+      "category": "flood",
+      "reason": "the post is not an asserted, checkable environmental claim (not_environmental)",
+      "claims": 75
+    },
+    {
+      "outcome": "OUT_OF_SCOPE",
+      "category": "severe_weather",
+      "reason": "the post is not an asserted, checkable environmental claim (hypothetical_or_forecast)",
+      "claims": 72
+    },
+    {
+      "outcome": "SUPPORTED",
+      "category": "flood",
+      "reason": "observations from storm_report match the claimed place and time",
+      "claims": 64
+    }
+  ],
+  "wildfire_match_specificity": {
+    "place_days_matched_at_25km": 80,
+    "also_matched_30_days_earlier": 47,
+    "also_matched_365_days_earlier": 52,
+    "matched_in_neither_control": 22,
+    "reading": "a match that also appears on unrelated dates is likely a persistent heat source or a fire-prone area, so it is weak evidence for the specific claim"
+  },
+  "cases": {
+    "SUPPORTED": [
+      {
+        "claim_id": "2111324357628985680",
+        "category": "wildfire",
+        "outcome": "Supported by available evidence",
+        "place": "San Clemente, Orange County, California, United States",
+        "event_date": "2026-10-17",
+        "observations": 50,
+        "supporting": 47,
+        "heuristic_evidence_score": 0.872,
+        "strongest_observation": {
+          "source": "NASA FIRMS active fire",
+          "product": "VIIRS_NOAA20_NRT",
+          "distance_km": 6.04,
+          "time_offset_hours": -8.1,
+          "observation_time": "2026-10-16T21:04:00+00:00"
+        },
+        "explanation": "Supported by available evidence: observations from satellite_active_fire match the claimed place and time. Place used: San Clemente, Orange County, California, United States. Event date used: 2026-10-17 (taken from the posting date). 50 observation(s) examined: 47 supporting, 0 context, 0 contradicting. Strongest: NASA FIRMS active fire (VIIRS_NOAA20_NRT), 6.0 km from the claimed place, observed 2026-10-16T21:04:00+00:00. Heuristic evidence score 0.87 (uncalibrated; not a probability)."
+      },
+      {
+        "claim_id": "2109338078439682088",
+        "category": "severe_weather",
+        "outcome": "Supported by available evidence",
+        "place": "Candor, Montgomery County, North Carolina, United States",
+        "event_date": "2026-10-11",
+        "observations": 9,
+        "supporting": 5,
+        "heuristic_evidence_score": 0.842,
+        "strongest_observation": {
+          "source": "NWS Local Storm Reports (IEM archive)",
+          "product": "202610131717-KRAH-NWUS52-LSRRAH",
+          "distance_km": 1.49,
+          "time_offset_hours": 0.0,
+          "observation_time": "2026-10-11T14:15:00Z"
+        },
+        "explanation": "Supported by available evidence: observations from storm_report match the claimed place and time. Place used: Candor, Montgomery County, North Carolina, United States. Event date used: 2026-10-11 (taken from the posting date). 9 observation(s) examined: 5 supporting, 0 context, 0 contradicting. Strongest: NWS Local Storm Reports (IEM archive) (202610131717-KRAH-NWUS52-LSRRAH), 1.5 km from the claimed place, observed 2026-10-11T14:15:00Z. Heuristic evidence score 0.84 (uncalibrated; not a probability)."
+      },
+      {
+        "claim_id": "1982860176244797787",
+        "category": "flood",
+        "outcome": "Supported by available evidence",
+        "place": "White Settlement, Tarrant County, Texas, United States",
+        "event_date": "2025-10-24",
+        "observations": 11,
+        "supporting": 8,
+        "heuristic_evidence_score": 0.731,
+        "strongest_observation": {
+          "source": "NWS Local Storm Reports (IEM archive)",
+          "product": "202510271720-KFWD-NWUS54-LSRFWD",
+          "distance_km": 2.31,
+          "time_offset_hours": 24.0,
+          "observation_time": "2025-10-25T02:00:00Z"
+        },
+        "explanation": "Supported by available evidence: observations from storm_report match the claimed place and time. Place used: White Settlement, Tarrant County, Texas, United States. Event date used: 2025-10-24 (from 'oct 24'). 11 observation(s) examined: 8 supporting, 1 context, 0 contradicting. Strongest: NWS Local Storm Reports (IEM archive) (202510271720-KFWD-NWUS54-LSRFWD), 2.3 km from the claimed place, observed 2025-10-25T02:00:00Z. Heuristic evidence score 0.73 (uncalibrated; not a probability)."
+      }
+    ],
+    "CONTRADICTED": [],
+    "INSUFFICIENT_EVIDENCE": [
+      {
+        "claim_id": "1983621702136344736",
+        "category": "severe_weather",
+        "outcome": "Insufficient evidence",
+        "place": "Layton, Monroe County, Florida, 33001, United States",
+        "event_date": "2025-10-29",
+        "observations": 5,
+        "supporting": 1,
+        "heuristic_evidence_score": 0.499,
+        "strongest_observation": {
+          "source": "NWS Local Storm Reports (IEM archive)",
+          "product": "202510280850-KKEY-NWUS52-LSRKEY",
+          "distance_km": 26.07,
+          "time_offset_hours": -48.0,
+          "observation_time": "2025-10-27T02:51:00Z"
+        },
+        "explanation": "Insufficient evidence: some observations are consistent with the claim but they are indirect or too weak to decide. Place used: Layton, Monroe County, Florida, 33001, United States. Event date used: 2025-10-29 (taken from the posting date). 5 observation(s) examined: 1 supporting, 0 context, 0 contradicting. Strongest: NWS Local Storm Reports (IEM archive) (202510280850-KKEY-NWUS52-LSRKEY), 26.1 km from the claimed place, observed 2025-10-27T02:51:00Z. Heuristic evidence score 0.50 (uncalibrated; not a probability)."
+      },
+      {
+        "claim_id": "1983994257515126834",
+        "category": "wildfire",
+        "outcome": "Insufficient evidence",
+        "place": "Gracefield, La Vall\u00e9e-de-la-Gatineau, Outaouais, Qu\u00e9bec, Canada",
+        "event_date": "2025-10-30",
+        "observations": 0,
+        "supporting": 0,
+        "heuristic_evidence_score": 0.0,
+        "strongest_observation": null,
+        "explanation": "Insufficient evidence: sources returned data but no observation matches the claimed place and time; missing observations are not evidence that the event did not occur. Place used: Gracefield, La Vall\u00e9e-de-la-Gatineau, Outaouais, Qu\u00e9bec, Canada. Event date used: 2025-10-30 (taken from the posting date). No observation is attached to this claim. Heuristic evidence score 0.00 (uncalibrated; not a probability)."
+      },
+      {
+        "claim_id": "1984323598094324220",
+        "category": "flood",
+        "outcome": "Insufficient evidence",
+        "place": "Mount Dora, Lake County, Florida, 32757, United States",
+        "event_date": "2025-10-30",
+        "observations": 3,
+        "supporting": 0,
+        "heuristic_evidence_score": 0.0,
+        "strongest_observation": null,
+        "explanation": "Insufficient evidence: sources returned data but no observation matches the claimed place and time; missing observations are not evidence that the event did not occur. Place used: Mount Dora, Lake County, Florida, 32757, United States. Event date used: 2025-10-30 (from 'last night'). 3 observation(s) examined: 0 supporting, 0 context, 0 contradicting. Heuristic evidence score 0.00 (uncalibrated; not a probability)."
+      }
+    ],
+    "LOCATION_AMBIGUOUS": [
+      {
+        "claim_id": "2116187306331680771",
+        "category": "severe_weather",
+        "outcome": "Location ambiguous",
+        "place": "Jamaica",
+        "event_date": "2026-10-30",
+        "observations": 4,
+        "supporting": 0,
+        "heuristic_evidence_score": 0.0,
+        "strongest_observation": null,
+        "explanation": "Location ambiguous: 'Jamaica' is a state- or country-sized area, too coarse to match against point observations. Place used: Jamaica. Event date used: 2026-10-30 (taken from the posting date). 4 observation(s) examined: 0 supporting, 0 context, 0 contradicting. Heuristic evidence score 0.00 (uncalibrated; not a probability)."
+      },
+      {
+        "claim_id": "2110672037299823085",
+        "category": "flood",
+        "outcome": "Location ambiguous",
+        "place": "Istanbul\u2019s Esenyurt district",
+        "event_date": "2026-10-15",
+        "observations": 0,
+        "supporting": 0,
+        "heuristic_evidence_score": 0.0,
+        "strongest_observation": null,
+        "explanation": "Location ambiguous: the place 'Istanbul\u2019s Esenyurt district' could not be resolved to coordinates. Event date used: 2026-10-15 (taken from the posting date). No observation is attached to this claim. Heuristic evidence score 0.00 (uncalibrated; not a probability)."
+      },
+      {
+        "claim_id": "2109542774953725987",
+        "category": "wildfire",
+        "outcome": "Location ambiguous",
+        "place": "\u0928\u0947\u092a\u093e\u0932",
+        "event_date": "2026-10-12",
+        "observations": 0,
+        "supporting": 0,
+        "heuristic_evidence_score": 0.0,
+        "strongest_observation": null,
+        "explanation": "Location ambiguous: 'Nepal' is a state- or country-sized area, too coarse to match against point observations. Place used: \u0928\u0947\u092a\u093e\u0932. Event date used: 2026-10-12 (taken from the posting date). No observation is attached to this claim. Heuristic evidence score 0.00 (uncalibrated; not a probability)."
+      }
+    ],
+    "DATE_AMBIGUOUS": [
+      {
+        "claim_id": "1984338191051342310",
+        "category": "severe_weather",
+        "outcome": "Date ambiguous",
+        "place": "City of Kingston, Ulster County, New York, United States",
+        "event_date": "2025-10-31",
+        "observations": 8,
+        "supporting": 2,
+        "heuristic_evidence_score": 0.693,
+        "strongest_observation": {
+          "source": "NWS Local Storm Reports (IEM archive)",
+          "product": "202511011245-KALY-NWUS51-LSRALY",
+          "distance_km": 29.58,
+          "time_offset_hours": 0.0,
+          "observation_time": "2025-10-31T16:45:00Z"
+        },
+        "explanation": "Date ambiguous: the post refers to an earlier event without a resolvable date, so evidence could only be matched to the posting date. Place used: City of Kingston, Ulster County, New York, United States. Event date used: 2025-10-31 (taken from the posting date). 8 observation(s) examined: 2 supporting, 3 context, 0 contradicting. Strongest: NWS Local Storm Reports (IEM archive) (202511011245-KALY-NWUS51-LSRALY), 29.6 km from the claimed place, observed 2025-10-31T16:45:00Z. Heuristic evidence score 0.69 (uncalibrated; not a probability)."
+      },
+      {
+        "claim_id": "1972739056996884982",
+        "category": "wildfire",
+        "outcome": "Date ambiguous",
+        "place": "Peachland, Westbank First Nation #9, Regional District of Central Okanagan, British Columbia, Canada",
+        "event_date": "2025-09-29",
+        "observations": 9,
+        "supporting": 9,
+        "heuristic_evidence_score": 0.832,
+        "strongest_observation": {
+          "source": "NASA FIRMS active fire",
+          "product": "MODIS_SP",
+          "distance_km": 4.87,
+          "time_offset_hours": -20.6,
+          "observation_time": "2025-09-28T22:25:00+00:00"
+        },
+        "explanation": "Date ambiguous: the post refers to an earlier event without a resolvable date, so evidence could only be matched to the posting date. Place used: Peachland, Westbank First Nation #9, Regional District of Central Okanagan, British Columbia, Canada. Event date used: 2025-09-29 (taken from the posting date). 9 observation(s) examined: 9 supporting, 0 context, 0 contradicting. Strongest: NASA FIRMS active fire (MODIS_SP), 4.9 km from the claimed place, observed 2025-09-28T22:25:00+00:00. Heuristic evidence score 0.83 (uncalibrated; not a probability)."
+      },
+      {
+        "claim_id": "2115624662273310922",
+        "category": "flood",
+        "outcome": "Date ambiguous",
+        "place": "South Florida, Columbus, Cherokee County, Kansas, 66725, United States",
+        "event_date": "2026-10-29",
+        "observations": 3,
+        "supporting": 0,
+        "heuristic_evidence_score": 0.0,
+        "strongest_observation": null,
+        "explanation": "Date ambiguous: the post refers to an earlier event without a resolvable date, so evidence could only be matched to the posting date. Place used: South Florida, Columbus, Cherokee County, Kansas, 66725, United States. Event date used: 2026-10-29 (taken from the posting date). 3 observation(s) examined: 0 supporting, 0 context, 0 contradicting. Heuristic evidence score 0.00 (uncalibrated; not a probability)."
+      }
+    ],
+    "SOURCE_UNAVAILABLE": [
+      {
+        "claim_id": "1978087329953669392",
+        "category": "land_change",
+        "outcome": "Source unavailable",
+        "place": "Pacific Palisades, Los Angeles, Los Angeles County, California, 90272, United States",
+        "event_date": "2025-10-14",
+        "observations": 0,
+        "supporting": 0,
+        "heuristic_evidence_score": 0.0,
+        "strongest_observation": null,
+        "explanation": "Source unavailable: no integrated evidence source addresses the category 'land_change'. Place used: Pacific Palisades, Los Angeles, Los Angeles County, California, 90272, United States. Event date used: 2025-10-14 (taken from the posting date). No observation is attached to this claim. Heuristic evidence score 0.00 (uncalibrated; not a probability)."
+      },
+      {
+        "claim_id": "2111272521337106806",
+        "category": "air_quality",
+        "outcome": "Source unavailable",
+        "place": "San Clemente, Orange County, California, United States",
+        "event_date": "2026-10-17",
+        "observations": 0,
+        "supporting": 0,
+        "heuristic_evidence_score": 0.0,
+        "strongest_observation": null,
+        "explanation": "Source unavailable: no integrated evidence source addresses the category 'air_quality'. Place used: San Clemente, Orange County, California, United States. Event date used: 2026-10-17 (taken from the posting date). No observation is attached to this claim. Heuristic evidence score 0.00 (uncalibrated; not a probability)."
+      }
+    ],
+    "OUT_OF_SCOPE": [
+      {
+        "claim_id": "1984142364982833418",
+        "category": null,
+        "outcome": "Not a checkable claim",
+        "place": "Corazon Cemetery, San Remigio, Cebu",
+        "event_date": "2025-10-31",
+        "observations": 0,
+        "supporting": 0,
+        "heuristic_evidence_score": 0.0,
+        "strongest_observation": null,
+        "explanation": "Not a checkable claim: the post is not an asserted, checkable environmental claim (not_environmental)."
+      },
+      {
+        "claim_id": "1982178622929789360",
+        "category": "wildfire",
+        "outcome": "Not a checkable claim",
+        "place": "Marikina, Eastern Manila District, Metro Manila, Philippines",
+        "event_date": "2025-10-25",
+        "observations": 0,
+        "supporting": 0,
+        "heuristic_evidence_score": 0.0,
+        "strongest_observation": null,
+        "explanation": "Not a checkable claim: the post is not an asserted, checkable environmental claim (not_environmental)."
+      },
+      {
+        "claim_id": "2109613974014611967",
+        "category": "flood",
+        "outcome": "Not a checkable claim",
+        "place": "\u0928\u0947\u092a\u093e\u0932",
+        "event_date": "2026-10-12",
+        "observations": 0,
+        "supporting": 0,
+        "heuristic_evidence_score": 0.0,
+        "strongest_observation": null,
+        "explanation": "Not a checkable claim: the post is not an asserted, checkable environmental claim (unverifiable_mention)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "n": 100,
+  "nominatim_top1": {
+    "exact": 5,
+    "partial": 28,
+    "incorrect": 30,
+    "missing": 37,
+    "median_dist_km": 0.0,
+    "within_25km": 43
+  },
+  "resolver": {
+    "exact": 5,
+    "partial": 28,
+    "incorrect": 30,
+    "missing": 37,
+    "median_dist_km": 0.0,
+    "within_25km": 42
+  },
+  "reranker": {
+    "exact": 5,
+    "partial": 28,
+    "incorrect": 30,
+    "missing": 37,
+    "median_dist_km": 0.0,
+    "within_25km": 43
+  },
+  "reranker_changed_pick": 4,
+  "reranker_changed_verdict_bucket": 0,
+  "reranker_examples": [
+    {
+      "claim_id": "2",
+      "resolver": "Bihar School of Yoga, Lal Darwaza Main Road, Munger, Bihar, ",
+      "reranker": "Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharasht"
+    },
+    {
+      "claim_id": "19",
+      "resolver": "Bihar School of Yoga, Lal Darwaza Main Road, Munger, Bihar, ",
+      "reranker": "Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharasht"
+    },
+    {
+      "claim_id": "56",
+      "resolver": "Koonfur Galbeed \u062c\u0646\u0648\u0628 \u063a\u0631\u0628, Soomaaliya \u0627\u0644\u0635\u0648\u0645\u0627\u0644",
+      "reranker": "Barat Daya, George Town, Pulau Pinang, Malaysia"
+    },
+    {
+      "claim_id": "57",
+      "resolver": "St. Gallen, Schweiz/Suisse/Svizzera/Svizra",
+      "reranker": "Galle, Galle District, Southern Province, Sri Lanka"
+    }
+  ]
+}

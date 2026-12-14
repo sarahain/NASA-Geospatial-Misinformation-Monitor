@@ -1,0 +1,1110 @@
+claim_id,category,event_date,pipeline,text_only,proximity,quality,multi_source
+1984365935529263513,wildfire,2025-10-31,Supported,Supported,Supported,Inconclusive,Inconclusive
+1984327036739924462,wildfire,2025-10-31,Supported,Supported,Supported,Inconclusive,Inconclusive
+1984298563376201798,wildfire,2025-10-31,Supported,Not verifiable using integrated sources,Supported,Inconclusive,Inconclusive
+1984291146399633749,wildfire,2025-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1984251514089566399,wildfire,2025-10-31,Supported,Supported,Supported,Inconclusive,Inconclusive
+1984247623256014995,wildfire,2025-10-31,Supported,Not verifiable using integrated sources,Supported,Inconclusive,Inconclusive
+1984169247686193187,wildfire,2025-01-01,Supported,Not verifiable using integrated sources,Supported,Supported,Supported
+1984133018202611952,wildfire,2025-10-31,Supported,Not verifiable using integrated sources,Supported,Inconclusive,Inconclusive
+1984027564659372281,wildfire,2025-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983994257515126834,wildfire,2025-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983991244645683424,wildfire,2025-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983979722045260174,wildfire,2025-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983965416830726279,wildfire,2025-10-30,Supported,Supported,Supported,Inconclusive,Inconclusive
+1983946761900085681,wildfire,2025-10-30,Supported,Not verifiable using integrated sources,Supported,Inconclusive,Inconclusive
+1983946322051727381,wildfire,2025-10-30,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+1983784386236473493,wildfire,2025-10-29,Supported,Supported,Supported,Inconclusive,Inconclusive
+1983626425363263586,wildfire,2025-10-29,Supported,Supported,Supported,Inconclusive,Inconclusive
+1983608997719764995,wildfire,2025-10-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983596730554675668,wildfire,2025-10-29,Supported,Supported,Supported,Supported,Inconclusive
+1983589731255349643,wildfire,2025-10-28,Supported,Supported,Supported,Supported,Inconclusive
+1983541587155321193,wildfire,2025-10-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983345396383695228,wildfire,2025-10-29,Supported,Not verifiable using integrated sources,Supported,Inconclusive,Inconclusive
+1983280240144330851,wildfire,2025-10-28,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983224425043636375,wildfire,2025-10-28,Supported,Supported,Supported,Inconclusive,Inconclusive
+1983142927476949408,wildfire,2025-10-28,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983089495861014912,wildfire,2024-10-28,Supported,Supported,Supported,Inconclusive,Inconclusive
+1983058881346474426,wildfire,2025-10-27,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1984297209316188355,wildfire,2025-10-29,Supported,Supported,Supported,Supported,Inconclusive
+1984091406693281934,wildfire,2025-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1984084417443459477,wildfire,2025-01-02,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983984223397515721,wildfire,2025-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983972188060578220,wildfire,2025-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983919328442339598,wildfire,2025-10-30,Supported,Supported,Supported,Supported,Supported
+1983797414852223400,wildfire,2025-10-29,Supported,Supported,Supported,Supported,Supported
+1983766664400515307,wildfire,2025-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983682114227736600,wildfire,2025-10-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1984386144101155273,flood,2025-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Supported (additional evidence)
+1984377359428964741,flood,2025-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1984358324419301719,flood,2025-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1984381481943171452,flood,2025-10-31,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+1984337242735984683,flood,2025-10-31,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+1984072215441416455,flood,2025-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1984062320734073299,flood,2025-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Supported (additional evidence)
+1984037984665256139,flood,2025-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1984032852015772096,flood,2025-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983979002667921571,flood,2025-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1984318149936787510,wildfire,2025-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1984214791523885158,flood,2025-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1984213049423929559,flood,2025-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1984156056923336838,flood,2025-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1984149239203532902,flood,2025-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1984121834695197148,flood,2025-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1984100766819475918,flood,2025-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1984388579540549718,flood,2025-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1984348816556892595,flood,2025-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1984323598094324220,flood,2025-10-30,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+1984323403529019826,flood,2025-10-30,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+1984283984378122368,flood,2025-10-31,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+1984282569761001527,flood,2025-10-31,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Supported (additional evidence)
+1984168468124725656,flood,2025-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1984138348949336176,flood,2025-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1984102118824014335,flood,2025-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1984038608857104402,flood,2025-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983983528070017512,flood,2025-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983888349632065699,flood,2025-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983827557926760586,flood,2025-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983809641508413563,flood,2025-10-30,Insufficient evidence,Not verifiable using integrated sources,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983789827838636330,flood,2025-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983776722052116551,flood,2025-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983741645808886126,flood,2025-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983685285713211403,flood,2025-10-30,Insufficient evidence,Not verifiable using integrated sources,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983621114992493038,flood,2025-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983609873762832473,flood,2025-10-29,Insufficient evidence,Not verifiable using integrated sources,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983951728316969399,flood,2025-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1982935915954950477,wildfire,2025-10-27,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1982867740223209608,wildfire,2025-10-24,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1982795705182740942,wildfire,2025-10-27,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1982780456899649789,wildfire,2025-10-27,Supported,Supported,Supported,Supported,Supported
+1982220035801100393,wildfire,2025-10-25,Supported,Supported,Supported,Supported,Supported
+1982050859878912122,wildfire,2025-10-24,Supported,Supported,Supported,Supported,Inconclusive
+1981845412370907570,wildfire,2024-10-24,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1981758337063792903,wildfire,2025-10-24,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1981502875533791670,wildfire,2024-10-23,Supported,Supported,Supported,Supported,Inconclusive
+1981439256355639458,wildfire,2025-10-22,Supported,Supported,Supported,Supported,Supported
+1981431326956835232,wildfire,2025-10-23,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1981377089149251596,wildfire,2025-10-23,Supported,Supported,Supported,Supported,Supported
+1981306593137304025,wildfire,2025-10-23,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+1981260474986692989,wildfire,2025-10-23,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+1981189800804962787,wildfire,2025-07-24,Supported,Supported,Supported,Supported,Supported
+1981123866971033885,wildfire,2025-10-22,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1984341980353347806,flood,2025-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Supported (additional evidence)
+1984341902792278069,flood,2025-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1984066521543647410,wildfire,2025-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1984058452063482019,flood,2025-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983953244385575064,flood,2025-10-28,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983933946636464288,wildfire,2025-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983879829356474730,flood,2025-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983583234354012461,flood,2025-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983507837687849345,flood,2025-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983493694528348169,flood,2025-10-29,Insufficient evidence,Not verifiable using integrated sources,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983366390167024087,flood,2025-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983360801231483300,flood,2025-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983322911856615431,flood,2025-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983560205050011840,flood,2025-10-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983343144302469127,flood,2025-10-29,Insufficient evidence,Not verifiable using integrated sources,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983151969100579282,wildfire,2025-10-28,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1984309928480424097,flood,2025-10-31,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+1980651462415057389,wildfire,2025-10-21,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1980635264172052969,wildfire,2025-10-21,Supported,Supported,Supported,Inconclusive,Inconclusive
+1980628332673950045,wildfire,2025-10-21,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1980560337830322238,wildfire,2025-10-21,Supported,Supported,Supported,Inconclusive,Inconclusive
+1980433483077234738,wildfire,2025-10-21,Supported,Supported,Supported,Inconclusive,Inconclusive
+1980424607355076802,wildfire,2025-10-21,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1980403707809247552,wildfire,2025-10-20,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1980325761237008420,wildfire,2025-10-20,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1980312488085455258,wildfire,2025-10-20,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1980311833551446147,wildfire,2025-10-20,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1980272827132424427,wildfire,2025-10-20,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1980190769844527205,wildfire,2025-10-20,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1980134456242700667,wildfire,2025-10-20,Supported,Not verifiable using integrated sources,Supported,Inconclusive,Inconclusive
+1980091824992927942,wildfire,2025-10-20,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1980076605889286497,wildfire,2025-10-20,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1980076546636263710,wildfire,2025-10-20,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1979940708095000623,wildfire,2025-10-19,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1979910986233745521,wildfire,2025-01-01,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+1979676401310618046,wildfire,2025-10-18,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1979664698208555086,wildfire,2025-10-18,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1979455596253581543,wildfire,2025-10-18,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1979399263387029798,wildfire,2025-10-18,Supported,Supported,Supported,Inconclusive,Inconclusive
+1979240399169368413,wildfire,2025-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1979201073534341361,wildfire,2025-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1979192272219439255,wildfire,2025-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1979620759065755925,wildfire,2025-10-18,Supported,Supported,Supported,Inconclusive,Inconclusive
+1978290762279219296,wildfire,2025-10-15,Supported,Supported,Supported,Inconclusive,Inconclusive
+1978242208781262950,wildfire,2025-10-14,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1978242208659628045,wildfire,2025-10-14,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1978162875714719999,wildfire,2025-10-14,Supported,Not verifiable using integrated sources,Supported,Inconclusive,Inconclusive
+1978156240250220845,wildfire,2025-10-14,Supported,Supported,Supported,Inconclusive,Inconclusive
+1978150804696465409,wildfire,2025-10-13,Supported,Supported,Supported,Inconclusive,Inconclusive
+1978098251577381094,flood,2025-10-14,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1977961889901514818,wildfire,2025-10-14,Supported,Supported,Supported,Inconclusive,Inconclusive
+1977920035214463485,wildfire,2025-10-13,Supported,Supported,Supported,Inconclusive,Inconclusive
+1977885043503608086,wildfire,2025-10-13,Supported,Supported,Supported,Inconclusive,Inconclusive
+1977879321848013225,wildfire,2025-10-13,Supported,Supported,Supported,Inconclusive,Inconclusive
+1977878232574603322,wildfire,2025-10-13,Supported,Supported,Supported,Inconclusive,Inconclusive
+1977871601262592036,flood,2025-10-13,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1977870331625742361,flood,2025-10-13,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1977864715398209846,wildfire,2025-10-13,Supported,Supported,Supported,Inconclusive,Inconclusive
+1977864459872858518,wildfire,2025-10-13,Supported,Supported,Supported,Inconclusive,Inconclusive
+1977839774028177853,wildfire,2025-10-13,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1977837944141443466,wildfire,2025-10-13,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1977835940682059927,wildfire,2025-10-13,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1977834970597999003,wildfire,2025-10-13,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1977833754975445246,wildfire,2025-10-13,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1977832433430012177,wildfire,2025-10-13,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1984309211975573964,flood,2025-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1984307799871090723,flood,2025-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Supported (additional evidence)
+1983673845010858356,flood,2025-10-29,Insufficient evidence,Not verifiable using integrated sources,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983604830124859721,wildfire,2025-10-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983557033514160170,flood,2025-10-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983556964039938464,flood,2025-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983827943601402135,flood,2025-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983819293281116251,flood,2025-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983816271692230949,flood,2025-10-30,Insufficient evidence,Not verifiable using integrated sources,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983790807879418038,flood,2025-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983786798078947499,flood,2025-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983772273413943537,flood,2025-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983722034535485478,flood,2025-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983718579737653695,flood,2025-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983671390223188084,flood,2025-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983625059341340904,flood,2025-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983292497641267381,flood,2025-10-28,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+1983290713241726982,flood,2025-10-28,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983277600698204506,flood,2025-10-28,Insufficient evidence,Not verifiable using integrated sources,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983277597023670532,flood,2025-10-27,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983267980374114344,flood,2025-10-28,Insufficient evidence,Not verifiable using integrated sources,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983263705992441908,flood,2025-10-28,Insufficient evidence,Not verifiable using integrated sources,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983246074908156210,flood,2025-10-28,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983245693490999657,flood,2025-10-28,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983244635771166720,flood,2025-10-28,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983241429590913434,flood,2025-10-28,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983240853184282852,flood,2025-10-28,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983237011071807776,flood,2025-10-28,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983235845726650659,flood,2025-10-28,Insufficient evidence,Not verifiable using integrated sources,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983228571956195642,flood,2025-10-28,Insufficient evidence,Not verifiable using integrated sources,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983226762784813065,flood,2025-10-28,Insufficient evidence,Not verifiable using integrated sources,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983225915078312068,flood,2025-10-28,Insufficient evidence,Not verifiable using integrated sources,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983221312928481299,flood,2025-10-28,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983194572097233074,flood,2025-10-28,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1982706929136005267,flood,2025-10-27,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1979059037707866288,wildfire,2025-10-17,Supported,Supported,Supported,Supported,Supported
+1979046217851052187,wildfire,2025-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+1979037202672705870,wildfire,2025-10-17,Supported,Supported,Supported,Supported,Supported
+1979015483413111249,wildfire,2025-10-17,Supported,Not verifiable using integrated sources,Supported,Supported,Inconclusive
+1978890498052858311,wildfire,2025-10-16,Supported,Supported,Supported,Supported,Supported
+1978881559663869968,wildfire,2025-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+1978777022856876192,wildfire,2025-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1978660157249712485,wildfire,2025-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1978660152518529338,wildfire,2025-10-15,Supported,Supported,Supported,Inconclusive,Inconclusive
+1978650433187893286,wildfire,2025-10-16,Supported,Supported,Supported,Supported,Supported
+1978599692310044858,wildfire,2025-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1978599684517081297,wildfire,2025-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1978539394878337372,wildfire,2025-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1978457129800360375,wildfire,2025-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1978415604718583872,wildfire,2025-10-15,Supported,Supported,Supported,Supported,Supported
+1978250796371194291,wildfire,2025-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1978162675524788486,wildfire,2025-10-14,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1978076469176979844,wildfire,2025-10-14,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1977935271233478856,wildfire,2025-10-14,Supported,Supported,Supported,Inconclusive,Inconclusive
+1977935263809544495,wildfire,2025-10-13,Supported,Supported,Supported,Inconclusive,Inconclusive
+1977928627200073881,wildfire,2025-10-14,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1977874916012609880,wildfire,2025-10-13,Supported,Supported,Supported,Inconclusive,Inconclusive
+1977855183662235676,wildfire,2025-10-13,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1977785188919779801,wildfire,2025-10-13,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1977830884502888661,wildfire,2025-10-13,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1977447737315795252,flood,2025-10-12,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1977441639267438996,flood,2025-10-11,Supported,Supported,Supported,Supported,Inconclusive
+1977074172200468857,wildfire,2025-10-11,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1976394894135656520,wildfire,2025-10-09,Supported,Supported,Supported,Supported,Inconclusive
+1976263700895105267,wildfire,2025-10-09,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+1976261269863993489,wildfire,2025-10-09,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1976242288532590665,wildfire,2025-10-09,Supported,Supported,Supported,Supported,Inconclusive
+1975724164586828210,wildfire,2025-10-08,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1975718416284840227,wildfire,2025-10-08,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1975261814935200073,wildfire,2025-10-06,Supported,Supported,Supported,Inconclusive,Inconclusive
+1974599246327251161,wildfire,2025-10-04,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1973971977997275476,wildfire,2025-10-03,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1973927993434386932,wildfire,2025-10-03,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1973527378086248783,wildfire,2025-10-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1973396726607188453,wildfire,2025-10-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1973385733101748549,wildfire,2025-10-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1973103691876958521,wildfire,2025-09-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1973002457580974089,wildfire,2025-09-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1972889234341007816,wildfire,2025-09-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1972875823767044129,wildfire,2025-09-30,Supported,Supported,Supported,Supported,Supported
+1972846406751723579,wildfire,2025-09-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1972840031720202636,wildfire,2025-09-30,Supported,Supported,Supported,Inconclusive,Inconclusive
+1972815785165717955,wildfire,2025-09-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1972794068787999142,wildfire,2025-09-29,Supported,Supported,Supported,Supported,Supported
+1972790387430625550,wildfire,2025-09-29,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+1972787009463988474,wildfire,2025-09-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1972782785988628681,wildfire,2025-09-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1972776011033956739,wildfire,2025-09-29,Supported,Supported,Supported,Supported,Supported
+1972774339604091143,wildfire,2025-09-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1972769654549750203,wildfire,2025-09-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1972768905874526292,wildfire,2025-09-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1972756617767866624,wildfire,2025-09-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1972739056996884982,wildfire,2025-09-29,Supported,Supported,Supported,Supported,Supported
+1984281669902475363,flood,2025-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1984274407716716961,flood,2025-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983530126093820373,flood,2025-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983521412339143106,flood,2025-10-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983508217494720814,flood,2025-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983470403118075916,flood,2025-10-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983470314098233830,flood,2025-10-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983620020229095686,flood,2025-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983583242713448597,flood,2025-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983579295986696679,flood,2025-10-28,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983542645348831352,wildfire,2025-10-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983541834971263078,wildfire,2025-10-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1983532801883591162,flood,2025-10-28,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983134758507851794,flood,2025-10-28,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1983036021945119083,flood,2025-10-28,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1982940608600969393,flood,2025-10-27,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1982909944467689809,flood,2025-10-27,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1982861418388160517,flood,2025-10-27,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1982861290021486613,flood,2025-10-27,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1982860176840405434,flood,2025-10-24,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1982860176580375000,flood,2025-10-24,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1982860176483836097,flood,2025-10-24,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1982860176261562850,flood,2025-10-24,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1982860176257368093,flood,2025-10-24,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1982860176244797787,flood,2025-10-24,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1982042058484265097,flood,2025-10-25,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1984220451040829845,flood,2025-10-31,Insufficient evidence,Not verifiable using integrated sources,Insufficient evidence,Insufficient evidence,Insufficient evidence
+1977768794677207338,wildfire,2025-10-13,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1977754147114865082,wildfire,2025-10-13,Supported,Supported,Supported,Inconclusive,Inconclusive
+1977633377042710647,wildfire,2025-10-12,Supported,Supported,Supported,Inconclusive,Inconclusive
+1977449931003531534,wildfire,2025-10-12,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1977290361333858640,wildfire,2025-10-12,Supported,Supported,Supported,Supported,Inconclusive
+1977210574573359211,wildfire,2025-10-11,Supported,Supported,Supported,Inconclusive,Inconclusive
+1977150196925579714,wildfire,2025-10-11,Supported,Supported,Supported,Inconclusive,Inconclusive
+1977089689673670668,wildfire,2025-10-11,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1977049964824961436,wildfire,2025-10-11,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1977046806350442505,wildfire,2025-10-11,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1976848155707687352,wildfire,2025-10-11,Supported,Supported,Supported,Supported,Inconclusive
+1976800315866222678,wildfire,2025-10-11,Supported,Supported,Supported,Inconclusive,Inconclusive
+1976796485237842055,wildfire,2025-10-10,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1976759142875644046,wildfire,2025-10-10,Supported,Supported,Supported,Supported,Supported
+1976750198639804881,wildfire,2025-10-10,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1976710033476874326,wildfire,2025-10-10,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1976681859204419947,wildfire,2025-10-10,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1976677779048407058,wildfire,2025-10-10,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1976485806261805420,wildfire,2025-10-10,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1972708053205061991,wildfire,2025-09-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1972672771650949199,wildfire,2025-09-28,Supported,Supported,Supported,Supported,Inconclusive
+1972620394109550760,wildfire,2025-09-29,Supported,Supported,Supported,Inconclusive,Inconclusive
+1972572589806473291,wildfire,2025-09-29,Supported,Supported,Supported,Supported,Inconclusive
+1972506627598111096,wildfire,2025-09-28,Supported,Supported,Supported,Supported,Inconclusive
+1972401192098775434,wildfire,2025-09-28,Supported,Supported,Supported,Supported,Inconclusive
+1972395896991052203,wildfire,2025-09-28,Supported,Supported,Supported,Supported,Inconclusive
+1972379917011845606,wildfire,2025-09-28,Supported,Supported,Supported,Supported,Inconclusive
+1972361964438409548,wildfire,2025-09-28,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1972070018876920142,wildfire,2025-09-27,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1972068138729586800,wildfire,2025-09-27,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1972031346072559763,wildfire,2025-09-27,Supported,Supported,Supported,Supported,Supported
+1972003034017210455,wildfire,2025-09-27,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1971758204767138146,wildfire,2025-09-27,Supported,Supported,Supported,Supported,Supported
+1971757670869692735,wildfire,2025-09-27,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1971709633719832815,wildfire,2025-09-26,Supported,Supported,Supported,Supported,Supported
+1971639659072799093,wildfire,2025-09-26,Supported,Supported,Supported,Supported,Supported
+1971598385531806137,wildfire,2025-09-26,Supported,Supported,Supported,Supported,Supported
+1971584758053495029,wildfire,2025-09-26,Supported,Supported,Supported,Supported,Supported
+1971484941088067626,wildfire,2025-09-26,Supported,Supported,Supported,Supported,Supported
+1971455109646385236,wildfire,2025-09-26,Supported,Supported,Supported,Supported,Supported
+1971455024497819674,wildfire,2025-09-26,Supported,Supported,Supported,Supported,Supported
+1971454867475661146,wildfire,2025-09-26,Supported,Supported,Supported,Supported,Supported
+1971433796554949025,wildfire,2025-09-26,Supported,Supported,Supported,Supported,Supported
+1971430988191273247,wildfire,2025-09-26,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1971412337031565576,wildfire,2025-09-26,Supported,Supported,Supported,Supported,Supported
+1971411752647548968,wildfire,2025-09-26,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1971404350573490684,wildfire,2025-09-26,Supported,Supported,Supported,Supported,Supported
+1971401135597773086,wildfire,2025-09-26,Supported,Supported,Supported,Supported,Supported
+1971391701815333236,wildfire,2025-09-26,Supported,Supported,Supported,Supported,Supported
+1971390625649156132,wildfire,2025-09-26,Supported,Supported,Supported,Supported,Supported
+1971389580533432433,wildfire,2025-09-26,Supported,Supported,Supported,Supported,Supported
+1971388061704651181,wildfire,2025-09-26,Supported,Supported,Supported,Supported,Supported
+1971384412932915622,wildfire,2025-09-26,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1971382706719133913,wildfire,2025-09-26,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1970645868270190950,wildfire,2025-09-23,Supported,Supported,Supported,Supported,Supported
+1970604638345875967,wildfire,2025-09-23,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116991695791218931,wildfire,2026-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116946184317411678,wildfire,2026-11-01,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+2116930588175487182,wildfire,2006-10-26,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116791955007082694,wildfire,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116739033799745697,wildfire,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116737637511729551,wildfire,2026-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116685674342490171,wildfire,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116681669230961142,wildfire,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116576698502180906,wildfire,2026-10-31,Supported,Supported,Supported,Inconclusive,Inconclusive
+2116569146406162775,wildfire,2026-10-31,Supported,Supported,Supported,Inconclusive,Inconclusive
+2116549526680973813,wildfire,2026-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116458630056645025,wildfire,2026-10-31,Supported,Not verifiable using integrated sources,Supported,Inconclusive,Inconclusive
+2116385192839643643,wildfire,2026-10-31,Supported,Not verifiable using integrated sources,Supported,Supported,Inconclusive
+2116332461244252249,wildfire,2026-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116251324174291078,wildfire,2026-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116240567390568586,wildfire,2026-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116163767214252358,wildfire,2026-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115987053708189709,wildfire,2026-10-30,Supported,Supported,Supported,Inconclusive,Inconclusive
+2115963741246562602,wildfire,2026-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115855697460056236,wildfire,2026-10-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115813258917708032,wildfire,2026-10-29,Supported,Supported,Supported,Supported,Inconclusive
+2115598019978494165,wildfire,2026-10-29,Supported,Supported,Supported,Inconclusive,Inconclusive
+2115209425929883767,wildfire,2026-10-27,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115205984042029376,wildfire,2026-10-25,Supported,Not verifiable using integrated sources,Supported,Inconclusive,Inconclusive
+2115099844222083108,wildfire,2026-10-27,Supported,Supported,Supported,Inconclusive,Inconclusive
+2116993823293513903,wildfire,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116952366700499374,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116951565068361823,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116949405777428593,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116933829696934112,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116926082591129614,flood,2026-11-01,Supported,Supported,Supported,Supported,Inconclusive
+2116725680771674588,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116693474816999692,flood,2026-11-01,Supported,Supported,Supported,Supported,Inconclusive
+2116686362506047841,flood,2026-11-01,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116626975142064233,flood,2026-10-27,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116626135878676952,flood,2026-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116595355672613064,flood,2026-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116092766023209032,wildfire,2026-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115901998109249763,flood,2026-10-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115603416256794709,wildfire,2026-10-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115488942518616426,flood,2026-10-28,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115010574547296471,wildfire,2026-10-26,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2114842567582126231,flood,2026-10-26,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2114699814831054941,flood,2026-10-24,Supported,Supported,Supported,Supported,Inconclusive
+2114629855014801650,flood,2026-10-25,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2114628102206734421,wildfire,2026-10-26,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2114575254190264776,wildfire,2026-10-26,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2117000821380710611,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116929965610426534,flood,2020-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2117043797561364536,flood,2026-11-01,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+2117036464156574107,flood,2026-11-01,Supported,Supported,Supported,Supported,Inconclusive
+2117032411599090146,flood,2026-11-01,Supported,Supported,Supported,Supported,Inconclusive
+2117021878690935248,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2117016219182346552,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2117015568981102926,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2117008026809119022,flood,2025-11-04,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2117000784873226654,flood,2026-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116997047647928579,flood,2026-11-01,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116994684102849002,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116991097922826300,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116990687853863163,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116989686027542835,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116980904362996190,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116980209044099400,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116977222485442577,flood,2026-11-01,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116972570511888574,flood,2026-10-31,Supported,Supported,Supported,Supported,Inconclusive
+2116971181597196696,flood,2026-11-01,Supported,Supported,Supported,Supported,Inconclusive
+2116966580458271090,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116961705863352531,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116960382652719184,flood,2026-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116955986955305228,flood,2026-11-01,Supported,Supported,Supported,Supported,Inconclusive
+2116955080310034471,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116954196075532743,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116953388789182515,flood,2026-11-01,Supported,Supported,Supported,Supported,Inconclusive
+2116950921309503659,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116949878735843536,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116948084336808249,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116946070018175202,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116943642388525374,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116943184354066598,flood,2026-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116957506165780873,flood,2026-11-01,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2117033080871625202,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116959427823608149,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116938066543706522,flood,2026-11-01,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116920301841772636,flood,2026-11-01,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116894467995140200,flood,2026-10-31,Supported,Supported,Supported,Supported,Inconclusive
+2116885150466478459,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116881646171611398,flood,2026-11-01,Supported,Supported,Supported,Supported,Inconclusive
+2116854079435710467,flood,2026-11-01,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116847898147315941,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116840237439586615,flood,2026-11-01,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116829408996852137,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116823300496347342,flood,2026-11-01,Supported,Supported,Supported,Supported,Inconclusive
+2116819082234429883,flood,2026-11-01,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116802279311298896,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116793384123974084,flood,2026-11-01,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116788470714945953,flood,2026-11-01,Insufficient evidence,Not verifiable using integrated sources,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116757963293823417,flood,2026-11-01,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116750120179970460,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116746434837881313,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116739949068431651,flood,2026-11-01,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116722523455025231,wildfire,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116687867359703535,wildfire,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116622788173918481,flood,2026-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116597574983676100,wildfire,2026-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116535540967149583,flood,2026-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116508233409999215,flood,2026-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116499649460937126,flood,2026-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116474191235121435,flood,2026-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116429242263101533,flood,2026-10-30,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+2116429101426790624,flood,2026-10-30,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+2116417984197742873,flood,2026-10-31,Insufficient evidence,Not verifiable using integrated sources,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116417409452233200,flood,2026-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116414485288357973,flood,2026-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116410981962375311,wildfire,2026-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116390279905427675,flood,2026-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116854263091753250,wildfire,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116580708881924372,flood,2026-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116553135451938932,wildfire,2026-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116538253474210100,flood,2026-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116452426748461163,flood,2026-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115062253057683932,wildfire,2026-10-27,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115039668609650863,wildfire,2026-10-27,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115029029061275676,wildfire,2026-10-27,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115025141818077514,wildfire,2026-10-27,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2114879017945805220,wildfire,2026-10-26,Supported,Supported,Supported,Supported,Inconclusive
+2114872763059986691,wildfire,2026-10-27,Supported,Supported,Supported,Inconclusive,Inconclusive
+2114801696383901975,wildfire,2026-10-26,Supported,Supported,Supported,Inconclusive,Inconclusive
+2114790678425391415,wildfire,2026-10-26,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2114482155510272354,wildfire,2026-10-25,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2114466797122465994,wildfire,2026-10-25,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2114443401676435935,wildfire,2026-10-25,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2114204906496385363,wildfire,2026-10-25,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2113984295102517476,wildfire,2026-10-24,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2113981758010011888,wildfire,2026-10-24,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+2113831419411927513,wildfire,2026-10-24,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2113830628365905952,wildfire,2026-10-23,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2113824318538879367,wildfire,2026-10-24,Supported,Supported,Supported,Inconclusive,Inconclusive
+2113753002649776176,wildfire,2026-10-23,Supported,Supported,Supported,Supported,Supported
+2113752895011299444,wildfire,2026-10-23,Supported,Supported,Supported,Supported,Supported
+2113752758788788230,wildfire,2026-10-23,Supported,Supported,Supported,Supported,Supported
+2113752666039894396,wildfire,2026-10-23,Supported,Supported,Supported,Supported,Supported
+2113752327458840989,wildfire,2026-10-23,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+2114465523672949022,wildfire,2026-10-25,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2114453843320897765,wildfire,2026-10-25,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2114451741760778610,wildfire,2026-10-25,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2114417898127343948,wildfire,2026-10-25,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2114365773590499635,wildfire,2026-10-20,Supported,Supported,Supported,Inconclusive,Inconclusive
+2114232745501016501,wildfire,2026-10-25,Supported,Not verifiable using integrated sources,Supported,Inconclusive,Inconclusive
+2113683215378788478,flood,2026-10-23,Supported,Supported,Supported,Supported,Inconclusive
+2113626447487078568,flood,2026-10-23,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2113443546199908365,flood,2026-10-23,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2113418043313234357,flood,2026-10-22,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+2113411210695545011,flood,2026-10-22,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2113391675447869756,flood,2026-10-22,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2113349314881925254,flood,2026-10-22,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2113347682789896215,wildfire,2026-10-22,Supported,Supported,Supported,Inconclusive,Inconclusive
+2113330255272255587,wildfire,2026-10-22,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+2113044713548714372,wildfire,2026-10-21,Supported,Supported,Supported,Inconclusive,Inconclusive
+2113043901913444496,wildfire,2026-10-21,Supported,Supported,Supported,Inconclusive,Inconclusive
+2113040577008668747,wildfire,2026-10-21,Supported,Supported,Supported,Inconclusive,Inconclusive
+2113040169557200906,wildfire,2026-01-02,Supported,Supported,Supported,Inconclusive,Inconclusive
+2113023887743090896,wildfire,2026-10-21,Supported,Supported,Supported,Inconclusive,Inconclusive
+2113008795269955849,wildfire,2026-10-21,Supported,Supported,Supported,Inconclusive,Inconclusive
+2112991129226346832,wildfire,2026-10-20,Supported,Supported,Supported,Inconclusive,Inconclusive
+2112966051432370193,flood,2026-10-21,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2112853908557041855,wildfire,2026-10-21,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+2114426675085897888,flood,2026-10-24,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116586750504214651,wildfire,2026-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116489862144729104,flood,2026-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116481558424989932,flood,2026-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116439148227690497,flood,2026-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116390224989442314,flood,2026-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116305629333852334,flood,2026-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116938298547679493,flood,2026-11-01,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+2116936616354972127,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116935205529252134,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116935144325980392,flood,2026-11-01,Supported,Supported,Supported,Supported,Inconclusive
+2116933695055515713,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116926002815189196,flood,2026-11-01,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116922484364587260,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116922061863944465,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116911777019572615,flood,2026-11-01,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116897017746116697,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116889243679420637,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116815073481986289,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116804449964630393,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116796332468052443,flood,2026-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116789732688740855,flood,2026-10-31,Supported,Supported,Supported,Supported,Inconclusive
+2116861505736151288,flood,2026-11-01,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116834324960124964,flood,2026-11-01,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116830312961581509,flood,2026-11-01,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116373723502514560,flood,2026-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116353121903313172,flood,2026-10-31,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116352711134441692,flood,2026-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116333272900804643,flood,2026-10-31,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116285858240168140,flood,2026-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116240210648551854,flood,2026-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116201713564790929,flood,2026-10-26,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116158891662950664,flood,2026-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116152119841464553,flood,2026-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116144365001162884,flood,2026-10-25,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116142979991920712,flood,2026-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116133017538437588,flood,2026-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116120916656865343,flood,2026-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116080205836259598,wildfire,2026-10-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116073677229896017,flood,2026-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116047505343578494,flood,2026-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116044924361543731,flood,2026-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116043898455994753,flood,2026-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116033724982682023,flood,2026-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116030204552290523,flood,2026-10-22,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116012346976154096,flood,2026-10-30,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116000290109304978,flood,2026-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115982887145328858,wildfire,2026-03-04,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115971985545072828,flood,2026-10-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115783187297157612,flood,2026-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2113709699430559920,wildfire,2026-10-22,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2113638010092650797,wildfire,2026-10-23,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2113370443302191157,wildfire,2026-10-22,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2113349670768652663,wildfire,2026-10-22,Supported,Supported,Supported,Supported,Supported
+2113305180674367836,wildfire,2026-10-22,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2113293592072507733,wildfire,2026-10-22,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2113205227478483268,wildfire,2026-10-22,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+2113135498252189866,wildfire,2026-10-21,Supported,Supported,Supported,Inconclusive,Inconclusive
+2113010666181103797,wildfire,2026-10-21,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2112982253500608661,wildfire,2026-10-21,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2112790085066244439,wildfire,2026-04-30,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2112705224754233537,wildfire,2026-10-21,Supported,Supported,Supported,Supported,Supported
+2112601301997736399,wildfire,2026-01-04,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2112532760464363718,wildfire,2026-10-20,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+2112468883923947848,wildfire,2026-10-20,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2112788906705899587,wildfire,2026-10-21,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2112785771732025466,wildfire,2026-10-20,Supported,Supported,Supported,Inconclusive,Inconclusive
+2112673543792275643,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2112635574418813156,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2112561077657412006,wildfire,2026-10-20,Supported,Supported,Supported,Inconclusive,Inconclusive
+2112470245583868251,wildfire,2026-10-20,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2112373596610027594,wildfire,2026-10-20,Supported,Supported,Supported,Inconclusive,Inconclusive
+2112295652462088485,wildfire,2026-10-19,Supported,Supported,Supported,Inconclusive,Inconclusive
+2112261580230455682,wildfire,2026-10-19,Supported,Supported,Supported,Inconclusive,Inconclusive
+2112236144700338277,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2112032702064988646,wildfire,2026-10-19,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111979268267729235,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111945302907187383,wildfire,2026-10-18,Supported,Supported,Supported,Supported,Inconclusive
+2111943211346243771,wildfire,2026-10-18,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111928931779854629,wildfire,2026-10-18,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111898212088823912,flood,2026-10-13,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2111861146114248741,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111842718246699275,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111783708898595072,wildfire,2026-10-18,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111688422414786675,wildfire,2026-10-18,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111667088414650809,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Inconclusive
+2116768174167249102,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116747061232009696,flood,2026-11-01,Supported,Supported,Supported,Supported,Inconclusive
+2116746301505495084,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116732975182123429,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116729285515829679,flood,2026-11-01,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2116729100781961476,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116728481727869223,flood,2026-11-01,Supported,Supported,Supported,Supported,Inconclusive
+2116727776875356523,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116726900835967088,flood,2026-11-01,Supported,Supported,Supported,Supported,Inconclusive
+2116726123081990176,flood,2026-11-01,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+2116725945046331463,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116725656805671294,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116725628737376269,flood,2026-11-01,Supported,Supported,Supported,Supported,Inconclusive
+2116725524492058813,flood,2026-11-01,Supported,Supported,Supported,Supported,Inconclusive
+2116724588138864937,flood,2026-11-01,Supported,Supported,Supported,Supported,Inconclusive
+2116724396765089921,flood,2026-11-01,Supported,Supported,Supported,Supported,Inconclusive
+2116723940907233564,flood,2026-11-01,Supported,Supported,Supported,Supported,Inconclusive
+2116723844949921980,flood,2026-11-01,Supported,Supported,Supported,Supported,Inconclusive
+2116703774152544464,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116702384462139686,flood,2026-11-01,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2116701131296346522,flood,2026-11-01,Supported,Supported,Supported,Supported,Inconclusive
+2116790037241270374,wildfire,2026-11-01,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+2116758859628843508,flood,2026-11-01,Insufficient evidence,Not verifiable using integrated sources,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115884196657037616,flood,2026-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115857126904266836,flood,2026-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115820958468755554,flood,2026-10-28,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115798346275094528,flood,2026-10-25,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115781726395846836,flood,2026-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115777619459448904,flood,2026-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115771213037396393,flood,2026-10-28,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115770391734186254,flood,2026-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115769530110615807,wildfire,2026-10-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115767077978116420,flood,2026-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115760573811998955,flood,2026-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115759001401270404,wildfire,2026-10-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115746967028449574,flood,2026-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115717464051069377,flood,2026-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115717298871029784,flood,2026-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115711820338012300,flood,2026-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115695863628526055,flood,2026-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115694552321503435,flood,2026-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115691998636380371,flood,2026-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115678847001678074,flood,2026-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115677262494503067,flood,2026-10-29,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115650783152845282,wildfire,2026-10-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115631371318087704,flood,2026-10-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115624662273310922,flood,2026-10-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115601436591673450,flood,2026-10-29,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115480030201667845,flood,2026-10-28,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115474327948693645,flood,2026-10-28,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115547946079129770,flood,2026-10-28,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115477441326305639,flood,2026-10-28,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115476859098194003,flood,2026-10-28,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115471401591390406,flood,2026-10-24,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115434712713904542,flood,2026-10-28,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115425504031310105,flood,2026-10-28,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115414528921850169,flood,2026-10-28,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115413333847265345,flood,2026-10-28,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2115565027566747794,flood,2026-10-27,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2115011144008306920,wildfire,2026-10-27,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+1981329758605492473,wildfire,2025-10-23,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111593147893535152,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111586141589680221,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111579885806420460,wildfire,2026-01-12,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111577997522378938,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111549299662139524,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111544491886706723,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Inconclusive
+2111543123495330163,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111541523338940421,wildfire,2026-10-17,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+2111539264517448009,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111532823366541797,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111532738398302707,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111531159859421274,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111529385971126705,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111529176494755953,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111528134411702395,hydrology,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111522234279829989,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111519320195076589,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111517742809440293,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111517642972356993,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111503820434153851,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111503258640355671,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111502748428488954,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111502563761676603,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111501001219854396,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111496486970175681,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111492758959735170,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111484892462956682,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111476157669347774,wildfire,2026-10-17,Supported,Not verifiable using integrated sources,Supported,Supported,Supported
+2111459900190802271,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111457563698950354,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111444647604277727,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Inconclusive
+2111443889550737587,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111436778746077187,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111435634833600973,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111427348629455178,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111423174781137075,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111421141915144336,wildfire,2026-10-17,Supported,Not verifiable using integrated sources,Supported,Supported,Supported
+2111419956231623035,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111419858206199866,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111419779210948765,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111416367165391086,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111415971307311478,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111413397019574739,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111404360676540473,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111404236122497396,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111403566749344244,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111402819555323951,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111401856215998570,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111396890805727484,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111394300798132347,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111393793467388307,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111387945899106459,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111385769306702235,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111382139723813075,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111371815742259663,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111371342335369716,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111370069750247787,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Inconclusive
+2111606140454818237,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111579591110176816,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111540256310731010,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111536034039173225,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111510092835180709,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111510056768241687,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111498229414289629,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111497683152318802,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111491901039735046,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111491799483068756,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111473460085981447,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111472827119415552,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111471089385906681,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111470329700954166,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111464625749299249,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111462444988006641,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111460298007720243,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111453325870993838,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111438709094498365,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Inconclusive
+2111438656250462342,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111437066055700741,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111429742515700049,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111425678952305088,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111422928243802457,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111413570453860763,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111413086943125739,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111411318267789431,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111410921083986334,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111407300661715423,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111399700406440158,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111398566082015334,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111396958799642843,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111396865165893649,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111388485705666771,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111387123156652367,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111387011441643896,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111381668825350558,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111370059537068432,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111368856736321542,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111364983518908695,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111364284500619611,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111364276506038592,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111363599449149686,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111363287065747529,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111360543001133455,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111359485646193123,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111358553680216169,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111356516997779512,wildfire,2026-10-17,Supported,Not verifiable using integrated sources,Supported,Inconclusive,Inconclusive
+2111352309347151932,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111351971999556053,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111552846785335649,flood,2026-10-17,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2111502979769766243,flood,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111052457048478183,flood,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110998432102183354,flood,2026-10-16,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110941016672878975,flood,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110935809519993065,flood,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111390762789154965,flood,2026-10-13,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2111374155803398389,flood,2026-10-13,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2111366855361445979,flood,2026-10-17,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2111177586592338157,flood,2026-10-16,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2111094825915183424,flood,2026-10-16,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110858050215031172,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110837663041212602,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110823078028624164,flood,2026-10-09,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110818686470586496,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110765274391609753,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110757486756343915,flood,2026-10-15,Insufficient evidence,Not verifiable using integrated sources,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110755136670761126,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110702242059976959,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110686155557777577,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110684882515214791,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110676031183229116,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110672124922704142,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110657247525392726,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110647468224569541,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110647391900578165,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110641835349844055,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110638531718615123,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2111079577871347829,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110812955717558677,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110792319414710358,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110462796072935795,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110419362460979403,flood,2026-10-10,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110350599652860118,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110321529888084319,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2111367710160670775,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111366637815214456,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111366636049474002,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111363242702594412,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111361153427185883,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111347732384203008,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111340606266179794,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111333375135072585,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111327789119086693,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111324530933465208,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111324357628985680,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111323757243478277,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111320273542889506,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111316012499091897,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111313761583656979,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111313731057565915,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111309879868830129,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111309477995495506,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111306231713292632,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111306038657921409,wildfire,2026-10-17,Supported,Not verifiable using integrated sources,Supported,Inconclusive,Inconclusive
+2111304586833371540,wildfire,2026-10-17,Supported,Not verifiable using integrated sources,Supported,Supported,Supported
+2111298061637193808,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111294884371894302,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111293587208216860,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111284427682881598,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111283566575296614,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111282008152256975,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111278828257739074,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111278717158699361,wildfire,2026-10-17,Supported,Not verifiable using integrated sources,Supported,Supported,Supported
+2111277305184375063,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111277103589015717,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Inconclusive
+2111275347761148002,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Inconclusive
+2111275343919427735,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Inconclusive
+2111275085193466071,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111274881237041279,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Inconclusive
+2111268982095217150,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Inconclusive
+2111265698743779498,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111263817917231172,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Inconclusive
+2111263240596426945,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111262493532213659,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111260200304869617,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111255457956315251,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111251899194470837,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111251432381046943,wildfire,2026-10-17,Supported,Not verifiable using integrated sources,Supported,Inconclusive,Inconclusive
+2111249645229764662,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Inconclusive
+2111246268403961962,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Inconclusive
+2111242489705443579,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111235965071339959,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111233552654451096,wildfire,2026-10-16,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+2111228172796645426,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111223897635119140,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Inconclusive
+2111218539650494781,wildfire,2026-10-16,Supported,Not verifiable using integrated sources,Supported,Inconclusive,Inconclusive
+2111217769438130394,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111217391522705506,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111216115787424169,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111212318940147767,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Inconclusive
+2111206576111435995,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111206485485142112,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111205595751612418,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111193971082862961,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111350482341863583,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111348608641409123,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111346356065317112,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111345943522017383,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111345898227990879,wildfire,2026-10-17,Supported,Not verifiable using integrated sources,Supported,Inconclusive,Inconclusive
+2111343780079226902,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111343098735292767,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111340564230668485,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111338084239593643,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111337808937779593,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111336138484961771,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111334956198727866,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111334670549778616,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111333128656630080,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111332813706248598,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111327415922532432,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111323551454163153,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111322356769870274,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111321721051480281,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111321539979141175,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111317819472355677,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111315863748202772,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111313134527086675,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111311389826445709,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111309657746583610,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111309465207062554,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111297629611257925,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111294424991015197,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111293403912704391,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111290482290495808,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111289819892769087,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111287200814154175,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111285704609108113,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111279941706731558,wildfire,2026-10-17,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111279329329942784,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111278988832506151,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111277634994708939,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111277010333086020,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111276979911532935,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111276828048437530,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111276665561030744,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111276087799869896,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111275286645834130,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111274581181014419,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111274192310288806,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111272714531188762,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111271847274987579,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111271770309443714,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111271588179906612,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111271375021175085,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111271172364972319,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111270969029304361,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111270832156688575,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111270463028478435,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111270137017847924,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111269793693106457,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111269152484663304,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111268119717056971,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111201520288952594,flood,2026-10-16,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110935689671938522,flood,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110935689160204464,flood,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110935688904331441,flood,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110935688774308247,flood,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110935688740745300,flood,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110935688732377274,flood,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110935688606527531,flood,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110935687948095916,flood,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110935687943909613,flood,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110880227127673241,flood,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110795082014032099,flood,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110795081728893369,flood,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110795080269197664,flood,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110781426849255906,flood,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110775405724487819,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110769226076082304,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110769225308512342,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110769225308463464,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110769224930980206,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110766023292957061,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110765923036479892,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110721114649297272,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110565490691080351,flood,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110790830336422074,flood,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110626354240577699,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110628091337097554,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110626801978618021,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110624501259960338,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110621515905708181,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110616830926528680,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110613740299428024,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110601901394071983,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110566397826777113,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110559709979881769,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110555408347865454,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110554497248555334,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110550025982120164,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110538768465977705,flood,2026-10-15,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110487111027601645,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110469632289325537,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110469314205913536,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110458127694938201,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110451573373411720,flood,2026-10-13,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110416051011723343,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110415347585105986,flood,2026-10-14,Supported,Supported,Supported,Supported,Inconclusive
+2110409083299955197,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110372095863538015,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110345150870233198,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110267951018602617,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110189837512773868,flood,2026-10-14,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110166196469350453,flood,2026-10-11,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110083618257383482,flood,2026-10-13,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110239970548187574,flood,2026-10-09,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110094219125924328,flood,2026-10-11,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2110064272499679484,flood,2026-10-13,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2109819992946389419,flood,2026-10-12,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2109808277659996184,wildfire,2026-10-13,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2109769741174723014,flood,2026-10-11,Insufficient evidence,Not verifiable using integrated sources,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2109731831423652028,flood,2026-10-12,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2109687061431357552,flood,2026-10-12,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2109685882500329750,flood,2026-10-12,Insufficient evidence,Not verifiable using integrated sources,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2109684301575151751,flood,2026-10-12,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2109666400801636630,flood,2026-10-11,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2109635998846271927,flood,2026-10-11,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2109627702319702365,flood,2026-10-11,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2109623870638669946,flood,2026-10-12,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2109608331749040379,flood,2026-10-11,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2109601192179593364,flood,2026-10-12,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2109569868143919161,flood,2026-08-26,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2109546039611179480,flood,2026-10-12,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2109542774953725987,wildfire,2026-10-12,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111494965620506705,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111480646682148935,flood,2026-10-17,Insufficient evidence,Supported,Insufficient evidence,Insufficient evidence,Insufficient evidence
+2111191960166006932,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111191887050662107,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111189499954831720,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111166960604201296,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111163088041087296,wildfire,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111162706686542114,wildfire,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111154787890933821,wildfire,2026-10-15,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111148234387444005,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111136973477818398,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111135961694580739,wildfire,2026-10-15,Supported,Supported,Supported,Supported,Inconclusive
+2111110549656494110,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111107425944142010,wildfire,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111104337208328587,wildfire,2026-10-16,Inconclusive,Not verifiable using integrated sources,Inconclusive,Inconclusive,Inconclusive
+2111103750970757627,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111102362681004046,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111081772754637120,wildfire,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111080774808318123,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111067209649070198,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111060285540696236,wildfire,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111049621262807322,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111049602975584363,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111049602098950282,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111049592368185663,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111049579483259311,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111049578065617261,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111040780672573889,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111022432073236556,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Inconclusive
+2111021449066709293,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111020892079747261,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111020402600230958,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111020168201617736,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111018289140748482,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111018056910614546,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110988011726942246,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110985230169633111,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110984976632311987,wildfire,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110974069504115103,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110956472909578385,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2110955917521060136,wildfire,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110954883189010555,wildfire,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110954791367332041,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110951405695516842,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110951135167262910,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110948979336958102,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110946358790127825,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110945862603968522,wildfire,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110938816794034225,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110938779783467064,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2110936317127188629,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110934596783075752,wildfire,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110934547244474792,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110928208896172393,wildfire,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110927930083987505,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110922071538860325,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110920025833975893,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110903427748573671,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2110895713538216088,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110893516499177964,wildfire,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110891840853737524,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110873004720755170,wildfire,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110868407197262285,wildfire,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110867737421758748,wildfire,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110867635277574204,wildfire,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110858278544540036,wildfire,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110853355618648544,wildfire,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110853335695638733,wildfire,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2110851157900116022,wildfire,2026-10-15,Supported,Supported,Supported,Inconclusive,Inconclusive
+2110848218594496957,wildfire,2026-10-15,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111263396322504964,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111263254744092928,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111262610825834605,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111262361130787289,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111261839627612398,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111261498509033967,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111260839110189138,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111259254166282697,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111258546520133762,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Inconclusive
+2111257477605953966,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111257468122657061,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111256609452146797,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111256017149497809,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111255783036076142,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111254777916952778,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111253618997280798,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111253365116035473,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111253357377847625,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111252393862025442,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Inconclusive
+2111252296743211234,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111252286676824292,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111251189333459380,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111250964703523067,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111249874028994979,wildfire,2026-10-17,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111249417646821871,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111249405416284322,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111249037156364447,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111248892561850569,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111248725146222941,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111248630632055194,wildfire,2026-10-17,Supported,Not verifiable using integrated sources,Supported,Inconclusive,Inconclusive
+2111247814780911932,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111247006589239435,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111246100963463580,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111245875993276646,wildfire,2026-10-17,Supported,Supported,Supported,Supported,Supported
+2111245767251738626,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111245445884252312,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111245374660792778,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111245104560132255,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111245000721739825,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111244737327841405,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111244636316717139,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111243161410347212,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111242753757642925,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111242577659789425,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111242068710293621,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111240878282965136,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111240495422718152,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111239015034671388,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111238462858825855,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111238275461517786,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111238102366978296,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111237761495687615,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111236999650705695,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111236898899308730,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111236177655460155,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111236073720566241,wildfire,2026-10-16,Inconclusive,Supported,Inconclusive,Inconclusive,Inconclusive
+2111235666499559682,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111235505794736621,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111235227905384911,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111234035406278767,wildfire,2026-10-16,Supported,Supported,Supported,Supported,Supported
+2111227177786044792,wildfire,2026-10-16,Supported,Supported,Supported,Inconclusive,Inconclusive
+2111219627049337242,wildfire,2026-10-16,Supported,Not verifiable using integrated sources,Supported,Inconclusive,Inconclusive

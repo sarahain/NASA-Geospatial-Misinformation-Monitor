@@ -1,0 +1,88 @@
+{
+  "experiment": "ner_model_comparison",
+  "run_id": "ner_model_comparison-20261207T150743Z",
+  "started_at": "2026-12-07T15:07:43+00:00",
+  "git": {
+    "commit": "0f84ba7fb510f75930c71633bed5badde45db2ca",
+    "dirty": true
+  },
+  "config": {},
+  "config_hash": "44136fa355b3",
+  "seed": null,
+  "model": null,
+  "evaluation_split": "100 labelled HumAID tweets",
+  "datasets": {
+    "week3_location_test_hydrated.csv": {
+      "sha256": "71b0a7ffe0162f5125fa53a1fe21032d19403aa6ba0b90cb540a189326535569",
+      "bytes": 29943
+    }
+  },
+  "hardware": {
+    "platform": "macOS-26.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.13.7",
+    "cpu_count": 8,
+    "torch": "2.14.1",
+    "cuda": false,
+    "cuda_count": 0,
+    "mps": true,
+    "slurm_job_id": null,
+    "slurm_cpus": null,
+    "ram_gb": 8.6
+  },
+  "results": [
+    {
+      "model": "spacy_sm",
+      "hf_name": "en_core_web_sm",
+      "params_millions": 12,
+      "status": "ok",
+      "device": "cpu",
+      "n": 100,
+      "exact_pct": 52.0,
+      "partial_pct": 12.0,
+      "incorrect_pct": 7.0,
+      "missing_pct": 29.0,
+      "extracted_any_pct": 64.0,
+      "load_seconds": 0.244,
+      "inference_seconds": 0.281,
+      "tweets_per_second": 356.0
+    },
+    {
+      "model": "distilbert_ner",
+      "hf_name": "dslim/distilbert-NER",
+      "params_millions": 66,
+      "status": "ok",
+      "device": "mps",
+      "n": 100,
+      "exact_pct": 54.0,
+      "partial_pct": 26.0,
+      "incorrect_pct": 11.0,
+      "missing_pct": 9.0,
+      "extracted_any_pct": 84.0,
+      "load_seconds": 20.982,
+      "inference_seconds": 2.877,
+      "tweets_per_second": 34.8
+    },
+    {
+      "model": "bert_base_ner",
+      "hf_name": "dslim/bert-base-NER",
+      "params_millions": 108,
+      "status": "ok",
+      "device": "mps",
+      "n": 100,
+      "exact_pct": 58.0,
+      "partial_pct": 16.0,
+      "incorrect_pct": 15.0,
+      "missing_pct": 11.0,
+      "extracted_any_pct": 82.0,
+      "load_seconds": 0.981,
+      "inference_seconds": 0.757,
+      "tweets_per_second": 132.1
+    }
+  ],
+  "limitations": [
+    "100 tweets from 2016-2018 events; scores are location extraction only"
+  ],
+  "status": "completed",
+  "wall_seconds": 27.504
+}

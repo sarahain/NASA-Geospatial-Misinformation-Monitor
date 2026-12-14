@@ -1,0 +1,301 @@
+{
+  "total_target_posts": 5000,
+  "generated": "week7_collection_plan-1.0",
+  "endpoint": "https://api.twitter.com/2/tweets/search/all (full-archive; 403 = no archive access)",
+  "items": [
+    {
+      "event_id": "wildfire_2026-10-16_035",
+      "category": "wildfire",
+      "priority": 5.58,
+      "query": "(wildfire OR fire OR brush fire OR evacuation OR containment) (\"south Orange County\" OR Queens OR Ridgewood) -is:retweet",
+      "start_time": "2026-10-13T00:00:00Z",
+      "end_time": "2026-11-02T23:59:59Z",
+      "existing_checkable_claims": 17,
+      "existing_claims": 17,
+      "n_supported": 15,
+      "top_locations": [
+        [
+          "south Orange County",
+          13
+        ],
+        [
+          "South Orange County",
+          2
+        ],
+        [
+          "Queens",
+          1
+        ]
+      ],
+      "evidence": {
+        "firms": "covered",
+        "usgs": null,
+        "floodnet": true
+      },
+      "target_posts": 888,
+      "est_posts_retrieved": 888,
+      "est_relevant": 350.8,
+      "est_checkable_claims": 115.8,
+      "est_cost_usd_at_0.005": 4.44,
+      "cost_note": "estimate; verify unit price at console.x.com"
+    },
+    {
+      "event_id": "flood_2025-10-29_060",
+      "category": "flood",
+      "priority": 4.85,
+      "query": "(flood OR flooding OR flash flood OR street flooding OR evacuation) (\"Bed-Stuy, Brooklyn\" OR Bed-Stuy OR \"New York City\") -is:retweet",
+      "start_time": "2025-10-26T00:00:00Z",
+      "end_time": "2025-11-03T23:59:59Z",
+      "existing_checkable_claims": 15,
+      "existing_claims": 15,
+      "n_supported": 0,
+      "top_locations": [
+        [
+          "NYC",
+          5
+        ],
+        [
+          "Bed-Stuy, Brooklyn",
+          3
+        ],
+        [
+          "New York City",
+          3
+        ]
+      ],
+      "evidence": {
+        "firms": "n/a",
+        "usgs": true,
+        "floodnet": true
+      },
+      "target_posts": 772,
+      "est_posts_retrieved": 772,
+      "est_relevant": 304.9,
+      "est_checkable_claims": 100.6,
+      "est_cost_usd_at_0.005": 3.86,
+      "cost_note": "estimate; verify unit price at console.x.com"
+    },
+    {
+      "event_id": "wildfire_2025-09-26_045",
+      "category": "wildfire",
+      "priority": 2.67,
+      "query": "(wildfire OR fire OR brush fire OR evacuation OR containment) (Peachland OR \"Peachland, B.C.\" OR \"Okanagan Valley\") -is:retweet",
+      "start_time": "2025-09-23T00:00:00Z",
+      "end_time": "2025-10-04T23:59:59Z",
+      "existing_checkable_claims": 18,
+      "existing_claims": 18,
+      "n_supported": 17,
+      "top_locations": [
+        [
+          "Peachland",
+          12
+        ],
+        [
+          "Peachland, B.C.",
+          3
+        ],
+        [
+          "Okanagan Valley",
+          1
+        ]
+      ],
+      "evidence": {
+        "firms": "covered",
+        "usgs": null,
+        "floodnet": false
+      },
+      "target_posts": 425,
+      "est_posts_retrieved": 425,
+      "est_relevant": 167.9,
+      "est_checkable_claims": 55.4,
+      "est_cost_usd_at_0.005": 2.12,
+      "cost_note": "estimate; verify unit price at console.x.com"
+    },
+    {
+      "event_id": "wildfire_2026-10-16_036",
+      "category": "wildfire",
+      "priority": 2.62,
+      "query": "(wildfire OR fire OR brush fire OR evacuation OR containment) (California OR \"Fox Ranch in California\" OR \"San Clemente & San Juan Capistrano, California\") -is:retweet",
+      "start_time": "2026-10-13T00:00:00Z",
+      "end_time": "2026-11-04T23:59:59Z",
+      "existing_checkable_claims": 18,
+      "existing_claims": 18,
+      "n_supported": 16,
+      "top_locations": [
+        [
+          "California",
+          16
+        ],
+        [
+          "Fox Ranch in California",
+          1
+        ],
+        [
+          "San Clemente & San Juan Capistrano, California",
+          1
+        ]
+      ],
+      "evidence": {
+        "firms": "covered",
+        "usgs": null,
+        "floodnet": false
+      },
+      "target_posts": 417,
+      "est_posts_retrieved": 417,
+      "est_relevant": 164.7,
+      "est_checkable_claims": 54.4,
+      "est_cost_usd_at_0.005": 2.08,
+      "cost_note": "estimate; verify unit price at console.x.com"
+    },
+    {
+      "event_id": "wildfire_2025-09-29_064",
+      "category": "wildfire",
+      "priority": 2.61,
+      "query": "(wildfire OR fire OR brush fire OR evacuation OR containment) (\"Los Angeles\" OR \"Los Angeles County\" OR \"Orange County\") -is:retweet",
+      "start_time": "2025-09-26T00:00:00Z",
+      "end_time": "2025-11-03T23:59:59Z",
+      "existing_checkable_claims": 39,
+      "existing_claims": 39,
+      "n_supported": 29,
+      "top_locations": [
+        [
+          "Los Angeles",
+          7
+        ],
+        [
+          "Los Angeles County",
+          7
+        ],
+        [
+          "Orange County",
+          4
+        ]
+      ],
+      "evidence": {
+        "firms": "covered",
+        "usgs": null,
+        "floodnet": false
+      },
+      "target_posts": 415,
+      "est_posts_retrieved": 415,
+      "est_relevant": 163.9,
+      "est_checkable_claims": 54.1,
+      "est_cost_usd_at_0.005": 2.08,
+      "cost_note": "estimate; verify unit price at console.x.com"
+    },
+    {
+      "event_id": "flood_2026-10-31_032",
+      "category": "flood",
+      "priority": 2.4,
+      "query": "(flood OR flooding OR flash flood OR street flooding OR evacuation) (\"Pearl River County, Mississippi\" OR \"Pearl River County\" OR \"Pearl River County, MS\") -is:retweet",
+      "start_time": "2026-10-28T00:00:00Z",
+      "end_time": "2026-11-04T23:59:59Z",
+      "existing_checkable_claims": 30,
+      "existing_claims": 30,
+      "n_supported": 14,
+      "top_locations": [
+        [
+          "Pearl River County, Mississippi",
+          15
+        ],
+        [
+          "Pearl River County, MS",
+          5
+        ],
+        [
+          "Pearl River County",
+          3
+        ]
+      ],
+      "evidence": {
+        "firms": "n/a",
+        "usgs": true,
+        "floodnet": false
+      },
+      "target_posts": 382,
+      "est_posts_retrieved": 382,
+      "est_relevant": 150.9,
+      "est_checkable_claims": 49.8,
+      "est_cost_usd_at_0.005": 1.91,
+      "cost_note": "estimate; verify unit price at console.x.com"
+    },
+    {
+      "event_id": "wildfire_2025-09-28_038",
+      "category": "wildfire",
+      "priority": 2.24,
+      "query": "(wildfire OR fire OR brush fire OR evacuation OR containment) (\"Weed, Siskiyou County\" OR Weed OR \"Weed, California\") -is:retweet",
+      "start_time": "2025-09-25T00:00:00Z",
+      "end_time": "2025-10-02T23:59:59Z",
+      "existing_checkable_claims": 6,
+      "existing_claims": 6,
+      "n_supported": 6,
+      "top_locations": [
+        [
+          "Weed, Siskiyou County",
+          3
+        ],
+        [
+          "Weed, California",
+          1
+        ],
+        [
+          "Weed, CA",
+          1
+        ]
+      ],
+      "evidence": {
+        "firms": "covered",
+        "usgs": null,
+        "floodnet": false
+      },
+      "target_posts": 357,
+      "est_posts_retrieved": 357,
+      "est_relevant": 141.0,
+      "est_checkable_claims": 46.5,
+      "est_cost_usd_at_0.005": 1.79,
+      "cost_note": "estimate; verify unit price at console.x.com"
+    },
+    {
+      "event_id": "wildfire_2026-10-23_017",
+      "category": "wildfire",
+      "priority": 2.16,
+      "query": "(wildfire OR fire OR brush fire OR evacuation OR containment) (\"Gulfport, Mississippi\" OR Gulfport) -is:retweet",
+      "start_time": "2026-10-20T00:00:00Z",
+      "end_time": "2026-10-26T23:59:59Z",
+      "existing_checkable_claims": 4,
+      "existing_claims": 4,
+      "n_supported": 4,
+      "top_locations": [
+        [
+          "Gulfport, Mississippi",
+          4
+        ]
+      ],
+      "evidence": {
+        "firms": "covered",
+        "usgs": null,
+        "floodnet": false
+      },
+      "target_posts": 344,
+      "est_posts_retrieved": 344,
+      "est_relevant": 135.9,
+      "est_checkable_claims": 44.8,
+      "est_cost_usd_at_0.005": 1.72,
+      "cost_note": "estimate; verify unit price at console.x.com"
+    },
+    {
+      "label": "comparison_broad",
+      "query": "(wildfire OR flood OR \"flash flood\" OR evacuation) (damage OR homes OR \"road closed\" OR \"power outage\") -is:retweet",
+      "start_time": null,
+      "end_time": null,
+      "target_posts": 1000,
+      "note": "recent-search window only (~7 days) unless full-archive enabled; measures whether targeted queries over-represent documented events",
+      "priority": 0.0,
+      "est_posts_retrieved": 1000,
+      "est_relevant": 395.0,
+      "est_checkable_claims": 130.3,
+      "est_cost_usd_at_0.005": 5.0,
+      "cost_note": "estimate; verify unit price at console.x.com"
+    }
+  ]
+}

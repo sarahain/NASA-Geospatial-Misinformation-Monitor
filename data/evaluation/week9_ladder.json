@@ -1,0 +1,193 @@
+{
+  "generated_at": "2026-12-14T13:43:22+00:00",
+  "config_hash": "ad7d98e0ee04",
+  "all_claims": {
+    "1_text_only": {
+      "description": "Text only",
+      "claims": 3102,
+      "outcomes": {
+        "SUPPORTED": 2286,
+        "CONTRADICTED": 0,
+        "INSUFFICIENT_EVIDENCE": 201,
+        "LOCATION_AMBIGUOUS": 0,
+        "DATE_AMBIGUOUS": 0,
+        "SOURCE_UNAVAILABLE": 0,
+        "OUT_OF_SCOPE": 615
+      },
+      "checkable_claims": 2487,
+      "supported_rate": 0.919,
+      "abstention_rate": 0.081,
+      "agreement_with_full_evidence": 0.298,
+      "supported_here_but_not_with_full_evidence": 2033
+    },
+    "2_text_geo": {
+      "description": "Text + geography",
+      "claims": 3102,
+      "outcomes": {
+        "SUPPORTED": 1116,
+        "CONTRADICTED": 0,
+        "INSUFFICIENT_EVIDENCE": 73,
+        "LOCATION_AMBIGUOUS": 1248,
+        "DATE_AMBIGUOUS": 50,
+        "SOURCE_UNAVAILABLE": 0,
+        "OUT_OF_SCOPE": 615
+      },
+      "checkable_claims": 2487,
+      "supported_rate": 0.449,
+      "abstention_rate": 0.551,
+      "agreement_with_full_evidence": 0.712,
+      "supported_here_but_not_with_full_evidence": 864
+    },
+    "3_text_geo_satellite": {
+      "description": "Text + geography + satellite",
+      "claims": 3102,
+      "outcomes": {
+        "SUPPORTED": 122,
+        "CONTRADICTED": 0,
+        "INSUFFICIENT_EVIDENCE": 408,
+        "LOCATION_AMBIGUOUS": 175,
+        "DATE_AMBIGUOUS": 16,
+        "SOURCE_UNAVAILABLE": 1766,
+        "OUT_OF_SCOPE": 615
+      },
+      "checkable_claims": 2487,
+      "supported_rate": 0.049,
+      "abstention_rate": 0.951,
+      "agreement_with_full_evidence": 0.436,
+      "supported_here_but_not_with_full_evidence": 0
+    },
+    "4_text_geo_satellite_environmental": {
+      "description": "Text + geography + satellite + environmental",
+      "claims": 3102,
+      "outcomes": {
+        "SUPPORTED": 270,
+        "CONTRADICTED": 0,
+        "INSUFFICIENT_EVIDENCE": 914,
+        "LOCATION_AMBIGUOUS": 1237,
+        "DATE_AMBIGUOUS": 49,
+        "SOURCE_UNAVAILABLE": 17,
+        "OUT_OF_SCOPE": 615
+      },
+      "checkable_claims": 2487,
+      "supported_rate": 0.109,
+      "abstention_rate": 0.891,
+      "agreement_with_full_evidence": 1.0,
+      "supported_here_but_not_with_full_evidence": 0
+    }
+  },
+  "wildfire_claims": {
+    "1_text_only": {
+      "description": "Text only",
+      "claims": 801,
+      "outcomes": {
+        "SUPPORTED": 679,
+        "CONTRADICTED": 0,
+        "INSUFFICIENT_EVIDENCE": 42,
+        "LOCATION_AMBIGUOUS": 0,
+        "DATE_AMBIGUOUS": 0,
+        "SOURCE_UNAVAILABLE": 0,
+        "OUT_OF_SCOPE": 80
+      },
+      "checkable_claims": 721,
+      "supported_rate": 0.942,
+      "abstention_rate": 0.058,
+      "agreement_with_full_evidence": 0.256,
+      "supported_here_but_not_with_full_evidence": 566
+    },
+    "2_text_geo": {
+      "description": "Text + geography",
+      "claims": 801,
+      "outcomes": {
+        "SUPPORTED": 509,
+        "CONTRADICTED": 0,
+        "INSUFFICIENT_EVIDENCE": 21,
+        "LOCATION_AMBIGUOUS": 175,
+        "DATE_AMBIGUOUS": 16,
+        "SOURCE_UNAVAILABLE": 0,
+        "OUT_OF_SCOPE": 80
+      },
+      "checkable_claims": 721,
+      "supported_rate": 0.706,
+      "abstention_rate": 0.294,
+      "agreement_with_full_evidence": 0.494,
+      "supported_here_but_not_with_full_evidence": 396
+    },
+    "3_text_geo_satellite": {
+      "description": "Text + geography + satellite",
+      "claims": 801,
+      "outcomes": {
+        "SUPPORTED": 122,
+        "CONTRADICTED": 0,
+        "INSUFFICIENT_EVIDENCE": 408,
+        "LOCATION_AMBIGUOUS": 175,
+        "DATE_AMBIGUOUS": 16,
+        "SOURCE_UNAVAILABLE": 0,
+        "OUT_OF_SCOPE": 80
+      },
+      "checkable_claims": 721,
+      "supported_rate": 0.169,
+      "abstention_rate": 0.831,
+      "agreement_with_full_evidence": 1.0,
+      "supported_here_but_not_with_full_evidence": 0
+    },
+    "4_text_geo_satellite_environmental": {
+      "description": "Text + geography + satellite + environmental",
+      "claims": 801,
+      "outcomes": {
+        "SUPPORTED": 122,
+        "CONTRADICTED": 0,
+        "INSUFFICIENT_EVIDENCE": 408,
+        "LOCATION_AMBIGUOUS": 175,
+        "DATE_AMBIGUOUS": 16,
+        "SOURCE_UNAVAILABLE": 0,
+        "OUT_OF_SCOPE": 80
+      },
+      "checkable_claims": 721,
+      "supported_rate": 0.169,
+      "abstention_rate": 0.831,
+      "agreement_with_full_evidence": 1.0,
+      "supported_here_but_not_with_full_evidence": 0
+    }
+  },
+  "performance": {
+    "1_text_only": {
+      "seconds_median_of_3": 0.002,
+      "microseconds_per_claim": 0.7,
+      "claims_per_second": 1525261,
+      "peak_python_memory_mb": 0.0
+    },
+    "2_text_geo": {
+      "seconds_median_of_3": 0.0145,
+      "microseconds_per_claim": 4.7,
+      "claims_per_second": 213611,
+      "peak_python_memory_mb": 0.0
+    },
+    "3_text_geo_satellite": {
+      "seconds_median_of_3": 0.1012,
+      "microseconds_per_claim": 32.6,
+      "claims_per_second": 30649,
+      "peak_python_memory_mb": 0.02
+    },
+    "4_text_geo_satellite_environmental": {
+      "seconds_median_of_3": 0.1271,
+      "microseconds_per_claim": 41.0,
+      "claims_per_second": 24412,
+      "peak_python_memory_mb": 0.01
+    }
+  },
+  "human_labels": {
+    "claims_in_queue": 200,
+    "labelled_by_reviewer1": 0,
+    "labelled_by_reviewer2": 0,
+    "labelled_by_both": 0,
+    "adjudicated": 0,
+    "gold_labels": 0,
+    "status": "blocked: no claim has labels from two reviewers"
+  },
+  "veracity_metrics": "not reported: no human-verified labels",
+  "notes": [
+    "Configuration 1 and 2 'SUPPORTED' means the text annotation reads as a low-risk assertion of an event; it is not supported by any observation.",
+    "Configuration 3 can only address wildfire claims; other categories are SOURCE_UNAVAILABLE.",
+    "Timings cover the decision step on evidence already retrieved, not network retrieval."
+  ]
+}

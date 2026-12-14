@@ -19,6 +19,7 @@ from dashboard.data import PROCESSED, detections_frame
 import usgs_water as uw  # noqa: E402  (src/ on sys.path via dashboard.data)
 
 RECORDS = PROCESSED / "claim_verification.jsonl"
+RECORDS_V2 = PROCESSED / "claim_verification_v2.jsonl"   # severe-weather re-run (Open-Meteo)
 VERDICTS = ["Supported", "Contradicted", "Inconclusive", "Insufficient evidence",
             "Not verifiable using integrated sources"]
 VERDICT_HEX = {"Supported": "#2ecc71", "Contradicted": "#ff4d4f", "Inconclusive": "#f5c542",
@@ -28,6 +29,7 @@ CATEGORY_LABEL = {"wildfire": "Wildfire", "flood": "Flood", "hydrology": "River 
                   "none": "No hazard term"}
 SOURCE_LABEL = {"NASA": "NASA FIRMS (VIIRS + MODIS)", "USGS": "USGS Water Data API"}
 VIEWS = {"World": (20, 0, 1.3), "United States": (39, -97, 3.2), "California": (36.8, -119.4, 5.2),
+         "Los Angeles": (34.05, -118.25, 9.5),
          "Northeast US": (41.5, -74.5, 5.6), "Gulf Coast": (30, -90, 5), "Europe": (49, 10, 3.4),
          "South Asia": (21, 80, 3.6), "Australia": (-26, 134, 3.4)}
 FIRE_RGB, FIRE_MATCHED_RGB, GAUGE_RGB = [255, 120, 40, 150], [255, 60, 30, 230], [41, 182, 246, 235]
@@ -82,9 +84,10 @@ def claims_frame(rec):
     df["place"] = df.get("display_name").fillna(df.get("location_text")) if "display_name" in df else df.get(
         "location_text")
     df["published"] = pd.to_datetime(df.get("published_at"), errors="coerce", utc=True)
-    df["color"] = df["verdict"].map(lambda v: _rgb(VERDICT_HEX.get(v, "#607d8b")))
+    vsrc = df["verdict_combined"].fillna(df["verdict"]) if "verdict_combined" in df else df["verdict"]
+    df["color"] = vsrc.map(lambda v: _rgb(VERDICT_HEX.get(str(v).split(" (")[0], "#607d8b")))
     df["tip"] = df.apply(lambda r: (
-        f"<div style='font-weight:700;color:{VERDICT_HEX.get(r.verdict, '#fff')}'>{_e(r.verdict)}</div>"
+        f"<div style='font-weight:700;color:{VERDICT_HEX.get(str(r.get('verdict_combined') or r.verdict).split(' (')[0], '#fff')}'>{_e(r.get('verdict_combined') or r.verdict)}</div>"
         f"<div>{_e(CATEGORY_LABEL.get(r.category, r.category))} &middot; {_e(r.place, 60)}</div>"
         f"<div style='color:#aab4c3'>{_e(str(r.published)[:10])} &middot; {_e(SOURCE_LABEL.get(r.source, 'no integrated source'))}</div>"
         f"<div style='margin-top:4px;max-width:320px;white-space:normal'>{_e(r.get('explanation'), 220)}</div>"
@@ -208,9 +211,25 @@ def explorer_page(d, records_path=None):
     st.markdown(CSS, unsafe_allow_html=True)
     st.title("Claim evidence map")
     rec = load_records(_mtime(records_path or RECORDS), str(records_path) if records_path else None)
+    if rec is not None and not records_path and RECORDS_V2.exists():
+        rec2 = load_records(_mtime(RECORDS_V2), str(RECORDS_V2))
+        if rec2 is not None and len(rec2):
+            rec = pd.concat([rec, rec2[~rec2.claim_id.isin(set(rec.claim_id))]], ignore_index=True)
     if rec is None:
         _empty_state()
         return
+    # Week 7 combined verdicts (e.g. FloodNet upgrades) win for display color
+    links_path = PROCESSED / "week7_evidence_links.jsonl"
+    if links_path.exists():
+        comb = {}
+        for line in links_path.read_text().splitlines():
+            if line.strip():
+                r = json.loads(line)
+                if r.get("verdict_combined"):
+                    comb[str(r["claim_id"])] = r["verdict_combined"]
+        if comb:
+            rec = rec.copy()
+            rec["verdict_combined"] = rec["claim_id"].astype(str).map(comb)
     claims_all = claims_frame(rec)
     vc = rec["verdict"].value_counts()
     _kpis([("Posts verified", len(rec), "#e9eef5"), ("Located on map", len(claims_all), "#7fb3ff"),
@@ -230,9 +249,14 @@ def explorer_page(d, records_path=None):
     style = c4.selectbox("Basemap", ["dark", "light", "road"], key="ex_style")
     layers = st.pills("Layers", ["Claims", "3D density", "Heatmap", "NASA FIRMS fire pixels", "USGS gauges",
                                  "Evidence links"], selection_mode="multi",
-                      default=["Claims", "NASA FIRMS fire pixels", "USGS gauges", "Evidence links"], key="ex_layers")
+                      default=["Claims", "3D density", "NASA FIRMS fire pixels", "USGS gauges", "Evidence links"],
+                      key="ex_layers")
 
-    claims = claims_all[claims_all.category.isin(cat_sel or []) & claims_all.verdict.isin(ver_sel or [])] \
+    if "verdict_combined" in claims_all:
+        vdisp = claims_all["verdict_combined"].fillna(claims_all["verdict"]).astype(str).str.split(" (", regex=False).str[0]
+    else:
+        vdisp = claims_all["verdict"]
+    claims = claims_all[claims_all.category.isin(cat_sel or []) & vdisp.isin(ver_sel or [])] \
         if len(claims_all) else claims_all
     ids = set(claims.claim_id.astype(str)) if len(claims) else set()
     fires = fires_frame(d.get("detections"), ids) if "NASA FIRMS fire pixels" in layers or \
@@ -281,8 +305,8 @@ def explorer_page(d, records_path=None):
     event = st.pydeck_chart(deck, height=640, on_select="rerun", selection_mode="single-object", key="ex_map")
     _legend([("NASA FIRMS fire pixel", "#ff7828"), ("USGS gauge used as evidence", "#29b6f6")])
     st.caption(f"{len(claims):,} claims shown · {len(fires):,} FIRMS pixels near claims · {len(gauges):,} USGS "
-               "gauges · arcs link each claim to the observation it was checked against. Claims without a "
-               "resolvable location (mostly severe-weather posts, which have no integrated source yet) are not mapped.")
+               "gauges · arcs link each claim to the observation it was checked against. Includes the severe-weather "
+               "re-run (Open-Meteo ERA5, worldwide). Claims without a resolvable location are not mapped.")
 
     sel = ((event or {}).get("selection") or {}).get("objects") or {}
     chosen = (sel.get("claims") or [None])[0]
@@ -295,10 +319,11 @@ def explorer_page(d, records_path=None):
 
 
 def claim_card(r, d):
-    col = VERDICT_HEX.get(r.verdict, "#607d8b")
+    verdict = r.get("verdict_combined") or r.verdict
+    col = VERDICT_HEX.get(str(verdict).split(" (")[0], "#607d8b")
     src = SOURCE_LABEL.get(_source_key(r.get("scientific_sources")), "No integrated source")
     st.markdown(
-        f"<div class='card'><span class='badge' style='background:{col}'>{_e(r.verdict)}</span> "
+        f"<div class='card'><span class='badge' style='background:{col}'>{_e(verdict)}</span> "
         f"&nbsp;<b>{_e(CATEGORY_LABEL.get(r.category, r.category))}</b> &middot; {_e(r.get('display_name') or r.get('location_text'))}"
         f"<div style='color:#93a0b3;font-size:.8rem;margin:4px 0 8px'>posted {_e(str(r.get('published_at'))[:16])}"
         f" &middot; event date {_e(r.get('event_date'))} ({_e(r.get('date_method'))}) &middot; source: {_e(src)}</div>"

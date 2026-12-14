@@ -75,3 +75,13 @@ data/week3_end_to_end_examples.csv
 # but large and machine-specific). Status JSON lives alongside them.
 data/cache/
 data/live/
+
+# Weeks 7-8: regenerable evidence retrieved from public APIs, per-machine HPC
+# settings, the pseudonymization key and the paid-collection ledger.
+data/evidence/
+data/.pseudonym_salt
+hpc/cluster.env
+*.sif
+
+# Weeks 9-10: dashboard screenshots can show real post text.
+results/week9_10/screenshots/*.png

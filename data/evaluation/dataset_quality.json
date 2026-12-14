@@ -1,0 +1,97 @@
+{
+  "note": "Aggregate counts only; no post text. Near/semantic clusters include exact duplicates.",
+  "raw_candidates": {
+    "n": 8429,
+    "unique_ids": 8429,
+    "duplicate_ids": 0,
+    "empty_text": 0,
+    "reposts": 2,
+    "exact": {
+      "clusters": 7556,
+      "groups_with_duplicates": 359,
+      "posts_in_duplicate_groups": 1232,
+      "redundant_posts": 873,
+      "largest_group": 104
+    },
+    "near": {
+      "clusters": 7022,
+      "groups_with_duplicates": 554,
+      "posts_in_duplicate_groups": 1961,
+      "redundant_posts": 1407,
+      "largest_group": 118,
+      "threshold": 0.85
+    },
+    "files": {
+      "x_raw_candidates.csv": 3687,
+      "x_raw_candidates_gap.csv": 1899,
+      "x_raw_candidates_intl.csv": 291,
+      "x_raw_candidates_recent.csv": 2552
+    },
+    "origin": {
+      "LIVE_API": 8429
+    },
+    "languages": {
+      "en": 8138,
+      "fr": 99,
+      "tl": 99,
+      "es": 92,
+      "ja": 1
+    },
+    "relevance_labels": {
+      "POSSIBLY_RELEVANT": 4416,
+      "RELEVANT": 3329,
+      "IRRELEVANT": 684
+    },
+    "date_range": [
+      "2025-09-20",
+      "2026-11-01"
+    ]
+  },
+  "annotated_posts": {
+    "n": 3329,
+    "unique_ids": 3329,
+    "duplicate_ids": 0,
+    "empty_text": 0,
+    "reposts": 1,
+    "exact": {
+      "clusters": 2880,
+      "groups_with_duplicates": 151,
+      "posts_in_duplicate_groups": 600,
+      "redundant_posts": 449,
+      "largest_group": 103
+    },
+    "near": {
+      "clusters": 2714,
+      "groups_with_duplicates": 220,
+      "posts_in_duplicate_groups": 835,
+      "redundant_posts": 615,
+      "largest_group": 117,
+      "threshold": 0.85
+    },
+    "semantic": {
+      "clusters": 2419,
+      "groups_with_duplicates": 266,
+      "posts_in_duplicate_groups": 1176,
+      "redundant_posts": 910,
+      "largest_group": 136,
+      "threshold": 0.9,
+      "model": "sentence-transformers/all-MiniLM-L6-v2"
+    },
+    "label_method": "machine (local LLM); not human-reviewed",
+    "hazard_claims": 3102,
+    "hazard_types": {
+      "hurricane": 834,
+      "wildfire": 787,
+      "flood": 595,
+      "other": 428,
+      "tornado": 314,
+      "earthquake": 181,
+      "none": 105,
+      "typhoon": 42,
+      "mudslide": 32,
+      "severe_weather": 11
+    },
+    "with_location_text": 3286,
+    "with_api_coordinates": 1
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "generated_at": "2026-12-14T13:43:14+00:00",
+  "git": {
+    "commit": "0f84ba7fb510f75930c71633bed5badde45db2ca",
+    "dirty": true
+  },
+  "missing_files": [],
+  "corpora": {
+    "x_raw_candidates": {
+      "provenance": "LIVE_API",
+      "source": "X API v2 search (4 collection passes)",
+      "records": 8429,
+      "unique_ids": 8429,
+      "duplicate_ids": 0,
+      "with_text": 8429,
+      "unique_texts": 7556,
+      "exact_duplicate_texts": 873,
+      "per_file": {
+        "x_raw_candidates.csv": 3687,
+        "x_raw_candidates_gap.csv": 1899,
+        "x_raw_candidates_intl.csv": 291,
+        "x_raw_candidates_recent.csv": 2552
+      },
+      "origin_field": {
+        "LIVE_API": 8429
+      },
+      "date_range": [
+        "2025-09-20",
+        "2026-11-01"
+      ],
+      "relevance_labels": {
+        "POSSIBLY_RELEVANT": 4416,
+        "RELEVANT": 3329,
+        "IRRELEVANT": 684
+      }
+    },
+    "x_annotated": {
+      "provenance": "LIVE_API",
+      "source": "relevance-filtered X posts with machine (local LLM) annotation",
+      "records": 3329,
+      "unique_ids": 3329,
+      "duplicate_ids": 0,
+      "with_text": 3329,
+      "unique_texts": 2880,
+      "exact_duplicate_texts": 449,
+      "label_method": "machine (local LLM); not human-reviewed",
+      "llm_hazard_claims": 3102,
+      "hazard_types": {
+        "hurricane": 834,
+        "wildfire": 787,
+        "flood": 595,
+        "other": 428,
+        "tornado": 314,
+        "earthquake": 181,
+        "none": 105,
+        "typhoon": 42,
+        "mudslide": 32,
+        "severe_weather": 11
+      },
+      "with_location_text": 3280,
+      "missing_location_text": 49,
+      "with_timestamp": 3329,
+      "with_api_coordinates": 1
+    },
+    "x_post_ids_tracked_in_git": {
+      "provenance": "ID_ONLY",
+      "source": "post ids of the annotated X corpus (shareable; no text)",
+      "records": 3329,
+      "unique_ids": 3329
+    },
+    "humaid": {
+      "provenance": "PUBLIC_DATASET",
+      "source": "HumAID (Alam, Ofli & Imran, 2021), events_set1",
+      "records": 43409,
+      "unique_ids": 43409,
+      "duplicate_ids": 0,
+      "with_text": 43409,
+      "unique_texts": 43401,
+      "exact_duplicate_texts": 8,
+      "label_method": "dataset annotations (event and humanitarian category); no veracity labels",
+      "events": {
+        "hurricane_irma_2017": 9399,
+        "hurricane_harvey_2017": 9112,
+        "hurricane_maria_2017": 7278,
+        "cyclone_idai_2019": 3933,
+        "canada_wildfires_2016": 2242,
+        "kaikoura_earthquake_2016": 2195,
+        "puebla_mexico_earthquake_2017": 2015,
+        "hurricane_matthew_2016": 1654,
+        "ecuador_earthquake_2016": 1563,
+        "greece_wildfires_2018": 1515,
+        "italy_earthquake_aug_2016": 1201,
+        "maryland_floods_2018": 742,
+        "srilanka_floods_2017": 560
+      },
+      "restriction": "tweet text may not be redistributed; ids only"
+    },
+    "week3_location_test": {
+      "provenance": "PUBLIC_DATASET + HUMAN_ANNOTATED",
+      "source": "100 HumAID tweets with place labels written by the project annotator",
+      "records": 100,
+      "tracked_form": "ID_ONLY (tweet ids + labels; text rehydrated locally)",
+      "with_expected_location": 93,
+      "categories": {
+        "wildfire": 52,
+        "flood": 48
+      },
+      "label_method": "human (single project annotator; not double-annotated)"
+    },
+    "wildfire_tweet_refs": {
+      "provenance": "ID_ONLY",
+      "source": "curated wildfire tweet references (spreadsheet import)",
+      "records": 16,
+      "needs_api_hydration": 16,
+      "label_reliability": {
+        "unreliable_llm_output": 16
+      }
+    },
+    "synthetic": {
+      "provenance": "SYNTHETIC",
+      "files": {
+        "wildfire_claims.csv (Week 2 prototype)": 30,
+        "week3_location_test_synthetic.csv": 100,
+        "tests/fixtures/synthetic_posts.csv": 8
+      },
+      "records": 138,
+      "note": "authored by the project; never counted as real posts or used as evidence"
+    }
+  },
+  "verification_funnel": {
+    "claims_processed": 3102,
+    "checkable_claims": 2487,
+    "not_checkable": 615,
+    "categories_checkable": {
+      "severe_weather": 1297,
+      "wildfire": 721,
+      "flood": 451,
+      "land_change": 10,
+      "air_quality": 7,
+      "hydrology": 1
+    },
+    "geocoded": 2321,
+    "geocoded_ambiguous": 222,
+    "missing_coordinates": 166,
+    "with_valid_event_date": 2487,
+    "date_from_text": 1060,
+    "date_from_posting_time": 1427,
+    "with_place_and_date": 2321,
+    "wildfire_claims": 721,
+    "wildfire_with_firms_data_returned": 692,
+    "wildfire_with_matching_detection_25km_48h": 410,
+    "with_any_observation": 2033,
+    "suitable_for_evaluation": {
+      "definition": "checkable claim with resolved place and date, at least one observation retrieved, counted once per distinct text",
+      "claims": 2033,
+      "distinct_texts": 1685
+    },
+    "outcomes": {
+      "SUPPORTED": 270,
+      "INSUFFICIENT_EVIDENCE": 914,
+      "OUT_OF_SCOPE": 615,
+      "LOCATION_AMBIGUOUS": 1237,
+      "DATE_AMBIGUOUS": 49,
+      "SOURCE_UNAVAILABLE": 17
+    }
+  },
+  "human_annotation": {
+    "review_queue_claims": 200,
+    "reviewer1_verdict": 0,
+    "reviewer2_verdict": 0,
+    "adjudicated_verdict": 0,
+    "gold_labels": 0,
+    "awaiting_review": 200,
+    "manual_labels_file_present": false,
+    "veracity_labels_human_verified": 0,
+    "place_labels_human": 93
+  },
+  "totals_by_provenance": {
+    "LIVE_API_posts_collected": 8429,
+    "LIVE_API_posts_in_analysis_corpus": 3329,
+    "PUBLIC_DATASET_posts": 43409,
+    "SYNTHETIC_records": 138,
+    "ID_ONLY_references": 16,
+    "HUMAN_place_labels": 93,
+    "HUMAN_veracity_labels": 0
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "experiment": "pipeline_demo",
+  "run_id": "pipeline_demo-20261214T010949Z",
+  "started_at": "2026-12-14T01:09:49+00:00",
+  "git": {
+    "commit": "0f84ba7fb510f75930c71633bed5badde45db2ca",
+    "dirty": true
+  },
+  "config": {
+    "profile": "demo",
+    "workers": 2,
+    "device": "auto",
+    "ner_model": "bert_base_ner"
+  },
+  "config_hash": "50d955c86765",
+  "seed": 0,
+  "model": null,
+  "evaluation_split": null,
+  "datasets": {},
+  "hardware": {
+    "platform": "macOS-26.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.13.7",
+    "cpu_count": 8,
+    "torch": "2.14.1",
+    "cuda": false,
+    "cuda_count": 0,
+    "mps": true,
+    "slurm_job_id": null,
+    "slurm_cpus": null,
+    "ram_gb": 8.6
+  },
+  "results": {
+    "outcomes": {
+      "SUPPORTED": 16,
+      "CONTRADICTED": 0,
+      "INSUFFICIENT_EVIDENCE": 55,
+      "LOCATION_AMBIGUOUS": 75,
+      "DATE_AMBIGUOUS": 3,
+      "SOURCE_UNAVAILABLE": 5,
+      "OUT_OF_SCOPE": 46
+    },
+    "rates": {
+      "geographic_resolution_rate_checkable": 0.948,
+      "evidence_retrieval_rate_checkable": 0.76,
+      "abstention_rate_six_outcomes": 0.896
+    },
+    "wall_seconds": 33.78,
+    "peak_rss_mb": 296.5
+  },
+  "limitations": [
+    "Outcomes are automated assessments; none has been checked by a human reviewer.",
+    "Evidence scores are heuristic and uncalibrated; they are not probabilities of truth.",
+    "Offline runs use cached geocodes and stored historical evidence only."
+  ],
+  "status": "completed",
+  "wall_seconds": 34.057
+}

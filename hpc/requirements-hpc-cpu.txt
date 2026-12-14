@@ -1,0 +1,5 @@
+# Linux / HPC CPU environment. Platform-neutral wheels only; installs with pip on x86_64 and
+# aarch64 Linux for Python 3.10-3.13. No PyTorch: the pipeline, fusion, experiments, tests and
+# dashboard run without it (spaCy NER on CPU).
+# STATUS: resolved and installed on macOS arm64 (Python 3.13). UNVERIFIED on Linux in this session.
+-r ../requirements-core.txt

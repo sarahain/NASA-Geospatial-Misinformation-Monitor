@@ -1,0 +1,314 @@
+{
+  "nodes": {
+    "claim": 3102,
+    "place": 756,
+    "date": 103,
+    "event": 673,
+    "observation": 3246,
+    "source": 5
+  },
+  "edges": {
+    "located_in": 3702,
+    "dated": 3102,
+    "about": 2681,
+    "supports": 4180,
+    "from": 3246,
+    "context": 1305
+  },
+  "events": 673,
+  "events_with_multiple_claims": 230,
+  "claims_in_multi_claim_events": 2238,
+  "observations_shared_by_multiple_claims": 368,
+  "events_with_conflicting_outcomes": {
+    "mixed_support": 39
+  },
+  "clustering": {
+    "method": "DBSCAN (precomputed space-time distance)",
+    "eps_km": 75.0,
+    "eps_days": 14,
+    "min_samples": 2
+  },
+  "largest_events": [
+    {
+      "event": "event:severe_weather:2025-10-21:001",
+      "n_claims": 440,
+      "verdicts": {
+        "PARTIALLY_SUPPORTED": 307,
+        "INSUFFICIENT_EVIDENCE": 96,
+        "UNVERIFIABLE": 37
+      },
+      "first_date": "2025-10-21",
+      "last_date": "2025-10-31",
+      "latitude": 18.178,
+      "longitude": -77.401
+    },
+    {
+      "event": "event:wildfire:2026-10-15:025",
+      "n_claims": 295,
+      "verdicts": {
+        "PARTIALLY_SUPPORTED": 177,
+        "INSUFFICIENT_EVIDENCE": 34,
+        "SUPPORTED": 68,
+        "UNVERIFIABLE": 16
+      },
+      "first_date": "2026-10-15",
+      "last_date": "2026-10-29",
+      "latitude": 33.607,
+      "longitude": -117.84
+    },
+    {
+      "event": "event:severe_weather:2025-10-28:010",
+      "n_claims": 55,
+      "verdicts": {
+        "INSUFFICIENT_EVIDENCE": 52,
+        "UNVERIFIABLE": 3
+      },
+      "first_date": "2025-10-28",
+      "last_date": "2025-11-03",
+      "latitude": 15.943,
+      "longitude": 80.268
+    },
+    {
+      "event": "event:severe_weather:2025-10-25:013",
+      "n_claims": 47,
+      "verdicts": {
+        "INSUFFICIENT_EVIDENCE": 41,
+        "UNVERIFIABLE": 6
+      },
+      "first_date": "2025-10-25",
+      "last_date": "2025-10-31",
+      "latitude": 23.013,
+      "longitude": -80.833
+    },
+    {
+      "event": "event:flood:2026-10-09:033",
+      "n_claims": 46,
+      "verdicts": {
+        "UNVERIFIABLE": 15,
+        "INSUFFICIENT_EVIDENCE": 31
+      },
+      "first_date": "2026-10-09",
+      "last_date": "2026-10-17",
+      "latitude": 41.014,
+      "longitude": 28.978
+    },
+    {
+      "event": "event:flood:2026-10-28:014",
+      "n_claims": 45,
+      "verdicts": {
+        "INSUFFICIENT_EVIDENCE": 30,
+        "UNVERIFIABLE": 15
+      },
+      "first_date": "2026-10-28",
+      "last_date": "2026-11-01",
+      "latitude": 19.871,
+      "longitude": 84.673
+    },
+    {
+      "event": "event:wildfire:2025-09-29:003",
+      "n_claims": 39,
+      "verdicts": {
+        "INSUFFICIENT_EVIDENCE": 10,
+        "PARTIALLY_SUPPORTED": 22,
+        "SUPPORTED": 7
+      },
+      "first_date": "2025-09-29",
+      "last_date": "2025-10-31",
+      "latitude": 33.885,
+      "longitude": -117.888
+    },
+    {
+      "event": "event:severe_weather:2026-10-11:062",
+      "n_claims": 38,
+      "verdicts": {
+        "SUPPORTED": 12,
+        "PARTIALLY_SUPPORTED": 24,
+        "INSUFFICIENT_EVIDENCE": 2
+      },
+      "first_date": "2026-10-11",
+      "last_date": "2026-10-16",
+      "latitude": 35.068,
+      "longitude": -78.566
+    },
+    {
+      "event": "event:severe_weather:2026-10-29:041",
+      "n_claims": 33,
+      "verdicts": {
+        "INSUFFICIENT_EVIDENCE": 30,
+        "UNVERIFIABLE": 3
+      },
+      "first_date": "2026-10-29",
+      "last_date": "2026-11-02",
+      "latitude": 20.392,
+      "longitude": 84.586
+    },
+    {
+      "event": "event:flood:2026-10-31:010",
+      "n_claims": 31,
+      "verdicts": {
+        "SUPPORTED": 28,
+        "PARTIALLY_SUPPORTED": 2,
+        "UNVERIFIABLE": 1
+      },
+      "first_date": "2026-10-31",
+      "last_date": "2026-11-01",
+      "latitude": 30.777,
+      "longitude": -89.612
+    },
+    {
+      "event": "event:flood:2026-10-09:034",
+      "n_claims": 29,
+      "verdicts": {
+        "INSUFFICIENT_EVIDENCE": 22,
+        "UNVERIFIABLE": 7
+      },
+      "first_date": "2026-10-09",
+      "last_date": "2026-11-01",
+      "latitude": 28.362,
+      "longitude": 84.113
+    },
+    {
+      "event": "event:severe_weather:2025-10-28:022",
+      "n_claims": 26,
+      "verdicts": {
+        "INSUFFICIENT_EVIDENCE": 23,
+        "UNVERIFIABLE": 3
+      },
+      "first_date": "2025-10-28",
+      "last_date": "2025-11-03",
+      "latitude": 18.75,
+      "longitude": 84.322
+    },
+    {
+      "event": "event:severe_weather:2025-10-26:017",
+      "n_claims": 23,
+      "verdicts": {
+        "PARTIALLY_SUPPORTED": 14,
+        "SUPPORTED": 8,
+        "INSUFFICIENT_EVIDENCE": 1
+      },
+      "first_date": "2025-10-26",
+      "last_date": "2025-10-31",
+      "latitude": 30.426,
+      "longitude": -88.316
+    },
+    {
+      "event": "event:flood:2025-10-27:004",
+      "n_claims": 23,
+      "verdicts": {
+        "UNVERIFIABLE": 5,
+        "INSUFFICIENT_EVIDENCE": 18
+      },
+      "first_date": "2025-10-27",
+      "last_date": "2025-10-31",
+      "latitude": 18.179,
+      "longitude": -77.436
+    },
+    {
+      "event": "event:severe_weather:2026-10-25:046",
+      "n_claims": 23,
+      "verdicts": {
+        "INSUFFICIENT_EVIDENCE": 20,
+        "UNVERIFIABLE": 3
+      },
+      "first_date": "2026-10-25",
+      "last_date": "2026-11-02",
+      "latitude": 15.862,
+      "longitude": 80.177
+    }
+  ],
+  "conflict_examples": [
+    {
+      "event": "event:severe_weather:2025-10-21:001",
+      "type": "mixed_support",
+      "verdicts": {
+        "PARTIALLY_SUPPORTED": 307,
+        "INSUFFICIENT_EVIDENCE": 96,
+        "UNVERIFIABLE": 37
+      }
+    },
+    {
+      "event": "event:wildfire:2026-10-15:025",
+      "type": "mixed_support",
+      "verdicts": {
+        "PARTIALLY_SUPPORTED": 177,
+        "INSUFFICIENT_EVIDENCE": 34,
+        "SUPPORTED": 68,
+        "UNVERIFIABLE": 16
+      }
+    },
+    {
+      "event": "event:wildfire:2025-09-29:003",
+      "type": "mixed_support",
+      "verdicts": {
+        "INSUFFICIENT_EVIDENCE": 10,
+        "PARTIALLY_SUPPORTED": 22,
+        "SUPPORTED": 7
+      }
+    },
+    {
+      "event": "event:severe_weather:2026-10-11:062",
+      "type": "mixed_support",
+      "verdicts": {
+        "SUPPORTED": 12,
+        "PARTIALLY_SUPPORTED": 24,
+        "INSUFFICIENT_EVIDENCE": 2
+      }
+    },
+    {
+      "event": "event:severe_weather:2025-10-26:017",
+      "type": "mixed_support",
+      "verdicts": {
+        "PARTIALLY_SUPPORTED": 14,
+        "SUPPORTED": 8,
+        "INSUFFICIENT_EVIDENCE": 1
+      }
+    },
+    {
+      "event": "event:severe_weather:2026-10-21:037",
+      "type": "mixed_support",
+      "verdicts": {
+        "INSUFFICIENT_EVIDENCE": 1,
+        "PARTIALLY_SUPPORTED": 15,
+        "SUPPORTED": 2,
+        "UNVERIFIABLE": 4
+      }
+    },
+    {
+      "event": "event:wildfire:2026-10-16:022",
+      "type": "mixed_support",
+      "verdicts": {
+        "INSUFFICIENT_EVIDENCE": 2,
+        "PARTIALLY_SUPPORTED": 16,
+        "UNVERIFIABLE": 2
+      }
+    },
+    {
+      "event": "event:wildfire:2025-09-26:011",
+      "type": "mixed_support",
+      "verdicts": {
+        "PARTIALLY_SUPPORTED": 17,
+        "INSUFFICIENT_EVIDENCE": 1
+      }
+    },
+    {
+      "event": "event:flood:2026-10-30:011",
+      "type": "mixed_support",
+      "verdicts": {
+        "SUPPORTED": 8,
+        "PARTIALLY_SUPPORTED": 4,
+        "INSUFFICIENT_EVIDENCE": 4,
+        "UNVERIFIABLE": 2
+      }
+    },
+    {
+      "event": "event:wildfire:2026-10-16:037",
+      "type": "mixed_support",
+      "verdicts": {
+        "SUPPORTED": 14,
+        "PARTIALLY_SUPPORTED": 1,
+        "INSUFFICIENT_EVIDENCE": 2
+      }
+    }
+  ]
+}

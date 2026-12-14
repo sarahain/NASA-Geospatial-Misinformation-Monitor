@@ -69,6 +69,15 @@ def load_stations(mtime):
     return json.loads(path.read_text()) if path.exists() else {}
 
 
+@st.cache_data(show_spinner=False)
+def load_evidence_links(mtime):
+    path = PROCESSED / "week7_evidence_links.jsonl"
+    if not path.exists():
+        return {}
+    return {str(r["claim_id"]): r for r in
+            (json.loads(l) for l in path.read_text().splitlines() if l.strip())}
+
+
 def unified_claims(d):
     """One claims table across the FIRMS verification CSV and the Weeks 5-6
     pipeline output (pipeline records win when both exist)."""
@@ -101,6 +110,12 @@ def unified_claims(d):
         return None
     out = pd.concat(frames, ignore_index=True).drop_duplicates("claim_id", keep="last")
     out["published"] = pd.to_datetime(out["published_at"], errors="coerce", utc=True)
+    out["claim_id"] = out["claim_id"].astype(str)
+    # Week 7 evidence links add combined verdict, event date, place ambiguity
+    links = load_evidence_links(_mtime(PROCESSED / "week7_evidence_links.jsonl"))
+    for col in ("verdict_combined", "event_date", "ambiguity_status", "display_name",
+                "distinct_source_families", "single_source_dependence"):
+        out[col] = out["claim_id"].map(lambda cid: (links.get(cid) or {}).get(col))
     return out
 
 
@@ -139,6 +154,25 @@ def source_status():
 
 
 # --------------------------------------------------------------------- map
+def _claim_popup_html(r, verdict, col, place, when):
+    """Compact, readable claim card for map popups."""
+    import html as _html
+    esc = _html.escape
+    verdict_short = str(verdict).split(" (")[0]
+    expl = esc(short(str(r.get("explanation") or ""), 220))
+    text = esc(short(str(r.get("text") or ""), 160))
+    amb = " ⚠ ambiguous place" if r.get("ambiguity_status") == "ambiguous" else ""
+    return (f"<div style='font-family:system-ui,sans-serif;font-size:12px;line-height:1.45'>"
+            f"<span style='display:inline-block;background:{col};color:#fff;padding:1px 8px;"
+            f"border-radius:10px;font-weight:600'>{esc(verdict_short)}</span>"
+            f" <b>{esc(str(r.category))}</b>{amb}<br>"
+            f"<span style='color:#555'>{esc(place)} · {esc(when)}</span><br>"
+            f"<i style='color:#333'>&ldquo;{text}&rdquo;</i><br>"
+            f"<span style='color:#555'>{expl}</span><br>"
+            f"<span style='color:#888;font-size:11px'>Click the map near this marker for full details below.</span>"
+            f"</div>")
+
+
 def _station_popup(r):
     return (f"<b>{r['station_name']}</b><br>{r['monitoring_location_id']}<br>{r['parameter_name']}: "
             f"<b>{r['value']} {r['unit_of_measure']}</b><br>{r['time']} UTC ({r.get('approval_status') or ''})<br>"
@@ -259,11 +293,15 @@ def unified_map(d):
     if "Claims (verification result)" in layers and vis_claims is not None and len(vis_claims):
         g = MarkerCluster(name="Claims", disableClusteringAtZoom=10) if cluster else folium.FeatureGroup(name="Claims")
         for _, r in vis_claims.iterrows():
-            col = VERDICT5_COLORS.get(r.verdict, "#607d8b")
-            folium.CircleMarker((r.latitude, r.longitude), radius=7, color=col, fill=True, fill_opacity=0.85,
-                                tooltip=f"{r.verdict} - {r.category}",
-                                popup=folium.Popup(f"<b>{r.verdict}</b> ({r.category})<br><i>{short(r.text, 200)}</i>"
-                                                   f"<br>{str(r.published_at)[:16]}", max_width=320)).add_to(g)
+            verdict = r.get("verdict_combined") or r.verdict
+            col = VERDICT5_COLORS.get(str(verdict).split(" (")[0], "#607d8b")
+            place = r.get("display_name") or r.get("location_text") or "unknown place"
+            when = str(r.get("event_date") or str(r.published_at)[:10])
+            popup = _claim_popup_html(r, verdict, col, place, when)
+            folium.CircleMarker((r.latitude, r.longitude), radius=8, color=col, fill=True, fill_opacity=0.9,
+                                weight=2,
+                                tooltip=f"{verdict} - {r.category} - {short(place, 40)}",
+                                popup=folium.Popup(popup, max_width=340)).add_to(g)
         g.add_to(m)
     if "Claim heatmap" in layers and vis_claims is not None and len(vis_claims):
         HeatMap(vis_claims[["latitude", "longitude"]].values.tolist(), name="Claim density", radius=18).add_to(m)
@@ -345,26 +383,76 @@ def _nearest(df, lat, lon, tol_km=2.0):
 def _detail_panel(clicked, claims, usgs):
     lat, lon = clicked.get("lat"), clicked.get("lng")
     st_row = _nearest(usgs, lat, lon, 0.5)
-    cl_row = _nearest(claims, lat, lon, 0.5)
-    if st_row is not None:
+    near = _claims_near(claims, lat, lon, 0.5)
+    if st_row is not None and not near:
         station_panel(st_row["monitoring_location_id"], st_row.get("station_name"))
-    elif cl_row is not None:
+        return
+    if near:
+        if len(near) > 1:
+            st.info(f"{len(near)} claims overlap here - pick one:")
+            pick = st.selectbox("Claim", [r.claim_id for r in near],
+                                format_func=lambda cid: (
+                                    f"{next(r for r in near if r.claim_id == cid).verdict} — "
+                                    f"{short(next(r for r in near if r.claim_id == cid).text, 60)}"),
+                                key=f"pick_{lat}_{lon}")
+            cl_row = next(r for r in near if r.claim_id == pick)
+        else:
+            cl_row = near[0]
         claim_panel(cl_row)
+    elif st_row is not None:
+        station_panel(st_row["monitoring_location_id"], st_row.get("station_name"))
+
+
+def _claims_near(claims, lat, lon, tol_km=0.5):
+    if claims is None or claims.empty:
+        return []
+    dist = claims.apply(lambda r: uw.haversine_km(lat, lon, r.latitude, r.longitude), axis=1)
+    return [r for _, r in claims[dist <= tol_km].iterrows()]
+
+
+_VERDICT_HELP = {
+    "Supported": "Physical observations back up what the post claims.",
+    "Contradicted": "Observations rule out the claim at that place and time.",
+    "Inconclusive": "Some evidence exists but it doesn't settle the claim either way.",
+    "Insufficient evidence": "There wasn't enough usable data to decide.",
+    "Not verifiable using integrated sources": "No connected data source covers this kind of claim.",
+}
 
 
 def claim_panel(r):
+    verdict = str(r.get("verdict_combined") or r.verdict)
+    vkey = verdict.split(" (")[0]
+    col = VERDICT5_COLORS.get(vkey, "#607d8b")
     with st.container(border=True):
-        st.subheader(f"Claim {r.claim_id} - {r.verdict}")
+        st.markdown(f"<div style='background:{col};color:white;padding:6px 12px;border-radius:6px;"
+                    f"font-weight:700;font-size:18px'>{vkey}</div>", unsafe_allow_html=True)
+        if "(" in verdict:
+            st.caption(f"Combined verdict: {verdict}")
+        st.caption(_VERDICT_HELP.get(vkey, ""))
         st.markdown(f"> {r.text}")
+        place = r.get("display_name") or r.get("location_text") or "unresolved"
         c1, c2, c3 = st.columns(3)
-        c1.markdown(f"**Platform:** {r.get('platform', 'X')}  \n**Published:** {str(r.published_at)[:19]}  \n"
-                    f"**Event type:** {r.category}")
-        c2.markdown(f"**Location:** {r.get('location_text')}  \n**Coordinates:** {r.latitude:.4f}, {r.longitude:.4f}  \n"
-                    f"**Location confidence:** {r.location_confidence if pd.notna(r.location_confidence) else 'n/a'}")
-        c3.markdown(f"**Sources:** {r.get('scientific_sources')}  \n**Distance:** "
-                    f"{r.distance_km if pd.notna(r.distance_km) else 'n/a'} km  \n**Time offset:** "
+        c1.markdown(f"**What kind of claim**  \n{r.category}  \n"
+                    f"**Posted**  \n{str(r.published_at)[:19]}  \n"
+                    f"**Event date**  \n{r.get('event_date') or 'n/a'}")
+        c2.markdown(f"**Place named in post**  \n{r.get('location_text') or 'n/a'}  \n"
+                    f"**Resolved to**  \n{place}  \n"
+                    f"({r.latitude:.4f}, {r.longitude:.4f})")
+        c3.markdown(f"**Evidence sources**  \n{r.get('scientific_sources') or 'n/a'}  \n"
+                    f"**Distance to obs.**  \n"
+                    f"{r.distance_km if pd.notna(r.distance_km) else 'n/a'} km  \n"
+                    f"**Time offset**  \n"
                     f"{r.temporal_difference_hours if pd.notna(r.temporal_difference_hours) else 'n/a'} h")
-        st.markdown(f"**Assessment:** {r.explanation}")
+        if r.get("ambiguity_status") == "ambiguous":
+            st.warning("The place name is ambiguous - the system may have picked the wrong real-world place.")
+        st.markdown(f"**Why this verdict:** {r.explanation}")
+        if vkey in ("Inconclusive", "Insufficient evidence"):
+            st.markdown("**What evidence would resolve this:** "
+                        + ("a satellite fire detection inside the claim area on the event date, "
+                           "or aerial/drone imagery of the burn scar."
+                           if r.category == "wildfire" else
+                           "a stream gauge on the named water body, street-level flood sensors, "
+                           "or satellite flood-extent imagery for that date."))
         ev = r.get("evidence")
         if isinstance(ev, dict) and ev.get("station_id"):
             st.markdown(f"USGS evidence: [{ev.get('station_name')}]({ev.get('station_url')}) - "
@@ -373,6 +461,10 @@ def claim_panel(r):
         lim = r.get("limitations")
         if isinstance(lim, list) and lim:
             st.caption("Limitations: " + " ".join(lim))
+        fams = r.get("distinct_source_families")
+        if isinstance(fams, list) and fams:
+            st.caption(f"Independent source families: {', '.join(fams)}"
+                       + (" - single-source dependence" if r.get("single_source_dependence") else ""))
 
 
 @st.cache_data(ttl=900, show_spinner=False)

@@ -1,0 +1,278 @@
+{
+  "experiment": "firms_controls",
+  "run_id": "firms_controls-20261214T004822Z",
+  "started_at": "2026-12-14T00:48:22+00:00",
+  "git": {
+    "commit": "0f84ba7fb510f75930c71633bed5badde45db2ca",
+    "dirty": true
+  },
+  "config": {
+    "max_keys": 2,
+    "flood_keys": 1,
+    "offline": false,
+    "half_width": 0.75
+  },
+  "config_hash": "e46e7c8a5eb0",
+  "seed": 0,
+  "model": null,
+  "evaluation_split": null,
+  "datasets": {
+    "claim_verification.jsonl": {
+      "sha256": "d04c8961de5e7b58c2bbb8d41da35a431fd01a73d29189965c3cef306d6599de",
+      "bytes": 9133298
+    }
+  },
+  "hardware": {
+    "platform": "macOS-26.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.13.7",
+    "cpu_count": 8,
+    "torch": "2.14.1",
+    "cuda": false,
+    "cuda_count": 0,
+    "mps": true,
+    "slurm_job_id": null,
+    "slurm_cpus": null,
+    "ram_gb": 8.6
+  },
+  "results": {
+    "match_rates": {
+      "true": {
+        "queried": 2,
+        "usable": 2,
+        "by_radius_km": {
+          "5": {
+            "matched": 0,
+            "n": 2,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.658
+            ]
+          },
+          "10": {
+            "matched": 0,
+            "n": 2,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.658
+            ]
+          },
+          "25": {
+            "matched": 1,
+            "n": 2,
+            "rate": 0.5,
+            "ci95": [
+              0.095,
+              0.905
+            ]
+          },
+          "50": {
+            "matched": 2,
+            "n": 2,
+            "rate": 1.0,
+            "ci95": [
+              0.342,
+              1.0
+            ]
+          }
+        }
+      },
+      "unrelated_event_flood": {
+        "queried": 1,
+        "usable": 1,
+        "by_radius_km": {
+          "5": {
+            "matched": 0,
+            "n": 1,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.793
+            ]
+          },
+          "10": {
+            "matched": 0,
+            "n": 1,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.793
+            ]
+          },
+          "25": {
+            "matched": 1,
+            "n": 1,
+            "rate": 1.0,
+            "ci95": [
+              0.207,
+              1.0
+            ]
+          },
+          "50": {
+            "matched": 1,
+            "n": 1,
+            "rate": 1.0,
+            "ci95": [
+              0.207,
+              1.0
+            ]
+          }
+        }
+      },
+      "wrong_place": {
+        "queried": 2,
+        "usable": 2,
+        "by_radius_km": {
+          "5": {
+            "matched": 0,
+            "n": 2,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.658
+            ]
+          },
+          "10": {
+            "matched": 0,
+            "n": 2,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.658
+            ]
+          },
+          "25": {
+            "matched": 1,
+            "n": 2,
+            "rate": 0.5,
+            "ci95": [
+              0.095,
+              0.905
+            ]
+          },
+          "50": {
+            "matched": 1,
+            "n": 2,
+            "rate": 0.5,
+            "ci95": [
+              0.095,
+              0.905
+            ]
+          }
+        }
+      },
+      "wrong_time": {
+        "queried": 2,
+        "usable": 2,
+        "by_radius_km": {
+          "5": {
+            "matched": 0,
+            "n": 2,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.658
+            ]
+          },
+          "10": {
+            "matched": 0,
+            "n": 2,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.658
+            ]
+          },
+          "25": {
+            "matched": 1,
+            "n": 2,
+            "rate": 0.5,
+            "ci95": [
+              0.095,
+              0.905
+            ]
+          },
+          "50": {
+            "matched": 2,
+            "n": 2,
+            "rate": 1.0,
+            "ci95": [
+              0.342,
+              1.0
+            ]
+          }
+        }
+      },
+      "wrong_year": {
+        "queried": 2,
+        "usable": 2,
+        "by_radius_km": {
+          "5": {
+            "matched": 0,
+            "n": 2,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.658
+            ]
+          },
+          "10": {
+            "matched": 1,
+            "n": 2,
+            "rate": 0.5,
+            "ci95": [
+              0.095,
+              0.905
+            ]
+          },
+          "25": {
+            "matched": 2,
+            "n": 2,
+            "rate": 1.0,
+            "ci95": [
+              0.342,
+              1.0
+            ]
+          },
+          "50": {
+            "matched": 2,
+            "n": 2,
+            "rate": 1.0,
+            "ci95": [
+              0.342,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    "coverage_control": {
+      "query_date": "1999-09-28",
+      "archive_starts": [
+        "2000-11-01",
+        "2012-01-20"
+      ],
+      "claims": 2,
+      "firms_status": {
+        "no_coverage": 2
+      },
+      "outcomes": {
+        "SOURCE_UNAVAILABLE": 2
+      },
+      "contradicted": 0,
+      "requests_sent": 0
+    },
+    "requests_sent": 18,
+    "failed_requests": 0,
+    "status": null
+  },
+  "limitations": [
+    "Posting time stands in for event time, as in the pipeline.",
+    "FIRMS also records persistent heat sources (industry, flares, agriculture); the wrong-time and wrong-year rates estimate how often such a source alone would produce a match.",
+    "Claims are automated extractions; no claim here has a human-verified truth label."
+  ],
+  "status": "completed",
+  "wall_seconds": 16.262
+}

@@ -1,0 +1,5 @@
+system,n,accuracy,macro_f1,wildfire_precision,wildfire_recall,wildfire_f1,flood_precision,flood_recall,flood_f1,tropical_cyclone_precision,tropical_cyclone_recall,tropical_cyclone_f1,earthquake_precision,earthquake_recall,earthquake_f1
+rule_based_env_terms,43401,0.425,0.4,0.727,0.579,0.644,0.191,0.699,0.3,0.995,0.49,0.657,0.0,0.0,0.0
+tfidf_logreg_event_holdout_test,43401,0.753,0.455,0.779,0.349,0.482,0.013,0.009,0.011,0.788,0.913,0.846,0.616,0.393,0.48
+tfidf_logreg_validation_seen_events,52074,0.976,0.962,0.988,0.957,0.972,0.951,0.936,0.944,0.985,0.982,0.984,0.934,0.967,0.95
+tfidf_logreg_random_split_for_comparison,8681,0.97,0.954,0.985,0.951,0.968,0.949,0.913,0.93,0.983,0.976,0.979,0.915,0.967,0.94

@@ -1,0 +1,62 @@
+{
+  "experiment": "week9_event_classification",
+  "run_id": "week9_event_classification-20261214T010156Z",
+  "started_at": "2026-12-14T01:01:56+00:00",
+  "git": {
+    "commit": "0f84ba7fb510f75930c71633bed5badde45db2ca",
+    "dirty": true
+  },
+  "config": {
+    "limit_per_event": null
+  },
+  "config_hash": "b3ae5abdf625",
+  "seed": 0,
+  "model": "tfidf(1-2gram)+logreg(C=1,balanced)",
+  "evaluation_split": "leave-one-event-out",
+  "datasets": {
+    "humaid_claims.csv": {
+      "sha256": "acec5da279ec1c83f1fe2efe398ebe57f9861641f070fe47de60de3d70fd76c1",
+      "bytes": 8755346
+    }
+  },
+  "hardware": {
+    "platform": "macOS-26.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.13.7",
+    "cpu_count": 8,
+    "torch": "2.14.1",
+    "cuda": false,
+    "cuda_count": 0,
+    "mps": true,
+    "slurm_job_id": null,
+    "slurm_cpus": null,
+    "ram_gb": 8.6
+  },
+  "results": {
+    "rule_based_env_terms": {
+      "n": 43401,
+      "accuracy": 0.425,
+      "macro_f1": 0.4
+    },
+    "tfidf_logreg_event_holdout_test": {
+      "n": 43401,
+      "accuracy": 0.753,
+      "macro_f1": 0.455
+    },
+    "tfidf_logreg_validation_seen_events": {
+      "n": 52074,
+      "accuracy": 0.976,
+      "macro_f1": 0.962
+    },
+    "tfidf_logreg_random_split_for_comparison": {
+      "n": 8681,
+      "accuracy": 0.97,
+      "macro_f1": 0.954
+    }
+  },
+  "limitations": [
+    "labels are event membership, not per-tweet hazard mentions and not veracity"
+  ],
+  "status": "completed",
+  "wall_seconds": 191.378
+}

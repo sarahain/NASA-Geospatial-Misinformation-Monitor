@@ -1,0 +1,175 @@
+{
+  "checked_at": "2026-12-07T15:34:15+00:00",
+  "evidence_sources": [
+    {
+      "source": "NASA FIRMS active fire",
+      "product": "",
+      "independence_group": "satellite_active_fire",
+      "categories": "wildfire",
+      "implemented": true,
+      "credentials": "FIRMS_MAP_KEY",
+      "credentials_set": true,
+      "note": "HTTP 200",
+      "state": "connected",
+      "latency_ms": 639
+    },
+    {
+      "source": "USGS Water Data",
+      "product": "OGC API v1 continuous + daily values",
+      "independence_group": "stream_gauge",
+      "categories": "flood, hydrology, drought",
+      "implemented": true,
+      "credentials": "none",
+      "credentials_set": true,
+      "note": "HTTP 200",
+      "state": "connected",
+      "latency_ms": 720
+    },
+    {
+      "source": "FloodNet NYC street sensors",
+      "product": "NYC Open Data aq7i-eu5q (events), kb2e-tjy3 (sensors)",
+      "independence_group": "street_flood_sensor",
+      "categories": "flood",
+      "implemented": true,
+      "credentials": "none",
+      "credentials_set": true,
+      "note": "HTTP 200",
+      "state": "connected",
+      "latency_ms": 609
+    },
+    {
+      "source": "Open-Meteo archive (ERA5 reanalysis)",
+      "product": "ERA5 daily precipitation_sum, wind_speed_10m_max",
+      "independence_group": "weather_reanalysis",
+      "categories": "severe_weather, flood",
+      "implemented": true,
+      "credentials": "none",
+      "credentials_set": true,
+      "note": "HTTP 200",
+      "state": "connected",
+      "latency_ms": 440
+    },
+    {
+      "source": "NWS Local Storm Reports (IEM archive)",
+      "product": "NWS LSR",
+      "independence_group": "storm_report",
+      "categories": "flood, hydrology, severe_weather, wildfire",
+      "implemented": true,
+      "credentials": "none",
+      "credentials_set": true,
+      "note": "HTTP 200",
+      "state": "connected",
+      "latency_ms": 245
+    },
+    {
+      "source": "NASA POWER daily meteorology",
+      "product": "POWER Daily API: PRECTOTCORR, WS10M_MAX, T2M_MAX (MERRA-2)",
+      "independence_group": "weather_reanalysis",
+      "categories": "flood, hydrology, severe_weather, drought",
+      "implemented": true,
+      "credentials": "none",
+      "credentials_set": true,
+      "note": "HTTP 200",
+      "state": "connected",
+      "latency_ms": 359
+    },
+    {
+      "source": "EPA AirNow observations",
+      "product": "AirNow historical observations by lat/long",
+      "independence_group": "air_quality_monitor",
+      "categories": "air_quality",
+      "implemented": true,
+      "credentials": "AIRNOW_API_KEY",
+      "credentials_set": false,
+      "note": "missing credentials: AIRNOW_API_KEY",
+      "state": "blocked"
+    },
+    {
+      "source": "EPA Air Quality System",
+      "product": "AQS Data Mart API",
+      "independence_group": "air_quality_monitor",
+      "categories": "air_quality",
+      "implemented": false,
+      "credentials": "AQS_EMAIL, AQS_KEY",
+      "credentials_set": false,
+      "note": "missing credentials: AQS_EMAIL, AQS_KEY",
+      "state": "not implemented"
+    },
+    {
+      "source": "NASA OPERA DSWx surface water extent",
+      "product": "OPERA_L3_DSWX-S1 / DSWX-HLS",
+      "independence_group": "satellite_surface_water",
+      "categories": "flood",
+      "implemented": false,
+      "credentials": "EARTHDATA_TOKEN",
+      "credentials_set": false,
+      "note": "missing credentials: EARTHDATA_TOKEN",
+      "state": "not implemented"
+    },
+    {
+      "source": "US Drought Monitor",
+      "product": "USDM weekly categories",
+      "independence_group": "drought_index",
+      "categories": "drought",
+      "implemented": false,
+      "credentials": "none",
+      "credentials_set": false,
+      "note": "not implemented (no drought claims in the corpus)",
+      "state": "not implemented"
+    }
+  ],
+  "other_services": [
+    {
+      "service": "X API v2 (recent + full-archive search)",
+      "purpose": "post collection",
+      "credentials": "X_BEARER_TOKEN",
+      "state": "credentials set (not called)",
+      "note": "paid per post returned; no request is made by this check; full-archive access unconfirmed"
+    },
+    {
+      "service": "TikTok Research API",
+      "purpose": "post collection",
+      "credentials": "TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET",
+      "state": "blocked: credentials missing",
+      "note": "adapter only; research access not approved"
+    },
+    {
+      "service": "Google Geocoding",
+      "purpose": "geocoding fallback",
+      "credentials": "GOOGLE_GEOCODING_API_KEY",
+      "state": "blocked: credentials missing",
+      "note": "optional"
+    },
+    {
+      "service": "PostGIS",
+      "purpose": "spatial database",
+      "credentials": "DATABASE_URL",
+      "state": "blocked: credentials missing",
+      "note": "optional; files are the default store"
+    },
+    {
+      "service": "OpenStreetMap Nominatim",
+      "purpose": "geocoding",
+      "credentials": "none",
+      "state": "connected",
+      "note": "HTTP 200",
+      "latency_ms": 66
+    },
+    {
+      "service": "Ollama (local LLM)",
+      "purpose": "machine annotation of posts",
+      "credentials": "none",
+      "state": "unreachable",
+      "note": "ConnectionError",
+      "latency_ms": null
+    },
+    {
+      "service": "Hugging Face Hub",
+      "purpose": "model weights",
+      "credentials": "none",
+      "state": "connected",
+      "note": "HTTP 200",
+      "latency_ms": 71
+    }
+  ]
+}

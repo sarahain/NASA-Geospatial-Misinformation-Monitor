@@ -1,0 +1,9 @@
+scope,configuration,description,claims,SUPPORTED,CONTRADICTED,INSUFFICIENT_EVIDENCE,LOCATION_AMBIGUOUS,DATE_AMBIGUOUS,SOURCE_UNAVAILABLE,OUT_OF_SCOPE,supported_rate,abstention_rate,agreement_with_full_evidence,microseconds_per_claim,peak_python_memory_mb
+all_claims,1_text_only,Text only,3102,2286,0,201,0,0,0,615,0.919,0.081,0.298,0.7,0.0
+all_claims,2_text_geo,Text + geography,3102,1116,0,73,1248,50,0,615,0.449,0.551,0.712,4.7,0.0
+all_claims,3_text_geo_satellite,Text + geography + satellite,3102,122,0,408,175,16,1766,615,0.049,0.951,0.436,32.6,0.02
+all_claims,4_text_geo_satellite_environmental,Text + geography + satellite + environmental,3102,270,0,914,1237,49,17,615,0.109,0.891,1.0,41.0,0.01
+wildfire_claims,1_text_only,Text only,801,679,0,42,0,0,0,80,0.942,0.058,0.256,0.7,0.0
+wildfire_claims,2_text_geo,Text + geography,801,509,0,21,175,16,0,80,0.706,0.294,0.494,4.7,0.0
+wildfire_claims,3_text_geo_satellite,Text + geography + satellite,801,122,0,408,175,16,0,80,0.169,0.831,1.0,32.6,0.02
+wildfire_claims,4_text_geo_satellite_environmental,Text + geography + satellite + environmental,801,122,0,408,175,16,0,80,0.169,0.831,1.0,41.0,0.01

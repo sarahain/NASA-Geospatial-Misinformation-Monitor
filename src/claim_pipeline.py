@@ -33,6 +33,7 @@ import http_utils
 import env_terms
 import satellite_verification as sv
 import water_verification as wv
+import weather_verification as wth
 
 ROOT = Path(__file__).resolve().parent.parent
 PROCESSED = ROOT / "data" / "processed"
@@ -51,7 +52,6 @@ FIRMS_TO_VERDICT = {
 }
 WATER_CATEGORIES = {"flood", "hydrology", "drought"}
 UNINTEGRATED = {
-    "severe_weather": "NOAA/NWS observations and alerts (api.weather.gov) are not yet integrated.",
     "air_quality": "Air-quality observations (EPA AirNow / NASA TEMPO) are not yet integrated.",
     "land_change": "Land-cover change data (GLOBE Land Cover / Landsat) are not yet integrated.",
 }
@@ -59,6 +59,19 @@ UNINTEGRATED = {
 
 def _now():
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+def detect_language(text):
+    """Best-effort language code (langdetect) for provenance; None if undetectable."""
+    if not text or not str(text).strip():
+        return None
+    try:
+        from langdetect import DetectorFactory, detect
+        DetectorFactory.seed = 0
+        code = detect(str(text)[:2000])
+        return code if len(code) <= 3 else None
+    except Exception:  # noqa: BLE001 - detection failure must not break verification
+        return None
 
 
 def _base(post, cls, dt):
@@ -82,6 +95,7 @@ def _base(post, cls, dt):
         "location_text": post.get("llm_location") or (cls["regional_places"][0] if cls["regional_places"] else None),
         "latitude": None, "longitude": None, "location_confidence": None, "ambiguity_status": None,
         "scientific_sources": None, "observation_ids": [], "distance_km": None, "temporal_difference_hours": None,
+        "language": detect_language(post.get("text", "")),
         "measurements": [], "limitations": [], "uncertainty": None, "verdict": None, "explanation": "",
         "evidence": {}, "model_version": f"{PIPELINE_VERSION}+{env_terms.VERSION}+{wv.VERSION}",
         "processed_at": _now(),
@@ -108,6 +122,9 @@ def verify_post(post, geocode_fn=None, usgs_client=None, firms_fetch=None, firms
         rec.update(verdict="Not verifiable using integrated sources",
                    explanation=UNINTEGRATED.get(cat, "No environmental category could be assigned."))
         return rec
+    if rec["language"] and rec["language"] != "en":
+        rec["limitations"].append(f"Post detected as '{rec['language']}'; English-tuned claim "
+                                  "extraction may have missed claims.")
 
     geocode_fn = geocode_fn or sv.resolve_location
     if post.get("latitude") not in (None, "") and post.get("longitude") not in (None, ""):
@@ -118,6 +135,18 @@ def verify_post(post, geocode_fn=None, usgs_client=None, firms_fetch=None, firms
     if coords:
         rec.update({k: coords.get(k) for k in ("latitude", "longitude", "location_confidence", "ambiguity_status")})
         rec["display_name"] = coords.get("display_name")
+
+    if cat == "severe_weather":
+        w = wth.verify_weather_claim({"claim_id": rec["claim_id"], "text": post.get("text", ""),
+                                      "latitude": coords["latitude"] if coords else None,
+                                      "longitude": coords["longitude"] if coords else None,
+                                      "event_date": rec["event_date"],
+                                      "uncertainty_days": rec["date_uncertainty_days"]})
+        for k in ("scientific_sources", "verdict", "explanation", "measurements",
+                  "limitations", "uncertainty"):
+            rec[k] = w.get(k)
+        rec["evidence"] = w.get("evidence", {})
+        return rec
 
     if cat == "wildfire":
         row = dict(post, llm_hazard_type=post.get("llm_hazard_type") or "wildfire",
@@ -155,6 +184,24 @@ def verify_post(post, geocode_fn=None, usgs_client=None, firms_fetch=None, firms
                                               "parameter_code", "parameter", "unit", "series_kind", "trend",
                                               "historical_context", "peak_value", "peak_time", "approval_status",
                                               "source_url", "retrieved_at", "source_status") if k in w}
+    # Non-US / no-gauge fallback: Open-Meteo precipitation gives honest context
+    # (never upgrades to Supported on its own).
+    if rec["verdict"] == "Insufficient evidence" and rec["event_date"]:
+        pc = wth.precip_context(coords["latitude"], coords["longitude"], rec["event_date"],
+                                rec["date_uncertainty_days"])
+        if pc:
+            heavy = pc["max_daily_mm"] >= wth.HEAVY_RAIN_MM
+            rec["evidence"]["precipitation_context"] = pc
+            rec["scientific_sources"] = (rec["scientific_sources"] or "") + "; Open-Meteo archive (ERA5)"
+            rec["verdict"] = "Inconclusive"
+            rec["uncertainty"] = "high"
+            rec["explanation"] = (
+                f"No usable gauge coverage. Open-Meteo shows up to {pc['max_daily_mm']:.1f} mm "
+                f"precipitation on {pc['date']} - "
+                + ("consistent with flood-producing rain, but grid data cannot confirm flooding at the claimed place."
+                   if heavy else
+                   "below heavy-rain thresholds; weak evidence either way."))
+            rec["limitations"].append("Precipitation context only; no stream gauge or flood observation.")
     return rec
 
 

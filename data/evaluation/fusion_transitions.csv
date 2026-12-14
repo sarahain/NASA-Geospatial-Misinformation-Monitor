@@ -1,0 +1,13 @@
+pipeline_verdict,fusion_verdict,claims
+Inconclusive,INSUFFICIENT_EVIDENCE,714
+Not verifiable using integrated sources,UNVERIFIABLE,632
+Insufficient evidence,INSUFFICIENT_EVIDENCE,452
+Inconclusive,PARTIALLY_SUPPORTED,344
+Supported,PARTIALLY_SUPPORTED,304
+Not verifiable using integrated sources,INSUFFICIENT_EVIDENCE,243
+Supported,SUPPORTED,143
+Insufficient evidence,PARTIALLY_SUPPORTED,128
+Inconclusive,SUPPORTED,69
+Insufficient evidence,SUPPORTED,58
+Not verifiable using integrated sources,PARTIALLY_SUPPORTED,14
+Supported,INSUFFICIENT_EVIDENCE,1

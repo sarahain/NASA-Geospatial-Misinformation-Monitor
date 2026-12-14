@@ -154,7 +154,9 @@ def test_pipeline_routes_and_resumes(tmp_path):
     s = cp.run(inp, out, usgs_client=c, today=TODAY)
     assert s["processed"] == 1
     recs = {r["claim_id"]: r for r in map(json.loads, out.read_text().splitlines())}
-    assert recs["1"]["verdict"] == "Not verifiable using integrated sources"
+    # hurricane now routes to Open-Meteo weather verification; with no resolved
+    # location in this fixture it returns Insufficient evidence (not "Not verifiable")
+    assert recs["1"]["verdict"] == "Insufficient evidence"
     assert recs["2"]["verdict"] == "Not verifiable using integrated sources"
     assert recs["3"]["verdict"] == "Supported" and recs["3"]["evidence"]["station_id"] == "USGS-01403060"
     assert all(r["review_status"] == "pending" for r in recs.values())

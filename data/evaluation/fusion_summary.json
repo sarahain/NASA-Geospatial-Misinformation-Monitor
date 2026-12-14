@@ -1,0 +1,137 @@
+{
+  "claims": 3102,
+  "config_hash": "ad7d98e0ee04",
+  "model_version": "fusion-1.0",
+  "score_type": "heuristic evidence score (uncalibrated; not a probability of truth)",
+  "verdicts": {
+    "SUPPORTED": 270,
+    "INSUFFICIENT_EVIDENCE": 1410,
+    "UNVERIFIABLE": 632,
+    "PARTIALLY_SUPPORTED": 790
+  },
+  "verdicts_as_posted": {
+    "INSUFFICIENT_EVIDENCE": 2012,
+    "UNVERIFIABLE": 632,
+    "SUPPORTED": 180,
+    "PARTIALLY_SUPPORTED": 278
+  },
+  "outcomes": {
+    "SUPPORTED": 270,
+    "INSUFFICIENT_EVIDENCE": 914,
+    "OUT_OF_SCOPE": 615,
+    "LOCATION_AMBIGUOUS": 1237,
+    "DATE_AMBIGUOUS": 49,
+    "SOURCE_UNAVAILABLE": 17
+  },
+  "by_category": {
+    "air_quality": {
+      "UNVERIFIABLE": 7
+    },
+    "flood": {
+      "INSUFFICIENT_EVIDENCE": 323,
+      "PARTIALLY_SUPPORTED": 38,
+      "SUPPORTED": 90,
+      "UNVERIFIABLE": 110
+    },
+    "hydrology": {
+      "UNVERIFIABLE": 1,
+      "INSUFFICIENT_EVIDENCE": 1
+    },
+    "land_change": {
+      "UNVERIFIABLE": 97
+    },
+    "none": {
+      "UNVERIFIABLE": 180
+    },
+    "severe_weather": {
+      "INSUFFICIENT_EVIDENCE": 774,
+      "PARTIALLY_SUPPORTED": 465,
+      "SUPPORTED": 58,
+      "UNVERIFIABLE": 157
+    },
+    "wildfire": {
+      "SUPPORTED": 122,
+      "INSUFFICIENT_EVIDENCE": 312,
+      "UNVERIFIABLE": 80,
+      "PARTIALLY_SUPPORTED": 287
+    }
+  },
+  "with_any_evidence": 2033,
+  "supported_by_two_or_more_groups": 25,
+  "supporting_group_counts": {
+    "satellite_active_fire": 409,
+    "weather_reanalysis": 333,
+    "storm_report": 288,
+    "street_flood_sensor": 5,
+    "stream_gauge": 27
+  },
+  "capped_claims": 299,
+  "cap_reasons": {
+    "the post is a forecast, warning or question rather than a report that the event occurred": 257,
+    "the post refers to an earlier event but no event date could be resolved; evidence was matched to the posting date": 12,
+    "the place name is ambiguous (several candidate locations)": 43,
+    "the place is a state/country-sized region, so a match near its centroid is not specific": 7
+  },
+  "transitions": [
+    {
+      "pipeline_verdict": "Inconclusive",
+      "fusion_verdict": "INSUFFICIENT_EVIDENCE",
+      "claims": 714
+    },
+    {
+      "pipeline_verdict": "Not verifiable using integrated sources",
+      "fusion_verdict": "UNVERIFIABLE",
+      "claims": 632
+    },
+    {
+      "pipeline_verdict": "Insufficient evidence",
+      "fusion_verdict": "INSUFFICIENT_EVIDENCE",
+      "claims": 452
+    },
+    {
+      "pipeline_verdict": "Inconclusive",
+      "fusion_verdict": "PARTIALLY_SUPPORTED",
+      "claims": 344
+    },
+    {
+      "pipeline_verdict": "Supported",
+      "fusion_verdict": "PARTIALLY_SUPPORTED",
+      "claims": 304
+    },
+    {
+      "pipeline_verdict": "Not verifiable using integrated sources",
+      "fusion_verdict": "INSUFFICIENT_EVIDENCE",
+      "claims": 243
+    },
+    {
+      "pipeline_verdict": "Supported",
+      "fusion_verdict": "SUPPORTED",
+      "claims": 143
+    },
+    {
+      "pipeline_verdict": "Insufficient evidence",
+      "fusion_verdict": "PARTIALLY_SUPPORTED",
+      "claims": 128
+    },
+    {
+      "pipeline_verdict": "Inconclusive",
+      "fusion_verdict": "SUPPORTED",
+      "claims": 69
+    },
+    {
+      "pipeline_verdict": "Insufficient evidence",
+      "fusion_verdict": "SUPPORTED",
+      "claims": 58
+    },
+    {
+      "pipeline_verdict": "Not verifiable using integrated sources",
+      "fusion_verdict": "PARTIALLY_SUPPORTED",
+      "claims": 14
+    },
+    {
+      "pipeline_verdict": "Supported",
+      "fusion_verdict": "INSUFFICIENT_EVIDENCE",
+      "claims": 1
+    }
+  ]
+}

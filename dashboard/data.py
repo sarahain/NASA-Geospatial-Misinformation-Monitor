@@ -45,11 +45,14 @@ def _mtime(path):
 
 
 @st.cache_data(show_spinner=False)
-def load_annotated(_mtime=None):
-    path = PROCESSED / "x_llm_annotated.csv"
+def load_annotated(mtime=None, path=None):
+    path = Path(path or PROCESSED / "x_llm_annotated.csv")
     if not path.exists():
         return None
     df = pd.read_csv(path, dtype={"post_id": str})
+    for col in ("created_at", "llm_is_hazard_claim", "llm_hazard_type", "llm_location", "llm_confidence"):
+        if col not in df.columns:
+            df[col] = None
     df["created_at"] = pd.to_datetime(df["created_at"], utc=True, errors="coerce")
     df["llm_is_hazard_claim"] = df["llm_is_hazard_claim"].astype(str).str.lower().eq("true")
     df["llm_location"] = df["llm_location"].fillna("")
@@ -58,8 +61,8 @@ def load_annotated(_mtime=None):
 
 
 @st.cache_data(show_spinner=False)
-def load_verification(_mtime=None):
-    path = PROCESSED / "satellite_verification.csv"
+def load_verification(mtime=None, path=None):
+    path = Path(path or PROCESSED / "satellite_verification.csv")
     if not path.exists():
         return None
     df = pd.read_csv(path, dtype={"post_id": str})
@@ -72,8 +75,8 @@ def load_verification(_mtime=None):
 
 
 @st.cache_data(show_spinner=False)
-def load_detections(_mtime=None):
-    path = PROCESSED / "satellite_detections.json"
+def load_detections(mtime=None, path=None):
+    path = Path(path or PROCESSED / "satellite_detections.json")
     if not path.exists():
         return {}
     try:
@@ -101,13 +104,13 @@ def detections_frame(store, post_ids=None):
 
 
 @st.cache_data(show_spinner=False)
-def load_csv(name, _mtime=None):
-    path = DATA / name
+def load_csv(name, mtime=None, root=None):
+    path = Path(root or DATA) / name
     return pd.read_csv(path) if path.exists() else None
 
 
 def load_eval(name):
-    return load_csv(f"evaluation/{name}", _mtime(EVAL / name))
+    return load_csv(name, _mtime(EVAL / name), str(EVAL))
 
 
 def load_summary():
@@ -116,11 +119,10 @@ def load_summary():
 
 
 def load_all():
-    return {
-        "annotated": load_annotated(_mtime(PROCESSED / "x_llm_annotated.csv")),
-        "verification": load_verification(_mtime(PROCESSED / "satellite_verification.csv")),
-        "detections": load_detections(_mtime(PROCESSED / "satellite_detections.json")),
-    }
+    files = {"annotated": (load_annotated, PROCESSED / "x_llm_annotated.csv"),
+             "verification": (load_verification, PROCESSED / "satellite_verification.csv"),
+             "detections": (load_detections, PROCESSED / "satellite_detections.json")}
+    return {name: fn(_mtime(path), str(path)) for name, (fn, path) in files.items()}
 
 
 @st.cache_resource(show_spinner=False)

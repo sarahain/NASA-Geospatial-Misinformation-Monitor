@@ -1,0 +1,86 @@
+{
+  "checked_at": "2026-12-14T08:45:11-0500",
+  "method": "headless Chrome via selenium against http://localhost:8501",
+  "pages": {
+    "research": {
+      "title": "Research overview",
+      "exceptions": 0,
+      "exc_text": null,
+      "seconds": 10.5,
+      "iframes": 0,
+      "charts": 2,
+      "downloads": 0,
+      "secret_leak": false
+    },
+    "investigate": {
+      "title": "Claim investigation",
+      "exceptions": 0,
+      "exc_text": null,
+      "seconds": 6.4,
+      "iframes": 1,
+      "charts": 0,
+      "downloads": 1,
+      "secret_leak": false
+    },
+    "results": {
+      "title": "Experimental results",
+      "exceptions": 0,
+      "exc_text": null,
+      "seconds": 6.3,
+      "iframes": 0,
+      "charts": 3,
+      "downloads": 0,
+      "secret_leak": false
+    },
+    "limitations": {
+      "title": "Limitations and exports",
+      "exceptions": 0,
+      "exc_text": null,
+      "seconds": 6.1,
+      "iframes": 0,
+      "charts": 0,
+      "downloads": 4,
+      "secret_leak": false
+    },
+    "map-explorer": {
+      "title": "Claim evidence map",
+      "exceptions": 0,
+      "exc_text": null,
+      "seconds": 13.0,
+      "iframes": 0,
+      "charts": 0,
+      "downloads": 0,
+      "secret_leak": false
+    },
+    "fusion": {
+      "title": "Evidence fusion verdicts",
+      "exceptions": 0,
+      "exc_text": null,
+      "seconds": 6.5,
+      "iframes": 1,
+      "charts": 2,
+      "downloads": 2,
+      "secret_leak": false
+    },
+    "research-eval": {
+      "title": "Evaluation and data quality",
+      "exceptions": 0,
+      "exc_text": null,
+      "seconds": 8.4,
+      "iframes": 0,
+      "charts": 3,
+      "downloads": 1,
+      "secret_leak": false
+    },
+    "hpc": {
+      "title": "HPC benchmarks and experiment runs",
+      "exceptions": 0,
+      "exc_text": null,
+      "seconds": 4.7,
+      "iframes": 0,
+      "charts": 2,
+      "downloads": 0,
+      "secret_leak": false
+    }
+  }
+}

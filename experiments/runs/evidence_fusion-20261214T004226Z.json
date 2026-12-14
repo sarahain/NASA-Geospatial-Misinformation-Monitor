@@ -1,0 +1,258 @@
+{
+  "experiment": "evidence_fusion",
+  "run_id": "evidence_fusion-20261214T004226Z",
+  "started_at": "2026-12-14T00:42:26+00:00",
+  "git": {
+    "commit": "0f84ba7fb510f75930c71633bed5badde45db2ca",
+    "dirty": true
+  },
+  "config": {
+    "version": "fusion-1.0",
+    "checkable_categories": [
+      "wildfire",
+      "flood",
+      "hydrology",
+      "drought",
+      "severe_weather"
+    ],
+    "groups": {
+      "satellite_active_fire": {
+        "radius_km": 25.0,
+        "hours": 48.0,
+        "reliability": 0.9
+      },
+      "stream_gauge": {
+        "radius_km": 25.0,
+        "hours": 72.0,
+        "reliability": 0.95
+      },
+      "street_flood_sensor": {
+        "radius_km": 0.8,
+        "hours": 48.0,
+        "reliability": 0.95
+      },
+      "storm_report": {
+        "radius_km": 40.0,
+        "hours": 48.0,
+        "reliability": 0.85
+      },
+      "weather_reanalysis": {
+        "radius_km": 55.0,
+        "hours": 48.0,
+        "reliability": 0.6
+      },
+      "air_quality_monitor": {
+        "radius_km": 50.0,
+        "hours": 24.0,
+        "reliability": 0.85
+      },
+      "aerial_imagery": {
+        "radius_km": 2.0,
+        "hours": 24.0,
+        "reliability": 0.9
+      }
+    },
+    "record_score": {
+      "base": 0.5,
+      "proximity_w": 0.25,
+      "temporal_w": 0.25,
+      "unknown_component": 0.5
+    },
+    "within_group_credit": 0.5,
+    "context_weight": 0.4,
+    "thresholds": {
+      "supported": 0.5,
+      "partial": 0.25,
+      "contradicted": 0.5
+    },
+    "granularity_km": {
+      "provided": 1.0,
+      "local": 5.0,
+      "county": 30.0,
+      "region": 200.0,
+      "unknown": 50.0
+    },
+    "granularity_factor": {
+      "provided": 1.0,
+      "local": 1.0,
+      "county": 0.85,
+      "region": 0.6,
+      "unknown": 0.8
+    },
+    "region_cap_km": 100.0,
+    "config_hash": "ad7d98e0ee04"
+  },
+  "config_hash": "40f18f7a43be",
+  "seed": null,
+  "model": "fusion-1.0",
+  "evaluation_split": null,
+  "datasets": {
+    "claim_verification.jsonl": {
+      "sha256": "d04c8961de5e7b58c2bbb8d41da35a431fd01a73d29189965c3cef306d6599de",
+      "bytes": 9133298
+    },
+    "claim_verification_v2.jsonl": {
+      "sha256": "8cd8e1c08049873688ca5401118f2fcc8c25261a4f157cf4a785729d5df14ab9",
+      "bytes": 2827977
+    },
+    "live_evidence.jsonl": {
+      "sha256": "a242bd606583f55b14330b50a0a3455b5ad10c17898a48647018ffb21c2e5eee",
+      "bytes": 7863333
+    }
+  },
+  "hardware": {
+    "platform": "macOS-26.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.13.7",
+    "cpu_count": 8,
+    "torch": "2.14.1",
+    "cuda": false,
+    "cuda_count": 0,
+    "mps": true,
+    "slurm_job_id": null,
+    "slurm_cpus": null,
+    "ram_gb": 8.6
+  },
+  "results": {
+    "claims": 3102,
+    "config_hash": "ad7d98e0ee04",
+    "model_version": "fusion-1.0",
+    "score_type": "heuristic evidence score (uncalibrated; not a probability of truth)",
+    "verdicts": {
+      "SUPPORTED": 270,
+      "INSUFFICIENT_EVIDENCE": 1410,
+      "UNVERIFIABLE": 632,
+      "PARTIALLY_SUPPORTED": 790
+    },
+    "verdicts_as_posted": {
+      "INSUFFICIENT_EVIDENCE": 2012,
+      "UNVERIFIABLE": 632,
+      "SUPPORTED": 180,
+      "PARTIALLY_SUPPORTED": 278
+    },
+    "outcomes": {
+      "SUPPORTED": 270,
+      "INSUFFICIENT_EVIDENCE": 914,
+      "OUT_OF_SCOPE": 615,
+      "LOCATION_AMBIGUOUS": 1237,
+      "DATE_AMBIGUOUS": 49,
+      "SOURCE_UNAVAILABLE": 17
+    },
+    "by_category": {
+      "air_quality": {
+        "UNVERIFIABLE": 7
+      },
+      "flood": {
+        "INSUFFICIENT_EVIDENCE": 323,
+        "PARTIALLY_SUPPORTED": 38,
+        "SUPPORTED": 90,
+        "UNVERIFIABLE": 110
+      },
+      "hydrology": {
+        "UNVERIFIABLE": 1,
+        "INSUFFICIENT_EVIDENCE": 1
+      },
+      "land_change": {
+        "UNVERIFIABLE": 97
+      },
+      "none": {
+        "UNVERIFIABLE": 180
+      },
+      "severe_weather": {
+        "INSUFFICIENT_EVIDENCE": 774,
+        "PARTIALLY_SUPPORTED": 465,
+        "SUPPORTED": 58,
+        "UNVERIFIABLE": 157
+      },
+      "wildfire": {
+        "SUPPORTED": 122,
+        "INSUFFICIENT_EVIDENCE": 312,
+        "UNVERIFIABLE": 80,
+        "PARTIALLY_SUPPORTED": 287
+      }
+    },
+    "with_any_evidence": 2033,
+    "supported_by_two_or_more_groups": 25,
+    "supporting_group_counts": {
+      "satellite_active_fire": 409,
+      "weather_reanalysis": 333,
+      "storm_report": 288,
+      "street_flood_sensor": 5,
+      "stream_gauge": 27
+    },
+    "capped_claims": 299,
+    "cap_reasons": {
+      "the post is a forecast, warning or question rather than a report that the event occurred": 257,
+      "the post refers to an earlier event but no event date could be resolved; evidence was matched to the posting date": 12,
+      "the place name is ambiguous (several candidate locations)": 43,
+      "the place is a state/country-sized region, so a match near its centroid is not specific": 7
+    },
+    "transitions": [
+      {
+        "pipeline_verdict": "Inconclusive",
+        "fusion_verdict": "INSUFFICIENT_EVIDENCE",
+        "claims": 714
+      },
+      {
+        "pipeline_verdict": "Not verifiable using integrated sources",
+        "fusion_verdict": "UNVERIFIABLE",
+        "claims": 632
+      },
+      {
+        "pipeline_verdict": "Insufficient evidence",
+        "fusion_verdict": "INSUFFICIENT_EVIDENCE",
+        "claims": 452
+      },
+      {
+        "pipeline_verdict": "Inconclusive",
+        "fusion_verdict": "PARTIALLY_SUPPORTED",
+        "claims": 344
+      },
+      {
+        "pipeline_verdict": "Supported",
+        "fusion_verdict": "PARTIALLY_SUPPORTED",
+        "claims": 304
+      },
+      {
+        "pipeline_verdict": "Not verifiable using integrated sources",
+        "fusion_verdict": "INSUFFICIENT_EVIDENCE",
+        "claims": 243
+      },
+      {
+        "pipeline_verdict": "Supported",
+        "fusion_verdict": "SUPPORTED",
+        "claims": 143
+      },
+      {
+        "pipeline_verdict": "Insufficient evidence",
+        "fusion_verdict": "PARTIALLY_SUPPORTED",
+        "claims": 128
+      },
+      {
+        "pipeline_verdict": "Inconclusive",
+        "fusion_verdict": "SUPPORTED",
+        "claims": 69
+      },
+      {
+        "pipeline_verdict": "Insufficient evidence",
+        "fusion_verdict": "SUPPORTED",
+        "claims": 58
+      },
+      {
+        "pipeline_verdict": "Not verifiable using integrated sources",
+        "fusion_verdict": "PARTIALLY_SUPPORTED",
+        "claims": 14
+      },
+      {
+        "pipeline_verdict": "Supported",
+        "fusion_verdict": "INSUFFICIENT_EVIDENCE",
+        "claims": 1
+      }
+    ]
+  },
+  "limitations": [
+    "heuristic scores; no human labels, so no accuracy is reported"
+  ],
+  "status": "completed",
+  "wall_seconds": 3.166
+}

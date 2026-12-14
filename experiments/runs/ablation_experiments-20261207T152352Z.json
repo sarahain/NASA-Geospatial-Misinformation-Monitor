@@ -1,0 +1,172 @@
+{
+  "experiment": "ablation_experiments",
+  "run_id": "ablation_experiments-20261207T152352Z",
+  "started_at": "2026-12-07T15:23:52+00:00",
+  "git": {
+    "commit": "0f84ba7fb510f75930c71633bed5badde45db2ca",
+    "dirty": true
+  },
+  "config": {
+    "version": "fusion-1.0",
+    "checkable_categories": [
+      "wildfire",
+      "flood",
+      "hydrology",
+      "drought",
+      "severe_weather"
+    ],
+    "groups": {
+      "satellite_active_fire": {
+        "radius_km": 25.0,
+        "hours": 48.0,
+        "reliability": 0.9
+      },
+      "stream_gauge": {
+        "radius_km": 25.0,
+        "hours": 72.0,
+        "reliability": 0.95
+      },
+      "street_flood_sensor": {
+        "radius_km": 0.8,
+        "hours": 48.0,
+        "reliability": 0.95
+      },
+      "storm_report": {
+        "radius_km": 40.0,
+        "hours": 48.0,
+        "reliability": 0.85
+      },
+      "weather_reanalysis": {
+        "radius_km": 55.0,
+        "hours": 48.0,
+        "reliability": 0.6
+      },
+      "air_quality_monitor": {
+        "radius_km": 50.0,
+        "hours": 24.0,
+        "reliability": 0.85
+      },
+      "aerial_imagery": {
+        "radius_km": 2.0,
+        "hours": 24.0,
+        "reliability": 0.9
+      }
+    },
+    "record_score": {
+      "base": 0.5,
+      "proximity_w": 0.25,
+      "temporal_w": 0.25,
+      "unknown_component": 0.5
+    },
+    "within_group_credit": 0.5,
+    "context_weight": 0.4,
+    "thresholds": {
+      "supported": 0.5,
+      "partial": 0.25,
+      "contradicted": 0.5
+    },
+    "granularity_km": {
+      "provided": 1.0,
+      "local": 5.0,
+      "county": 30.0,
+      "region": 200.0,
+      "unknown": 50.0
+    },
+    "granularity_factor": {
+      "provided": 1.0,
+      "local": 1.0,
+      "county": 0.85,
+      "region": 0.6,
+      "unknown": 0.8
+    },
+    "region_cap_km": 100.0,
+    "config_hash": "ad7d98e0ee04"
+  },
+  "config_hash": "40f18f7a43be",
+  "seed": 0,
+  "model": null,
+  "evaluation_split": "all claims; review queue for human metrics",
+  "datasets": {
+    "claim_verification.jsonl": {
+      "sha256": "d04c8961de5e7b58c2bbb8d41da35a431fd01a73d29189965c3cef306d6599de",
+      "bytes": 9133298
+    },
+    "live_evidence.jsonl": {
+      "sha256": "a242bd606583f55b14330b50a0a3455b5ad10c17898a48647018ffb21c2e5eee",
+      "bytes": 7863333
+    },
+    "week7_review_queue.csv": {
+      "sha256": "5df9ac58f5e443a260b9500ed6f6f785bde8aa48bb316a41d24b86bf2e3512b3",
+      "bytes": 53878
+    }
+  },
+  "hardware": {
+    "platform": "macOS-26.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.13.7",
+    "cpu_count": 8,
+    "torch": "2.14.1",
+    "cuda": false,
+    "cuda_count": 0,
+    "mps": true,
+    "slurm_job_id": null,
+    "slurm_cpus": null,
+    "ram_gb": 8.6
+  },
+  "results": {
+    "A_text_only": {
+      "SUPPORTED": 2843,
+      "CONTRADICTED": 0,
+      "PARTIALLY_SUPPORTED": 0,
+      "INSUFFICIENT_EVIDENCE": 0,
+      "UNVERIFIABLE": 259
+    },
+    "B_text_geo": {
+      "SUPPORTED": 2587,
+      "CONTRADICTED": 0,
+      "PARTIALLY_SUPPORTED": 0,
+      "INSUFFICIENT_EVIDENCE": 286,
+      "UNVERIFIABLE": 229
+    },
+    "C_text_geo_time": {
+      "SUPPORTED": 2587,
+      "CONTRADICTED": 0,
+      "PARTIALLY_SUPPORTED": 0,
+      "INSUFFICIENT_EVIDENCE": 286,
+      "UNVERIFIABLE": 229
+    },
+    "D_satellite": {
+      "SUPPORTED": 122,
+      "CONTRADICTED": 0,
+      "PARTIALLY_SUPPORTED": 287,
+      "INSUFFICIENT_EVIDENCE": 2061,
+      "UNVERIFIABLE": 632
+    },
+    "E_ground": {
+      "SUPPORTED": 149,
+      "CONTRADICTED": 0,
+      "PARTIALLY_SUPPORTED": 167,
+      "INSUFFICIENT_EVIDENCE": 2154,
+      "UNVERIFIABLE": 632
+    },
+    "F_all_naive": {
+      "SUPPORTED": 684,
+      "CONTRADICTED": 0,
+      "PARTIALLY_SUPPORTED": 387,
+      "INSUFFICIENT_EVIDENCE": 1399,
+      "UNVERIFIABLE": 632
+    },
+    "G_full_fusion": {
+      "SUPPORTED": 270,
+      "CONTRADICTED": 0,
+      "PARTIALLY_SUPPORTED": 790,
+      "INSUFFICIENT_EVIDENCE": 1410,
+      "UNVERIFIABLE": 632
+    }
+  },
+  "limitations": [
+    "no human gold labels: verdict distributions and agreement only, no accuracy"
+  ],
+  "status": "completed",
+  "wall_seconds": 1.73
+}

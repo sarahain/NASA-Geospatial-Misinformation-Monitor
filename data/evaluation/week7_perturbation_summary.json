@@ -1,0 +1,24 @@
+{
+  "n_experiments": 123,
+  "n_claims": 41,
+  "by_perturbation": {
+    "wrong_place": {
+      "n": 41,
+      "changed": 15,
+      "unchanged": 26,
+      "errors": 0
+    },
+    "wrong_time": {
+      "n": 41,
+      "changed": 10,
+      "unchanged": 31,
+      "errors": 0
+    },
+    "missing_source": {
+      "n": 41,
+      "changed": 11,
+      "unchanged": 30,
+      "errors": 0
+    }
+  }
+}

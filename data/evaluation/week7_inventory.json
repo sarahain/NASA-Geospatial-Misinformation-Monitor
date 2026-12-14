@@ -1,0 +1,197 @@
+{
+  "humaid_events": [
+    [
+      "hurricane_irma_2017",
+      9399
+    ],
+    [
+      "hurricane_harvey_2017",
+      9112
+    ],
+    [
+      "hurricane_maria_2017",
+      7278
+    ],
+    [
+      "cyclone_idai_2019",
+      3933
+    ],
+    [
+      "canada_wildfires_2016",
+      2242
+    ],
+    [
+      "kaikoura_earthquake_2016",
+      2195
+    ],
+    [
+      "puebla_mexico_earthquake_2017",
+      2015
+    ],
+    [
+      "hurricane_matthew_2016",
+      1654
+    ],
+    [
+      "ecuador_earthquake_2016",
+      1563
+    ],
+    [
+      "greece_wildfires_2018",
+      1515
+    ]
+  ],
+  "x_raw_candidates.csv": {
+    "origin": "LIVE_API",
+    "label_method": "none",
+    "status": "ok",
+    "rows": 3687,
+    "unique_ids": 3687,
+    "with_text": 3687
+  },
+  "x_raw_candidates_gap.csv": {
+    "origin": "LIVE_API",
+    "label_method": "none",
+    "status": "ok",
+    "rows": 1899,
+    "unique_ids": 1899,
+    "with_text": 1899
+  },
+  "x_raw_candidates_intl.csv": {
+    "origin": "LIVE_API",
+    "label_method": "none",
+    "status": "ok",
+    "rows": 291,
+    "unique_ids": 291,
+    "with_text": 291
+  },
+  "x_raw_candidates_recent.csv": {
+    "origin": "LIVE_API",
+    "label_method": "none",
+    "status": "ok",
+    "rows": 2552,
+    "unique_ids": 2552,
+    "with_text": 2552
+  },
+  "x_relevant_posts.csv": {
+    "origin": "LIVE_API",
+    "label_method": "rule",
+    "status": "ok",
+    "rows": 1487,
+    "unique_ids": 1487,
+    "with_text": 1487
+  },
+  "x_relevant_posts_gap.csv": {
+    "origin": "LIVE_API",
+    "label_method": "rule",
+    "status": "ok",
+    "rows": 802,
+    "unique_ids": 802,
+    "with_text": 802
+  },
+  "x_relevant_posts_intl.csv": {
+    "origin": "LIVE_API",
+    "label_method": "rule",
+    "status": "ok",
+    "rows": 133,
+    "unique_ids": 133,
+    "with_text": 133
+  },
+  "x_relevant_posts_recent.csv": {
+    "origin": "LIVE_API",
+    "label_method": "rule",
+    "status": "ok",
+    "rows": 907,
+    "unique_ids": 907,
+    "with_text": 907
+  },
+  "x_llm_annotated.csv": {
+    "origin": "LIVE_API",
+    "label_method": "llm",
+    "status": "ok",
+    "rows": 3329,
+    "unique_ids": 3329,
+    "with_text": 3329,
+    "hazard_claims": 3102,
+    "llm_hazard_types": {
+      "hurricane": 834,
+      "wildfire": 787,
+      "flood": 595,
+      "other": 428,
+      "tornado": 314,
+      "earthquake": 181,
+      "none": 105,
+      "typhoon": 42,
+      "mudslide": 32,
+      "severe_weather": 11
+    }
+  },
+  "claim_verification.jsonl": {
+    "origin": "LIVE_API",
+    "label_method": "pipeline",
+    "status": "ok",
+    "rows": 3102,
+    "unique_ids": 3102,
+    "with_text": 3102,
+    "verdicts": {
+      "Supported": 437,
+      "Inconclusive": 427,
+      "Not verifiable using integrated sources": 1929,
+      "Insufficient evidence": 309
+    }
+  },
+  "satellite_verification.csv": {
+    "origin": "LIVE_API",
+    "label_method": "llm+rule",
+    "status": "ok",
+    "rows": 787,
+    "unique_ids": 787,
+    "with_text": 787
+  },
+  "humaid_claims.csv": {
+    "origin": "REAL_DATASET",
+    "label_method": "dataset_label",
+    "status": "ok",
+    "rows": 43409,
+    "unique_ids": 43409,
+    "with_text": 43409,
+    "events": {
+      "hurricane_irma_2017": 9399,
+      "hurricane_harvey_2017": 9112,
+      "hurricane_maria_2017": 7278,
+      "cyclone_idai_2019": 3933,
+      "canada_wildfires_2016": 2242,
+      "kaikoura_earthquake_2016": 2195,
+      "puebla_mexico_earthquake_2017": 2015,
+      "hurricane_matthew_2016": 1654,
+      "ecuador_earthquake_2016": 1563,
+      "greece_wildfires_2018": 1515
+    }
+  },
+  "wildfire_tweet_refs.csv": {
+    "origin": "REAL_DATASET",
+    "label_method": "unreliable_llm_output",
+    "status": "ok",
+    "rows": 16,
+    "unique_ids": 16,
+    "with_text": null
+  },
+  "../wildfire_claims.csv": {
+    "origin": "SYNTHETIC",
+    "label_method": "manual_label",
+    "status": "ok",
+    "rows": 30,
+    "unique_ids": 30,
+    "with_text": 30
+  },
+  "_missing_expected": [
+    {
+      "expected": "/Users/najatorchid/Documents/GitHub/NASA-Geospatial-Misinformation-Monitor/data/processed/crisismmd_claims.csv",
+      "how_to_build": "python src/crisismmd_loader.py / src/x_ingestion.py --mode rehydrate"
+    },
+    {
+      "expected": "/Users/najatorchid/Documents/GitHub/NASA-Geospatial-Misinformation-Monitor/data/processed/x_rehydrated_posts.csv",
+      "how_to_build": "python src/crisismmd_loader.py / src/x_ingestion.py --mode rehydrate"
+    }
+  ]
+}

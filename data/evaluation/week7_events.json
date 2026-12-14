@@ -1,0 +1,4286 @@
+{
+  "n_claims_total": 1364,
+  "n_events": 78,
+  "events": [
+    {
+      "category": "wildfire",
+      "n_claims": 279,
+      "n_geocoded": 279,
+      "n_with_date": 279,
+      "checkable_claims": 279,
+      "date_min": "2026-10-15",
+      "date_max": "2026-10-29",
+      "centroid_lat": 33.6042,
+      "centroid_lon": -117.8355,
+      "bbox": [
+        33.196,
+        -119.078,
+        34.446,
+        -117.379
+      ],
+      "verdicts": {
+        "Inconclusive": 34,
+        "Supported": 245
+      },
+      "top_locations": [
+        [
+          "San Clemente, California",
+          132
+        ],
+        [
+          "Malibu",
+          20
+        ],
+        [
+          "San Clemente",
+          19
+        ],
+        [
+          "Orange County",
+          19
+        ],
+        [
+          "Southern California",
+          15
+        ]
+      ],
+      "n_supported": 245,
+      "n_ambiguous_location": 1,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2115603416256794709",
+        "2113347682789896215",
+        "2113043901913444496",
+        "2113040577008668747",
+        "2113638010092650797",
+        "2113135498252189866",
+        "2112635574418813156",
+        "2112561077657412006"
+      ],
+      "sample_text": "[Video] Holy crap. San Clemente, California looks like HELL right now during this raging Norte Fire that sparked todayPray for the winds to calm down. And if yo",
+      "event_id": "wildfire_2026-10-15_031",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_NRT",
+          "VIIRS_NOAA20_NRT",
+          "VIIRS_NOAA21_NRT",
+          "VIIRS_SNPP_NRT"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 1
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 39,
+      "n_geocoded": 39,
+      "n_with_date": 39,
+      "checkable_claims": 39,
+      "date_min": "2025-09-29",
+      "date_max": "2025-10-31",
+      "centroid_lat": 33.885,
+      "centroid_lon": -117.8879,
+      "bbox": [
+        32.838,
+        -118.689,
+        34.316,
+        -116.407
+      ],
+      "verdicts": {
+        "Supported": 29,
+        "Inconclusive": 10
+      },
+      "top_locations": [
+        [
+          "Los Angeles",
+          7
+        ],
+        [
+          "Los Angeles County",
+          7
+        ],
+        [
+          "Orange County",
+          4
+        ],
+        [
+          "Pacific Palisades",
+          3
+        ],
+        [
+          "Palm Springs",
+          3
+        ]
+      ],
+      "n_supported": 29,
+      "n_ambiguous_location": 2,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1984247623256014995",
+        "1984133018202611952",
+        "1983965416830726279",
+        "1983946761900085681",
+        "1983626425363263586",
+        "1983224425043636375",
+        "1981123866971033885",
+        "1980635264172052969"
+      ],
+      "sample_text": "@DC_Draino This will bankrupt the state of California when the lawsuits start-@GavinNewsom \n\nDays before the deadly January wildfire that destroyed thousands of",
+      "event_id": "wildfire_2025-09-29_064",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "BA_MODIS",
+          "BA_VIIRS",
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_SP",
+          "VIIRS_NOAA20_SP"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 2
+    },
+    {
+      "category": "flood",
+      "n_claims": 31,
+      "n_geocoded": 31,
+      "n_with_date": 31,
+      "checkable_claims": 31,
+      "date_min": "2026-10-09",
+      "date_max": "2026-10-17",
+      "centroid_lat": 41.0132,
+      "centroid_lon": 28.977,
+      "bbox": [
+        41.006,
+        28.976,
+        41.116,
+        28.999
+      ],
+      "verdicts": {
+        "Insufficient evidence": 31
+      },
+      "top_locations": [
+        [
+          "Istanbul",
+          17
+        ],
+        [
+          "Istanbul, Turkey",
+          7
+        ],
+        [
+          "ISTANBUL",
+          3
+        ],
+        [
+          "Istanbul and Kocaeli",
+          1
+        ],
+        [
+          "Ayaza\u011fa, Sar\u0131yer, Vadi \u00cdstanbul",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2110998432102183354",
+        "2111366855361445979",
+        "2111177586592338157",
+        "2110858050215031172",
+        "2110823078028624164",
+        "2110765274391609753",
+        "2110757486756343915",
+        "2110755136670761126"
+      ],
+      "sample_text": "\ud83c\udf27\ufe0f T\u00fcrkiye | Flood Emergency Update\nSevere rainfall has caused flooding across Istanbul and Kocaeli. Authorities report 3 fatalities and 6 people missing. In Is",
+      "event_id": "flood_2026-10-09_007",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": false,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 3
+    },
+    {
+      "category": "flood",
+      "n_claims": 30,
+      "n_geocoded": 30,
+      "n_with_date": 30,
+      "checkable_claims": 30,
+      "date_min": "2026-10-28",
+      "date_max": "2026-11-01",
+      "centroid_lat": 19.9805,
+      "centroid_lon": 84.6706,
+      "bbox": [
+        19.197,
+        84.193,
+        20.543,
+        84.983
+      ],
+      "verdicts": {
+        "Insufficient evidence": 30
+      },
+      "top_locations": [
+        [
+          "Odisha",
+          8
+        ],
+        [
+          "Ganjam",
+          4
+        ],
+        [
+          "Ganjam, Odisha, India",
+          4
+        ],
+        [
+          "Odisha, India",
+          4
+        ],
+        [
+          "Ganjam district",
+          2
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 1,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2116957506165780873",
+        "2116793384123974084",
+        "2116739949068431651",
+        "2116622788173918481",
+        "2116580708881924372",
+        "2116538253474210100",
+        "2116452426748461163",
+        "2116861505736151288"
+      ],
+      "sample_text": "Ganjam, Odisha: Cyclone Arnab caused extensive flooding across Ganjam district, particularly in Asika, where rising Rushikulya River waters damaged homes and bu",
+      "event_id": "flood_2026-10-28_026",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": false,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 4
+    },
+    {
+      "category": "flood",
+      "n_claims": 30,
+      "n_geocoded": 30,
+      "n_with_date": 30,
+      "checkable_claims": 30,
+      "date_min": "2026-10-31",
+      "date_max": "2026-11-01",
+      "centroid_lat": 30.7769,
+      "centroid_lon": -89.6127,
+      "bbox": [
+        30.776,
+        -89.849,
+        30.791,
+        -89.598
+      ],
+      "verdicts": {
+        "Inconclusive": 16,
+        "Supported": 14
+      },
+      "top_locations": [
+        [
+          "Pearl River County, Mississippi",
+          15
+        ],
+        [
+          "Pearl River County, MS",
+          5
+        ],
+        [
+          "Pearl River County",
+          3
+        ],
+        [
+          "Pearl River county, Mississippi",
+          1
+        ],
+        [
+          "PEARL RIVER, MS",
+          1
+        ]
+      ],
+      "n_supported": 14,
+      "n_ambiguous_location": 0,
+      "n_with_station": 30,
+      "sample_claim_ids": [
+        "2116725680771674588",
+        "2116994684102849002",
+        "2116991097922826300",
+        "2116972570511888574",
+        "2116943184354066598",
+        "2116894467995140200",
+        "2116885150466478459",
+        "2116847898147315941"
+      ],
+      "sample_text": "FLASH FLOOD EMERGENCY for portions of Pearl River County, Mississippi!\n\nThis is driven by 6-10\" of rainfall in the last 3 hours alone. Flash flooding is already",
+      "event_id": "flood_2026-10-31_032",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": true,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 5
+    },
+    {
+      "category": "flood",
+      "n_claims": 19,
+      "n_geocoded": 19,
+      "n_with_date": 19,
+      "checkable_claims": 19,
+      "date_min": "2026-10-09",
+      "date_max": "2026-10-15",
+      "centroid_lat": 28.3621,
+      "centroid_lon": 84.1051,
+      "bbox": [
+        27.995,
+        83.901,
+        28.948,
+        84.841
+      ],
+      "verdicts": {
+        "Insufficient evidence": 19
+      },
+      "top_locations": [
+        [
+          "Nepal",
+          10
+        ],
+        [
+          "Himalayan river in Nepal",
+          3
+        ],
+        [
+          "Budhi Gandaki River valley, Nepal",
+          1
+        ],
+        [
+          "Mustang",
+          1
+        ],
+        [
+          "Gorkha District, Nepal",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 2,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2110657247525392726",
+        "2110812955717558677",
+        "2110792319414710358",
+        "2110462796072935795",
+        "2110350599652860118",
+        "2110321529888084319",
+        "2110166196469350453",
+        "2110239970548187574"
+      ],
+      "sample_text": "Violent floodwaters swept through Nepal\u2019s Budhi Gandaki River valley, destroying homes and bridges and forcing residents to watch the disaster unfold from highe",
+      "event_id": "flood_2026-10-09_003",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": false,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 6
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 18,
+      "n_geocoded": 18,
+      "n_with_date": 18,
+      "checkable_claims": 18,
+      "date_min": "2026-10-16",
+      "date_max": "2026-11-01",
+      "centroid_lat": 36.7015,
+      "centroid_lon": -118.756,
+      "bbox": [
+        36.701,
+        -118.756,
+        36.701,
+        -118.756
+      ],
+      "verdicts": {
+        "Inconclusive": 2,
+        "Supported": 16
+      },
+      "top_locations": [
+        [
+          "California",
+          16
+        ],
+        [
+          "Fox Ranch in California",
+          1
+        ],
+        [
+          "San Clemente & San Juan Capistrano, California",
+          1
+        ]
+      ],
+      "n_supported": 16,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2116946184317411678",
+        "2113984295102517476",
+        "2113349670768652663",
+        "2112673543792275643",
+        "2111529385971126705",
+        "2111522234279829989",
+        "2111502748428488954",
+        "2111476157669347774"
+      ],
+      "sample_text": "@wholemars In 2018 the largest wildfire in California was happening and @Verizon throttled firefighters communication to effectively fight the blaze. I don\u2019t th",
+      "event_id": "wildfire_2026-10-16_036",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_NRT",
+          "VIIRS_NOAA20_NRT",
+          "VIIRS_NOAA21_NRT",
+          "VIIRS_SNPP_NRT"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 7
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 18,
+      "n_geocoded": 18,
+      "n_with_date": 18,
+      "checkable_claims": 18,
+      "date_min": "2025-09-26",
+      "date_max": "2025-10-01",
+      "centroid_lat": 49.7621,
+      "centroid_lon": -119.7488,
+      "bbox": [
+        49.684,
+        -119.75,
+        49.767,
+        -119.729
+      ],
+      "verdicts": {
+        "Inconclusive": 1,
+        "Supported": 17
+      },
+      "top_locations": [
+        [
+          "Peachland",
+          12
+        ],
+        [
+          "Peachland, B.C.",
+          3
+        ],
+        [
+          "Okanagan Valley",
+          1
+        ],
+        [
+          "Peachland, British Columbia",
+          1
+        ],
+        [
+          "Peachland BC",
+          1
+        ]
+      ],
+      "n_supported": 17,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1973527378086248783",
+        "1972739056996884982",
+        "1971758204767138146",
+        "1971639659072799093",
+        "1971598385531806137",
+        "1971584758053495029",
+        "1971484941088067626",
+        "1971455109646385236"
+      ],
+      "sample_text": "\ud83d\udce2Evacuation Alerts Lifted for Peachland Area \n\nThe Evacuation Alerts for the Peachland area have been lifted, with only one address remaining on Evacuation Orde",
+      "event_id": "wildfire_2025-09-26_045",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "BA_MODIS",
+          "BA_VIIRS",
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_SP",
+          "VIIRS_NOAA20_SP"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 8
+    },
+    {
+      "category": "flood",
+      "n_claims": 18,
+      "n_geocoded": 18,
+      "n_with_date": 18,
+      "checkable_claims": 18,
+      "date_min": "2025-10-27",
+      "date_max": "2025-10-31",
+      "centroid_lat": 18.1779,
+      "centroid_lon": -77.448,
+      "bbox": [
+        17.936,
+        -77.922,
+        18.472,
+        -76.842
+      ],
+      "verdicts": {
+        "Insufficient evidence": 18
+      },
+      "top_locations": [
+        [
+          "Jamaica",
+          5
+        ],
+        [
+          "Cave valley, St Ann, Jamaica",
+          3
+        ],
+        [
+          "Santa Cruz, Jamaica",
+          2
+        ],
+        [
+          "Cave Valley, St Ann, Jamaica",
+          1
+        ],
+        [
+          "Montego Bay",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1983609873762832473",
+        "1983507837687849345",
+        "1983360801231483300",
+        "1983322911856615431",
+        "1983343144302469127",
+        "1984309211975573964",
+        "1983277600698204506",
+        "1983267980374114344"
+      ],
+      "sample_text": "This is just devastating. \nThe United Cajun Navy shared this video of catastrophic flooding during Hurricane Melissa's landfall in Jamaica. \nMore damage videos ",
+      "event_id": "flood_2025-10-27_053",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": false,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 9
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 17,
+      "n_geocoded": 17,
+      "n_with_date": 17,
+      "checkable_claims": 17,
+      "date_min": "2026-10-16",
+      "date_max": "2026-10-30",
+      "centroid_lat": 40.7592,
+      "centroid_lon": -74.2295,
+      "bbox": [
+        40.714,
+        -74.264,
+        40.98,
+        -73.828
+      ],
+      "verdicts": {
+        "Inconclusive": 2,
+        "Supported": 15
+      },
+      "top_locations": [
+        [
+          "south Orange County",
+          13
+        ],
+        [
+          "South Orange County",
+          2
+        ],
+        [
+          "Queens",
+          1
+        ],
+        [
+          "Ridgewood",
+          1
+        ]
+      ],
+      "n_supported": 15,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2116332461244252249",
+        "2115062253057683932",
+        "2111532738398302707",
+        "2111529176494755953",
+        "2111517642972356993",
+        "2111503258640355671",
+        "2111502563761676603",
+        "2111404360676540473"
+      ],
+      "sample_text": "Flames Rip Through Brush Right Next to the Van Wyck. A brush fire burned near Willow Lake by the Van Wyck Expressway and Jewel Avenue in Queens on Friday aftern",
+      "event_id": "wildfire_2026-10-16_035",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_NRT",
+          "VIIRS_NOAA20_NRT",
+          "VIIRS_NOAA21_NRT",
+          "VIIRS_SNPP_NRT"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": true,
+      "gibs_imagery": "available_any_date",
+      "rank": 10
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 16,
+      "n_geocoded": 16,
+      "n_with_date": 16,
+      "checkable_claims": 16,
+      "date_min": "2026-10-16",
+      "date_max": "2026-10-17",
+      "centroid_lat": 39.4035,
+      "centroid_lon": -2.4281,
+      "bbox": [
+        39.403,
+        -2.428,
+        39.403,
+        -2.428
+      ],
+      "verdicts": {
+        "Inconclusive": 16
+      },
+      "top_locations": [
+        [
+          "San Clemente",
+          13
+        ],
+        [
+          "San Clemente and San Juan Capistrano",
+          3
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2111539264517448009",
+        "2111402819555323951",
+        "2111579591110176816",
+        "2111510092835180709",
+        "2111333375135072585",
+        "2111313731057565915",
+        "2111233552654451096",
+        "2111216115787424169"
+      ],
+      "sample_text": "A wildfire erupted near San Clemente on October 16, 2026, burning approximately 465 acres and threatening homes in San Clemente and San Juan Capistrano. Strong ",
+      "event_id": "wildfire_2026-10-16_011",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_NRT",
+          "VIIRS_NOAA20_NRT",
+          "VIIRS_NOAA21_NRT",
+          "VIIRS_SNPP_NRT"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 11
+    },
+    {
+      "category": "flood",
+      "n_claims": 16,
+      "n_geocoded": 16,
+      "n_with_date": 16,
+      "checkable_claims": 16,
+      "date_min": "2026-10-30",
+      "date_max": "2026-11-01",
+      "centroid_lat": 34.3877,
+      "centroid_lon": -111.9534,
+      "bbox": [
+        33.375,
+        -112.552,
+        34.869,
+        -111.744
+      ],
+      "verdicts": {
+        "Inconclusive": 14,
+        "Supported": 2
+      },
+      "top_locations": [
+        [
+          "Sedona",
+          4
+        ],
+        [
+          "Arizona",
+          3
+        ],
+        [
+          "Yavapai County, AZ",
+          3
+        ],
+        [
+          "Sedona, Arizona",
+          2
+        ],
+        [
+          "SEDONA / PHOENIX, ARIZONA",
+          1
+        ]
+      ],
+      "n_supported": 2,
+      "n_ambiguous_location": 1,
+      "n_with_station": 16,
+      "sample_claim_ids": [
+        "2116952366700499374",
+        "2116951565068361823",
+        "2116949405777428593",
+        "2117036464156574107",
+        "2117032411599090146",
+        "2116966580458271090",
+        "2116960382652719184",
+        "2116950921309503659"
+      ],
+      "sample_text": "\ud83d\udea8 Arizona Flood Emergency \u2014 Evacuations Ordered as Dangerous Floodwaters Rise!\n\n\u26a0\ufe0f Flash flooding threatens communities near Sedona as heavy rain sends rivers s",
+      "event_id": "flood_2026-10-30_034",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": true,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 12
+    },
+    {
+      "category": "flood",
+      "n_claims": 15,
+      "n_geocoded": 15,
+      "n_with_date": 15,
+      "checkable_claims": 15,
+      "date_min": "2025-10-29",
+      "date_max": "2025-10-31",
+      "centroid_lat": 40.6619,
+      "centroid_lon": -74.0101,
+      "bbox": [
+        40.076,
+        -74.404,
+        40.794,
+        -73.93
+      ],
+      "verdicts": {
+        "Inconclusive": 15
+      },
+      "top_locations": [
+        [
+          "NYC",
+          5
+        ],
+        [
+          "Bed-Stuy, Brooklyn",
+          3
+        ],
+        [
+          "New York City",
+          3
+        ],
+        [
+          "East Flatbush, Brooklyn",
+          1
+        ],
+        [
+          "Brooklyn",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 15,
+      "sample_claim_ids": [
+        "1984386144101155273",
+        "1984358324419301719",
+        "1984381481943171452",
+        "1984337242735984683",
+        "1984072215441416455",
+        "1984062320734073299",
+        "1984037984665256139",
+        "1984032852015772096"
+      ],
+      "sample_text": "@The1dile @HustleBitch_ Verified: The flooding in Bed-Stuy, Brooklyn, is real, caused by record heavy rain on Oct 30, 2025 (1-3 inches in ~20 mins). Streets sub",
+      "event_id": "flood_2025-10-29_060",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": true,
+      "floodnet_coverage": true,
+      "gibs_imagery": "available_any_date",
+      "rank": 13
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 14,
+      "n_geocoded": 14,
+      "n_with_date": 14,
+      "checkable_claims": 14,
+      "date_min": "2025-10-09",
+      "date_max": "2025-10-31",
+      "centroid_lat": 40.9878,
+      "centroid_lon": -73.8865,
+      "bbox": [
+        40.805,
+        -73.916,
+        41.018,
+        -73.707
+      ],
+      "verdicts": {
+        "Supported": 3,
+        "Inconclusive": 11
+      },
+      "top_locations": [
+        [
+          "Palisades",
+          12
+        ],
+        [
+          "North Shore State Park",
+          2
+        ]
+      ],
+      "n_supported": 3,
+      "n_ambiguous_location": 10,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1984365935529263513",
+        "1984298563376201798",
+        "1984251514089566399",
+        "1983979722045260174",
+        "1983946322051727381",
+        "1983280240144330851",
+        "1977835940682059927",
+        "1977834970597999003"
+      ],
+      "sample_text": "Firefighters Were Ordered to Leave Smoldering Site Near Palisades Before Devastating January Wildfire https://t.co/GN3cJCTwYo\nOrders came down from on high! WOW",
+      "event_id": "wildfire_2025-10-09_065",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "BA_MODIS",
+          "BA_VIIRS",
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_SP",
+          "VIIRS_NOAA20_SP"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 14
+    },
+    {
+      "category": "flood",
+      "n_claims": 10,
+      "n_geocoded": 10,
+      "n_with_date": 10,
+      "checkable_claims": 10,
+      "date_min": "2026-10-16",
+      "date_max": "2026-10-16",
+      "centroid_lat": 29.9153,
+      "centroid_lon": -101.1285,
+      "bbox": [
+        29.915,
+        -101.128,
+        29.915,
+        -101.128
+      ],
+      "verdicts": {
+        "Inconclusive": 10
+      },
+      "top_locations": [
+        [
+          "Val Verde, TX",
+          9
+        ],
+        [
+          "Val Verde County, TX",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 10,
+      "sample_claim_ids": [
+        "2110935809519993065",
+        "2110935689671938522",
+        "2110935689160204464",
+        "2110935688904331441",
+        "2110935688774308247",
+        "2110935688740745300",
+        "2110935688732377274",
+        "2110935688606527531"
+      ],
+      "sample_text": "FLASH FLOOD WARNING for east central Val Verde County, TX until 1:30 AM CDT.\n\nConsiderable flash flood damage threat. Flash flooding is ongoing or expected to b",
+      "event_id": "flood_2026-10-16_006",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": true,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 15
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 10,
+      "n_geocoded": 10,
+      "n_with_date": 10,
+      "checkable_claims": 10,
+      "date_min": "2026-10-15",
+      "date_max": "2026-10-17",
+      "centroid_lat": 38.8951,
+      "centroid_lon": -77.0364,
+      "bbox": [
+        38.895,
+        -77.036,
+        38.895,
+        -77.036
+      ],
+      "verdicts": {
+        "Inconclusive": 10
+      },
+      "top_locations": [
+        [
+          "Washington",
+          10
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2111532823366541797",
+        "2110951405695516842",
+        "2110946358790127825",
+        "2110938816794034225",
+        "2110936317127188629",
+        "2110868407197262285",
+        "2110858278544540036",
+        "2110853355618648544"
+      ],
+      "sample_text": "At least 4 homes destroyed in Washington wildfire. Utility says power line caused it https://t.co/m6xRPxh5g2",
+      "event_id": "wildfire_2026-10-15_010",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_NRT",
+          "VIIRS_NOAA20_NRT",
+          "VIIRS_NOAA21_NRT",
+          "VIIRS_SNPP_NRT"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 16
+    },
+    {
+      "category": "flood",
+      "n_claims": 10,
+      "n_geocoded": 10,
+      "n_with_date": 10,
+      "checkable_claims": 10,
+      "date_min": "2026-10-28",
+      "date_max": "2026-11-01",
+      "centroid_lat": 27.4139,
+      "centroid_lon": -80.9393,
+      "bbox": [
+        27.244,
+        -81.464,
+        27.757,
+        -80.83
+      ],
+      "verdicts": {
+        "Inconclusive": 7,
+        "Supported": 3
+      },
+      "top_locations": [
+        [
+          "Okeechobee County, FL",
+          3
+        ],
+        [
+          "Okeechobee",
+          1
+        ],
+        [
+          "Okeechobee, Co FL",
+          1
+        ],
+        [
+          "Okeechobee County, Florida",
+          1
+        ],
+        [
+          "Okeechobee, Florida",
+          1
+        ]
+      ],
+      "n_supported": 3,
+      "n_ambiguous_location": 0,
+      "n_with_station": 10,
+      "sample_claim_ids": [
+        "2117021878690935248",
+        "2117016219182346552",
+        "2117015568981102926",
+        "2116971181597196696",
+        "2116953388789182515",
+        "2116943642388525374",
+        "2116936616354972127",
+        "2116935205529252134"
+      ],
+      "sample_text": "\"Life-Threatening Flash Flooding Inundates Okeechobee as Rare 200-Year Deluge Drops Over 8 Inches of Rain\" #Florida(#FLwx)\n\n\u27a1\ufe0f The National Weather Service Melb",
+      "event_id": "flood_2026-10-28_028",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": true,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 17
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 9,
+      "n_geocoded": 9,
+      "n_with_date": 9,
+      "checkable_claims": 9,
+      "date_min": "2026-10-15",
+      "date_max": "2026-10-27",
+      "centroid_lat": -2.4834,
+      "centroid_lon": 117.8903,
+      "bbox": [
+        -2.483,
+        117.89,
+        -2.483,
+        117.89
+      ],
+      "verdicts": {
+        "Inconclusive": 9
+      },
+      "top_locations": [
+        [
+          "Indonesia",
+          3
+        ],
+        [
+          "Mount Bromo national park, Indonesia",
+          3
+        ],
+        [
+          "Mount Bromo National Park, Indonesia",
+          2
+        ],
+        [
+          "Mount Bromo, East Java Province, Indonesia",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2115039668609650863",
+        "2113831419411927513",
+        "2111541523338940421",
+        "2111396890805727484",
+        "2111148234387444005",
+        "2111104337208328587",
+        "2110988011726942246",
+        "2110974069504115103"
+      ],
+      "sample_text": "Wildfire in Indonesia\u2019s Mount Bromo National Park kills four firefighters\n\nRead more:\nhttps://t.co/KfNl02Ofz9\n#FireandRescueInternational https://t.co/P1AE6vbLx",
+      "event_id": "wildfire_2026-10-15_019",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_NRT",
+          "VIIRS_NOAA20_NRT",
+          "VIIRS_NOAA21_NRT",
+          "VIIRS_SNPP_NRT"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 18
+    },
+    {
+      "category": "flood",
+      "n_claims": 8,
+      "n_geocoded": 8,
+      "n_with_date": 8,
+      "checkable_claims": 8,
+      "date_min": "2026-10-22",
+      "date_max": "2026-11-01",
+      "centroid_lat": 37.2742,
+      "centroid_lon": -106.8958,
+      "bbox": [
+        37.185,
+        -107.084,
+        37.671,
+        -106.166
+      ],
+      "verdicts": {
+        "Inconclusive": 4,
+        "Supported": 2,
+        "Insufficient evidence": 2
+      },
+      "top_locations": [
+        [
+          "Archuleta County",
+          2
+        ],
+        [
+          "Archuleta, CO",
+          1
+        ],
+        [
+          "Pagosa Springs | Archuleta County",
+          1
+        ],
+        [
+          "Conejos County",
+          1
+        ],
+        [
+          "Archuleta County, CO",
+          1
+        ]
+      ],
+      "n_supported": 2,
+      "n_ambiguous_location": 0,
+      "n_with_station": 6,
+      "sample_claim_ids": [
+        "2116933829696934112",
+        "2116926082591129614",
+        "2116693474816999692",
+        "2116626975142064233",
+        "2116595355672613064",
+        "2114629855014801650",
+        "2113626447487078568",
+        "2113411210695545011"
+      ],
+      "sample_text": "The Civil Authorities have issued an Immediate Evacuation for Archuleta, CO beginning at 11:41 am and ending at 11:56 am. ARCHULETA COUNTY SHERIFFS OFFICE Flood",
+      "event_id": "flood_2026-10-22_033",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": true,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 19
+    },
+    {
+      "category": "flood",
+      "n_claims": 8,
+      "n_geocoded": 8,
+      "n_with_date": 8,
+      "checkable_claims": 8,
+      "date_min": "2025-10-28",
+      "date_max": "2025-10-31",
+      "centroid_lat": 17.9124,
+      "centroid_lon": 79.3458,
+      "bbox": [
+        17.747,
+        79.115,
+        18.033,
+        79.597
+      ],
+      "verdicts": {
+        "Insufficient evidence": 8
+      },
+      "top_locations": [
+        [
+          "Telangana",
+          2
+        ],
+        [
+          "Hanamkonda",
+          1
+        ],
+        [
+          "Warangal and Husnabad",
+          1
+        ],
+        [
+          "Hanumakonda",
+          1
+        ],
+        [
+          "Warangal",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1984214791523885158",
+        "1984213049423929559",
+        "1983827557926760586",
+        "1983809641508413563",
+        "1983827943601402135",
+        "1983790807879418038",
+        "1983772273413943537",
+        "1983579295986696679"
+      ],
+      "sample_text": "Telangana CM Revanth Reddy visited Hanamkonda on October 29 to assess flood damage after Cyclone Montha\u2019s heavy rains displaced thousands. Over 2,000 residents ",
+      "event_id": "flood_2025-10-28_058",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": false,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 20
+    },
+    {
+      "category": "flood",
+      "n_claims": 7,
+      "n_geocoded": 7,
+      "n_with_date": 7,
+      "checkable_claims": 7,
+      "date_min": "2026-10-15",
+      "date_max": "2026-10-15",
+      "centroid_lat": 31.945,
+      "centroid_lon": -102.1135,
+      "bbox": [
+        31.837,
+        -102.155,
+        31.988,
+        -102.01
+      ],
+      "verdicts": {
+        "Insufficient evidence": 7
+      },
+      "top_locations": [
+        [
+          "Martin, Midland TX",
+          4
+        ],
+        [
+          "Martin, Midland [TX]",
+          1
+        ],
+        [
+          "Midland County, TX",
+          1
+        ],
+        [
+          "Midland TX",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 5,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2110775405724487819",
+        "2110769226076082304",
+        "2110769225308512342",
+        "2110769225308463464",
+        "2110769224930980206",
+        "2110766023292957061",
+        "2110765923036479892"
+      ],
+      "sample_text": "MAF continues Flash Flood Warning [flash flood: radar indicated, flash flood damage threat: considerable] for Martin, Midland [TX] till Oct 15, 1:30 PM CDT http",
+      "event_id": "flood_2026-10-15_001",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": true,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 21
+    },
+    {
+      "category": "flood",
+      "n_claims": 7,
+      "n_geocoded": 7,
+      "n_with_date": 7,
+      "checkable_claims": 7,
+      "date_min": "2025-10-28",
+      "date_max": "2025-10-31",
+      "centroid_lat": 15.9672,
+      "centroid_lon": 108.0391,
+      "bbox": [
+        15.927,
+        107.965,
+        16.069,
+        108.224
+      ],
+      "verdicts": {
+        "Insufficient evidence": 7
+      },
+      "top_locations": [
+        [
+          "Vietnam",
+          5
+        ],
+        [
+          "DA NANG, VIETNAM",
+          1
+        ],
+        [
+          "Da Nang",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1984388579540549718",
+        "1984348816556892595",
+        "1984102118824014335",
+        "1983789827838636330",
+        "1983951728316969399",
+        "1983366390167024087",
+        "1983246074908156210"
+      ],
+      "sample_text": "BREAKING\n\nThe Fuego volcano in Guatemala have a decent size lava eruption\n\nRecord-breaking rainfall caused catastrophic flooding in Vietnam, killed 13 &amp; 11 ",
+      "event_id": "flood_2025-10-28_056",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": false,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 22
+    },
+    {
+      "category": "flood",
+      "n_claims": 7,
+      "n_geocoded": 7,
+      "n_with_date": 7,
+      "checkable_claims": 7,
+      "date_min": "2025-10-28",
+      "date_max": "2025-10-31",
+      "centroid_lat": 15.8727,
+      "centroid_lon": 80.1607,
+      "bbox": [
+        15.564,
+        80.007,
+        15.924,
+        80.186
+      ],
+      "verdicts": {
+        "Insufficient evidence": 7
+      },
+      "top_locations": [
+        [
+          "Andhra Pradesh",
+          5
+        ],
+        [
+          "Prakasam district",
+          1
+        ],
+        [
+          "Andhra Pradesh, India",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1984121834695197148",
+        "1983983528070017512",
+        "1983953244385575064",
+        "1983786798078947499",
+        "1983671390223188084",
+        "1983583242713448597",
+        "1983532801883591162"
+      ],
+      "sample_text": "Cyclone Montha Causes \u20b95,265 Crore Damage In Andhra Pradesh; CM Naidu Praises Swift Response https://t.co/3yNEWdcgur \n#CycloneMontha #AndhraPradesh #TelanganaFl",
+      "event_id": "flood_2025-10-28_057",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": false,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 23
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 6,
+      "n_geocoded": 6,
+      "n_with_date": 6,
+      "checkable_claims": 6,
+      "date_min": "2026-10-16",
+      "date_max": "2026-10-16",
+      "centroid_lat": 52.5054,
+      "centroid_lon": -1.9647,
+      "bbox": [
+        52.505,
+        -1.965,
+        52.505,
+        -1.965
+      ],
+      "verdicts": {
+        "Inconclusive": 6
+      },
+      "top_locations": [
+        [
+          "West Midlands",
+          6
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2111049621262807322",
+        "2111049602975584363",
+        "2111049602098950282",
+        "2111049592368185663",
+        "2111049579483259311",
+        "2111049578065617261"
+      ],
+      "sample_text": "Following the wildfires that destroyed 38 homes in the West Midlands in August 2026, Mary Rhodes meets affected residents, firefighters and experts to examine w",
+      "event_id": "wildfire_2026-10-16_000",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_NRT",
+          "VIIRS_NOAA20_NRT",
+          "VIIRS_NOAA21_NRT",
+          "VIIRS_SNPP_NRT"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 24
+    },
+    {
+      "category": "flood",
+      "n_claims": 6,
+      "n_geocoded": 6,
+      "n_with_date": 6,
+      "checkable_claims": 6,
+      "date_min": "2026-10-30",
+      "date_max": "2026-11-01",
+      "centroid_lat": 36.1973,
+      "centroid_lon": -115.1388,
+      "bbox": [
+        36.167,
+        -115.148,
+        36.347,
+        -115.091
+      ],
+      "verdicts": {
+        "Inconclusive": 6
+      },
+      "top_locations": [
+        [
+          "Sahara Ave & Boulder Highway, Las Vegas, NV",
+          3
+        ],
+        [
+          "Las Vegas",
+          1
+        ],
+        [
+          "Las Vegas, Nevada, USA",
+          1
+        ],
+        [
+          "central Clark County, NV",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 6,
+      "sample_claim_ids": [
+        "2116429242263101533",
+        "2116429101426790624",
+        "2116796332468052443",
+        "2116352711134441692",
+        "2116333272900804643",
+        "2116702384462139686"
+      ],
+      "sample_text": "\ud83d\udea8 LAS VEGAS UNDER WATER - FLASH FLOOD EMERGENCY\n\n\ud83d\udccd Sahara Ave &amp; Boulder Highway, Las Vegas, NV \ud83c\uddfa\ud83c\uddf8 \n\nHeavy thunderstorms slammed the Las Vegas Valley on Frid",
+      "event_id": "flood_2026-10-30_022",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": true,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 25
+    },
+    {
+      "category": "flood",
+      "n_claims": 6,
+      "n_geocoded": 6,
+      "n_with_date": 6,
+      "checkable_claims": 6,
+      "date_min": "2026-11-01",
+      "date_max": "2026-11-01",
+      "centroid_lat": 32.2035,
+      "centroid_lon": -111.0587,
+      "bbox": [
+        32.046,
+        -111.285,
+        32.283,
+        -110.975
+      ],
+      "verdicts": {
+        "Inconclusive": 6
+      },
+      "top_locations": [
+        [
+          "Tucson, AZ (Pima County)",
+          2
+        ],
+        [
+          "Tucson, AZ",
+          1
+        ],
+        [
+          "Three Points, AZ (Pima County)",
+          1
+        ],
+        [
+          "Tucson area, AZ",
+          1
+        ],
+        [
+          "Tucson",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 1,
+      "n_with_station": 6,
+      "sample_claim_ids": [
+        "2116989686027542835",
+        "2116980904362996190",
+        "2116961705863352531",
+        "2116955080310034471",
+        "2116954196075532743",
+        "2116949878735843536"
+      ],
+      "sample_text": "FLASH FLOODING REPORTED 3 miles northeast of Tucson, AZ (Pima County) at 12:14 PM MST.\n\nNWS Tucson, from a 911 call center: \"Swift water rescue at S Yale Dr and",
+      "event_id": "flood_2026-11-01_027",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": true,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 26
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 6,
+      "n_geocoded": 6,
+      "n_with_date": 6,
+      "checkable_claims": 6,
+      "date_min": "2025-09-28",
+      "date_max": "2025-09-29",
+      "centroid_lat": 41.4238,
+      "centroid_lon": -122.3848,
+      "bbox": [
+        41.424,
+        -122.385,
+        41.424,
+        -122.385
+      ],
+      "verdicts": {
+        "Supported": 6
+      },
+      "top_locations": [
+        [
+          "Weed, Siskiyou County",
+          3
+        ],
+        [
+          "Weed, California",
+          1
+        ],
+        [
+          "Weed, CA",
+          1
+        ],
+        [
+          "Weed",
+          1
+        ]
+      ],
+      "n_supported": 6,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1972672771650949199",
+        "1972572589806473291",
+        "1972506627598111096",
+        "1972401192098775434",
+        "1972395896991052203",
+        "1972379917011845606"
+      ],
+      "sample_text": "The city of Weed, just west of Mount Shasta in Siskiyou County, was ordered to evacuate Sunday morning due to a blaze called the Main Fire. The orders were lift",
+      "event_id": "wildfire_2025-09-28_038",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "BA_MODIS",
+          "BA_VIIRS",
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_SP",
+          "VIIRS_NOAA20_SP"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 27
+    },
+    {
+      "category": "flood",
+      "n_claims": 6,
+      "n_geocoded": 6,
+      "n_with_date": 6,
+      "checkable_claims": 6,
+      "date_min": "2025-10-24",
+      "date_max": "2025-10-24",
+      "centroid_lat": 32.7596,
+      "centroid_lon": -97.4584,
+      "bbox": [
+        32.76,
+        -97.458,
+        32.76,
+        -97.458
+      ],
+      "verdicts": {
+        "Inconclusive": 6
+      },
+      "top_locations": [
+        [
+          "White Settlement, Tarrant Co, TX",
+          6
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 6,
+      "sample_claim_ids": [
+        "1982860176840405434",
+        "1982860176580375000",
+        "1982860176483836097",
+        "1982860176261562850",
+        "1982860176257368093",
+        "1982860176244797787"
+      ],
+      "sample_text": "[Delayed Report] On Oct 24, at 9:00 PM CDT, 1 SSE White Settlement [Tarrant Co, TX] Public reports Flash Flood. DELAYED REPORT Photo shows car submerged in floo",
+      "event_id": "flood_2025-10-24_040",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": true,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 28
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 6,
+      "n_geocoded": 6,
+      "n_with_date": 6,
+      "checkable_claims": 6,
+      "date_min": "2025-09-29",
+      "date_max": "2025-10-01",
+      "centroid_lat": 43.426,
+      "centroid_lon": -73.7124,
+      "bbox": [
+        43.426,
+        -73.712,
+        43.426,
+        -73.712
+      ],
+      "verdicts": {
+        "Inconclusive": 6
+      },
+      "top_locations": [
+        [
+          "Lake George",
+          6
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1973385733101748549",
+        "1973103691876958521",
+        "1972815785165717955",
+        "1972787009463988474",
+        "1972768905874526292",
+        "1972756617767866624"
+      ],
+      "sample_text": "275 homes, cottages under evacuation order as N.S. wildfire burns near Lake George https://t.co/RRoy8Ch7fs #NovaScotia #Wildfire #Evacuation #LakeGeorge #Annapo",
+      "event_id": "wildfire_2025-09-29_043",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "BA_MODIS",
+          "BA_VIIRS",
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_SP",
+          "VIIRS_NOAA20_SP"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 29
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 6,
+      "n_geocoded": 6,
+      "n_with_date": 6,
+      "checkable_claims": 6,
+      "date_min": "2025-10-11",
+      "date_max": "2025-10-15",
+      "centroid_lat": 45.9897,
+      "centroid_lon": -94.6113,
+      "bbox": [
+        45.99,
+        -94.611,
+        45.99,
+        -94.611
+      ],
+      "verdicts": {
+        "Inconclusive": 6
+      },
+      "top_locations": [
+        [
+          "George H. Crosby Manitou State Park, northern Minnesota",
+          4
+        ],
+        [
+          "Crosby-Manitou State Park, northern Minnesota",
+          1
+        ],
+        [
+          "George Crosby State Park, Minnesota",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1978457129800360375",
+        "1978162675524788486",
+        "1977928627200073881",
+        "1977785188919779801",
+        "1977768794677207338",
+        "1977089689673670668"
+      ],
+      "sample_text": "Firefighters continue to battle a wildfire in George H. Crosby Manitou State Park in northern Minnesota, and it is now 85% contained and hasn't grown. That's an",
+      "event_id": "wildfire_2025-10-11_047",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "BA_MODIS",
+          "BA_VIIRS",
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_SP",
+          "VIIRS_NOAA20_SP"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 30
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 6,
+      "n_geocoded": 6,
+      "n_with_date": 6,
+      "checkable_claims": 6,
+      "date_min": "2025-10-03",
+      "date_max": "2025-10-25",
+      "centroid_lat": 36.7015,
+      "centroid_lon": -118.756,
+      "bbox": [
+        36.701,
+        -118.756,
+        36.701,
+        -118.756
+      ],
+      "verdicts": {
+        "Supported": 2,
+        "Inconclusive": 4
+      },
+      "top_locations": [
+        [
+          "California",
+          6
+        ]
+      ],
+      "n_supported": 2,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1982220035801100393",
+        "1981377089149251596",
+        "1980312488085455258",
+        "1973927993434386932",
+        "1977049964824961436",
+        "1976485806261805420"
+      ],
+      "sample_text": "\ud83d\udd25 BREAKING: 4 wildfires in 2 days across California\n\n\u2705 Loma Fire: 5 acres (Yuba County)\n\u2705 Wohlford 2 Fire (San Diego County) \n\u2705 LA County Federal Land Fire\n\ud83d\udea8 NE",
+      "event_id": "wildfire_2025-10-03_052",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "BA_MODIS",
+          "BA_VIIRS",
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_SP",
+          "VIIRS_NOAA20_SP"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 31
+    },
+    {
+      "category": "flood",
+      "n_claims": 5,
+      "n_geocoded": 5,
+      "n_with_date": 5,
+      "checkable_claims": 5,
+      "date_min": "2026-10-12",
+      "date_max": "2026-10-16",
+      "centroid_lat": 14.571,
+      "centroid_lon": 100.6718,
+      "bbox": [
+        14.354,
+        100.565,
+        14.897,
+        100.833
+      ],
+      "verdicts": {
+        "Insufficient evidence": 5
+      },
+      "top_locations": [
+        [
+          "Ayutthaya province",
+          3
+        ],
+        [
+          "Thailand",
+          2
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2111094825915183424",
+        "2110647391900578165",
+        "2110626801978618021",
+        "2110267951018602617",
+        "2109819992946389419"
+      ],
+      "sample_text": "\ud83c\uddf9\ud83c\udded Thai villages flooded to protect capital\n\nFor the sixth monsoon season in a row, floodwaters have submerged Kamonchanok Sathaphonamonwut\u2019s home in Thailand\u2019s",
+      "event_id": "flood_2026-10-12_004",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": false,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 32
+    },
+    {
+      "category": "flood",
+      "n_claims": 5,
+      "n_geocoded": 5,
+      "n_with_date": 5,
+      "checkable_claims": 5,
+      "date_min": "2026-10-13",
+      "date_max": "2026-10-14",
+      "centroid_lat": 32.8967,
+      "centroid_lon": 13.1778,
+      "bbox": [
+        32.897,
+        13.178,
+        32.897,
+        13.178
+      ],
+      "verdicts": {
+        "Insufficient evidence": 5
+      },
+      "top_locations": [
+        [
+          "Tripoli",
+          4
+        ],
+        [
+          "Tripoli, Libya",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2111390762789154965",
+        "2111374155803398389",
+        "2110451573373411720",
+        "2110345150870233198",
+        "2110083618257383482"
+      ],
+      "sample_text": "DEADLY FLOODS HIT LIBYA\u2019S CAPITAL\n\nTorrential rain triggered severe flooding in Tripoli on Tuesday, October 13. At least one person died while vehicles were str",
+      "event_id": "flood_2026-10-13_005",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": false,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 33
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 5,
+      "n_geocoded": 5,
+      "n_with_date": 5,
+      "checkable_claims": 5,
+      "date_min": "2026-10-16",
+      "date_max": "2026-10-17",
+      "centroid_lat": 50.529,
+      "centroid_lon": 3.0884,
+      "bbox": [
+        50.529,
+        3.088,
+        50.529,
+        3.088
+      ],
+      "verdicts": {
+        "Inconclusive": 5
+      },
+      "top_locations": [
+        [
+          "Norte",
+          5
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2111531159859421274",
+        "2111359485646193123",
+        "2111352309347151932",
+        "2111271847274987579",
+        "2111236177655460155"
+      ],
+      "sample_text": "Norte Fire: 6 Homes Lost, 16,000 Evacuated\n\nRead the full story: https://t.co/Iw7WHs5v3d\n\nThe Norte fire damaged or destroyed at least six homes and forced 16,0",
+      "event_id": "wildfire_2026-10-16_009",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_NRT",
+          "VIIRS_NOAA20_NRT",
+          "VIIRS_NOAA21_NRT",
+          "VIIRS_SNPP_NRT"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 34
+    },
+    {
+      "category": "flood",
+      "n_claims": 5,
+      "n_geocoded": 5,
+      "n_with_date": 5,
+      "checkable_claims": 5,
+      "date_min": "2026-10-30",
+      "date_max": "2026-10-31",
+      "centroid_lat": 27.9216,
+      "centroid_lon": -110.8994,
+      "bbox": [
+        27.922,
+        -110.899,
+        27.922,
+        -110.899
+      ],
+      "verdicts": {
+        "Insufficient evidence": 5
+      },
+      "top_locations": [
+        [
+          "Guaymas",
+          4
+        ],
+        [
+          "Guaymas, Mexico",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2116499649460937126",
+        "2116474191235121435",
+        "2116417984197742873",
+        "2116305629333852334",
+        "2116240210648551854"
+      ],
+      "sample_text": "More than 90 mm of heavy rainfall has triggered severe flooding in Guaymas, Mexico. Powerful floodwaters have swept away cars and inundated homes, leaving resid",
+      "event_id": "flood_2026-10-30_023",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": true,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 35
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 5,
+      "n_geocoded": 5,
+      "n_with_date": 5,
+      "checkable_claims": 5,
+      "date_min": "2026-10-29",
+      "date_max": "2026-11-01",
+      "centroid_lat": 19.6747,
+      "centroid_lon": 84.5897,
+      "bbox": [
+        19.609,
+        84.432,
+        19.76,
+        84.708
+      ],
+      "verdicts": {
+        "Inconclusive": 5
+      },
+      "top_locations": [
+        [
+          "Sorada, Odisha",
+          2
+        ],
+        [
+          "Asika, Ganjam district",
+          1
+        ],
+        [
+          "Ganjam district, Odisha",
+          1
+        ],
+        [
+          "Ganjam",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 1,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2116722523455025231",
+        "2116687867359703535",
+        "2116597574983676100",
+        "2115759001401270404",
+        "2115650783152845282"
+      ],
+      "sample_text": "#WATCH | Sorada, Odisha: Sorada Fire Services personnel rescued two people trapped inside a car stranded in nearly seven feet of floodwater on the Sorada-Daring",
+      "event_id": "wildfire_2026-10-29_024",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_NRT",
+          "VIIRS_NOAA20_NRT",
+          "VIIRS_NOAA21_NRT",
+          "VIIRS_SNPP_NRT"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 36
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 5,
+      "n_geocoded": 5,
+      "n_with_date": 5,
+      "checkable_claims": 5,
+      "date_min": "2026-10-25",
+      "date_max": "2026-10-26",
+      "centroid_lat": 44.6352,
+      "centroid_lon": -124.0538,
+      "bbox": [
+        44.629,
+        -124.055,
+        44.637,
+        -124.053
+      ],
+      "verdicts": {
+        "Inconclusive": 5
+      },
+      "top_locations": [
+        [
+          "Newport, Oregon",
+          4
+        ],
+        [
+          "Newport Oregon Bayfront",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 1,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2114628102206734421",
+        "2114575254190264776",
+        "2114465523672949022",
+        "2114453843320897765",
+        "2114417898127343948"
+      ],
+      "sample_text": "4 AM Top-of-the-Hour News\n\nPeople in Newport, Oregon were asked to evacuate after an early morning factory explosion and fire.: \u201cA chaotic scene in Newport, Ore",
+      "event_id": "wildfire_2026-10-25_029",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_NRT",
+          "VIIRS_NOAA20_NRT",
+          "VIIRS_NOAA21_NRT",
+          "VIIRS_SNPP_NRT"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 37
+    },
+    {
+      "category": "flood",
+      "n_claims": 5,
+      "n_geocoded": 5,
+      "n_with_date": 5,
+      "checkable_claims": 5,
+      "date_min": "2026-10-22",
+      "date_max": "2026-11-01",
+      "centroid_lat": 36.6367,
+      "centroid_lon": -108.2309,
+      "bbox": [
+        36.476,
+        -108.305,
+        36.774,
+        -108.134
+      ],
+      "verdicts": {
+        "Supported": 2,
+        "Inconclusive": 1,
+        "Insufficient evidence": 2
+      },
+      "top_locations": [
+        [
+          "Four Corners, New Mexico",
+          1
+        ],
+        [
+          "Farmington, San Juan County, New Mexico",
+          1
+        ],
+        [
+          "San Juan County, NM",
+          1
+        ],
+        [
+          "Farmington, New Mexico",
+          1
+        ],
+        [
+          "San Juan County, New Mexico",
+          1
+        ]
+      ],
+      "n_supported": 2,
+      "n_ambiguous_location": 0,
+      "n_with_station": 3,
+      "sample_claim_ids": [
+        "2114699814831054941",
+        "2116980209044099400",
+        "2116977222485442577",
+        "2113683215378788478",
+        "2116030204552290523"
+      ],
+      "sample_text": "\"Historic 21-Foot San Juan River Crest Floods Four Corners As National Guard Rescues Residents &amp; Water Surges Downstream\"\n\n\u27a1\ufe0f Aerial surveys &amp; emergency",
+      "event_id": "flood_2026-10-22_030",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": true,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 38
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 5,
+      "n_geocoded": 5,
+      "n_with_date": 5,
+      "checkable_claims": 5,
+      "date_min": "2025-09-26",
+      "date_max": "2025-09-27",
+      "centroid_lat": 55.9026,
+      "centroid_lon": -128.8219,
+      "bbox": [
+        55.903,
+        -128.822,
+        55.903,
+        -128.822
+      ],
+      "verdicts": {
+        "Inconclusive": 5
+      },
+      "top_locations": [
+        [
+          "Munro Lake",
+          5
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 5,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1972068138729586800",
+        "1971430988191273247",
+        "1971411752647548968",
+        "1971384412932915622",
+        "1971382706719133913"
+      ],
+      "sample_text": "The Evacuation Order due to the Munro Lake Wildfire has been reduced, returning all residents to their homes with only properties in the industrial area of #Pea",
+      "event_id": "wildfire_2025-09-26_037",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "BA_MODIS",
+          "BA_VIIRS",
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_SP",
+          "VIIRS_NOAA20_SP"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 39
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 5,
+      "n_geocoded": 5,
+      "n_with_date": 5,
+      "checkable_claims": 5,
+      "date_min": "2025-09-29",
+      "date_max": "2025-10-01",
+      "centroid_lat": 45.196,
+      "centroid_lon": -63.1654,
+      "bbox": [
+        45.196,
+        -63.165,
+        45.196,
+        -63.165
+      ],
+      "verdicts": {
+        "Inconclusive": 5
+      },
+      "top_locations": [
+        [
+          "Nova Scotia",
+          5
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1973396726607188453",
+        "1973002457580974089",
+        "1972889234341007816",
+        "1972846406751723579",
+        "1972790387430625550"
+      ],
+      "sample_text": "Canada: 275 homes, cottages under evacuation order as Nova Scotia wildfire burns near Lake George  https://t.co/dpkXRDCNEw",
+      "event_id": "wildfire_2025-09-29_044",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "BA_MODIS",
+          "BA_VIIRS",
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_SP",
+          "VIIRS_NOAA20_SP"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 40
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 5,
+      "n_geocoded": 5,
+      "n_with_date": 5,
+      "checkable_claims": 5,
+      "date_min": "2025-10-16",
+      "date_max": "2025-10-31",
+      "centroid_lat": 30.9666,
+      "centroid_lon": -98.3108,
+      "bbox": [
+        30.265,
+        -98.546,
+        31.264,
+        -97.747
+      ],
+      "verdicts": {
+        "Inconclusive": 3,
+        "Supported": 2
+      },
+      "top_locations": [
+        [
+          "Texas",
+          3
+        ],
+        [
+          "Austin",
+          1
+        ],
+        [
+          "Burnet county",
+          1
+        ]
+      ],
+      "n_supported": 2,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1984091406693281934",
+        "1983766664400515307",
+        "1983682114227736600",
+        "1979015483413111249",
+        "1978650433187893286"
+      ],
+      "sample_text": "Large Fire at Texas Cotton Gin Prompts Evacuation Order https://t.co/bsWEv9gfhL",
+      "event_id": "wildfire_2025-10-16_061",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "BA_MODIS",
+          "BA_VIIRS",
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_SP",
+          "VIIRS_NOAA20_SP"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 41
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 4,
+      "n_geocoded": 4,
+      "n_with_date": 4,
+      "checkable_claims": 4,
+      "date_min": "2026-10-23",
+      "date_max": "2026-10-23",
+      "centroid_lat": 30.3674,
+      "centroid_lon": -89.0928,
+      "bbox": [
+        30.367,
+        -89.093,
+        30.367,
+        -89.093
+      ],
+      "verdicts": {
+        "Supported": 4
+      },
+      "top_locations": [
+        [
+          "Gulfport, Mississippi",
+          4
+        ]
+      ],
+      "n_supported": 4,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2113753002649776176",
+        "2113752895011299444",
+        "2113752758788788230",
+        "2113752666039894396"
+      ],
+      "sample_text": "#BreakingNews Fire crews are working to address a reported brush fire in Gulfport, Mississippi, as emergency responders focus on managing the blaze and...read m",
+      "event_id": "wildfire_2026-10-23_017",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_NRT",
+          "VIIRS_NOAA20_NRT",
+          "VIIRS_NOAA21_NRT",
+          "VIIRS_SNPP_NRT"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 42
+    },
+    {
+      "category": "flood",
+      "n_claims": 4,
+      "n_geocoded": 4,
+      "n_with_date": 4,
+      "checkable_claims": 4,
+      "date_min": "2026-10-28",
+      "date_max": "2026-10-31",
+      "centroid_lat": 23.0183,
+      "centroid_lon": -109.7569,
+      "bbox": [
+        22.894,
+        -109.92,
+        23.06,
+        -109.703
+      ],
+      "verdicts": {
+        "Insufficient evidence": 4
+      },
+      "top_locations": [
+        [
+          "San Jos\u00e9 del Cabo, Mexico",
+          2
+        ],
+        [
+          "San Jos\u00e9 del Cabo",
+          1
+        ],
+        [
+          "Cabo San Lucas, Mexico",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2116417409452233200",
+        "2116489862144729104",
+        "2116439148227690497",
+        "2115474327948693645"
+      ],
+      "sample_text": "\ud83d\udccd San Jos\u00e9 del Cabo, Mexico\n\nRushing floodwaters inundate streets and trap vehicles between homes in San Jos\u00e9 del Cabo, Mexico \ud83c\uddf2\ud83c\uddfd, following heavy rainfall on O",
+      "event_id": "flood_2026-10-28_021",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": false,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 43
+    },
+    {
+      "category": "flood",
+      "n_claims": 4,
+      "n_geocoded": 4,
+      "n_with_date": 4,
+      "checkable_claims": 4,
+      "date_min": "2025-10-28",
+      "date_max": "2025-10-28",
+      "centroid_lat": 42.1471,
+      "centroid_lon": -71.3189,
+      "bbox": [
+        41.99,
+        -71.524,
+        42.304,
+        -71.114
+      ],
+      "verdicts": {
+        "Inconclusive": 4
+      },
+      "top_locations": [
+        [
+          "Spalding, Jamaica",
+          2
+        ],
+        [
+          "Globe",
+          2
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 2,
+      "n_with_station": 4,
+      "sample_claim_ids": [
+        "1983292497641267381",
+        "1983240853184282852",
+        "1983194572097233074",
+        "1983036021945119083"
+      ],
+      "sample_text": "\ud83d\udea8\ud83c\udf00#HURRICANE #MELISSA CATASTROPHIC FLOODING Happening now in Spalding, Jamaica. \n\nHouses nearly completely submerged in Cave Valley, St Ann Jamaica.\n\nThis is wh",
+      "event_id": "flood_2025-10-28_049",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": true,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 44
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 4,
+      "n_geocoded": 4,
+      "n_with_date": 4,
+      "checkable_claims": 4,
+      "date_min": "2025-10-20",
+      "date_max": "2025-10-20",
+      "centroid_lat": 44.9877,
+      "centroid_lon": -76.9301,
+      "bbox": [
+        44.985,
+        -77.081,
+        44.996,
+        -76.88
+      ],
+      "verdicts": {
+        "Inconclusive": 4
+      },
+      "top_locations": [
+        [
+          "North Frontenac",
+          3
+        ],
+        [
+          "North Frontenac Township",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 1,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1980311833551446147",
+        "1980272827132424427",
+        "1980190769844527205",
+        "1980076546636263710"
+      ],
+      "sample_text": "UPDATE: North Frontenac Wildfire Situation Improving After Overnight Rain\n\nThankfully, there have been no reports of injuries or serious damage from the wildfir",
+      "event_id": "wildfire_2025-10-20_050",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "BA_MODIS",
+          "BA_VIIRS",
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_SP",
+          "VIIRS_NOAA20_SP"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 45
+    },
+    {
+      "category": "flood",
+      "n_claims": 4,
+      "n_geocoded": 4,
+      "n_with_date": 4,
+      "checkable_claims": 4,
+      "date_min": "2025-10-29",
+      "date_max": "2025-10-30",
+      "centroid_lat": 17.3837,
+      "centroid_lon": 78.449,
+      "bbox": [
+        17.31,
+        78.36,
+        17.437,
+        78.485
+      ],
+      "verdicts": {
+        "Insufficient evidence": 4
+      },
+      "top_locations": [
+        [
+          "Hyderabad\u2013Srisailam Highway",
+          1
+        ],
+        [
+          "Hyderabad",
+          1
+        ],
+        [
+          "Telangana & Andhra Pradesh",
+          1
+        ],
+        [
+          "Telangana and Andhra Pradesh",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 1,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1983776722052116551",
+        "1983816271692230949",
+        "1983625059341340904",
+        "1983620020229095686"
+      ],
+      "sample_text": "Flood havoc on Hyderabad\u2013Srisailam Highway causes road collapse!\nNear Lattipur village in Nagar Kurnool district, the highway was washed away by floodwaters, le",
+      "event_id": "flood_2025-10-29_054",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": false,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 46
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 4,
+      "n_geocoded": 4,
+      "n_with_date": 4,
+      "checkable_claims": 4,
+      "date_min": "2025-10-20",
+      "date_max": "2025-10-30",
+      "centroid_lat": 46.0934,
+      "centroid_lon": -76.0532,
+      "bbox": [
+        46.093,
+        -76.053,
+        46.093,
+        -76.053
+      ],
+      "verdicts": {
+        "Inconclusive": 4
+      },
+      "top_locations": [
+        [
+          "Gracefield, Que.",
+          4
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1983994257515126834",
+        "1980424607355076802",
+        "1980403707809247552",
+        "1980325761237008420"
+      ],
+      "sample_text": "Firefighters battle wildfire near Gracefield, Que. https://t.co/EjvFEIUpuJ @ParksCanada https://t.co/ND2Qtyk2PA",
+      "event_id": "wildfire_2025-10-20_063",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "BA_MODIS",
+          "BA_VIIRS",
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_SP",
+          "VIIRS_NOAA20_SP"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 47
+    },
+    {
+      "category": "flood",
+      "n_claims": 3,
+      "n_geocoded": 3,
+      "n_with_date": 3,
+      "checkable_claims": 3,
+      "date_min": "2026-10-15",
+      "date_max": "2026-10-15",
+      "centroid_lat": 32.7225,
+      "centroid_lon": -100.9052,
+      "bbox": [
+        32.723,
+        -100.905,
+        32.723,
+        -100.905
+      ],
+      "verdicts": {
+        "Inconclusive": 3
+      },
+      "top_locations": [
+        [
+          "Borden, Scurry [TX]",
+          3
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 3,
+      "sample_claim_ids": [
+        "2110795082014032099",
+        "2110795081728893369",
+        "2110795080269197664"
+      ],
+      "sample_text": "MAF issues Flash Flood Warning [flash flood: radar indicated, flash flood damage threat: considerable] for Borden, Scurry [TX] till Oct 15, 4:15 PM CDT https://",
+      "event_id": "flood_2026-10-15_002",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": true,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 48
+    },
+    {
+      "category": "flood",
+      "n_claims": 3,
+      "n_geocoded": 3,
+      "n_with_date": 3,
+      "checkable_claims": 3,
+      "date_min": "2026-10-15",
+      "date_max": "2026-10-16",
+      "centroid_lat": 26.1717,
+      "centroid_lon": -98.1628,
+      "bbox": [
+        26.172,
+        -98.163,
+        26.172,
+        -98.163
+      ],
+      "verdicts": {
+        "Inconclusive": 3
+      },
+      "top_locations": [
+        [
+          "West Texas",
+          3
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 3,
+      "n_with_station": 3,
+      "sample_claim_ids": [
+        "2111052457048478183",
+        "2110941016672878975",
+        "2110880227127673241"
+      ],
+      "sample_text": "\ud83d\udd14\ud83c\uddfa\ud83c\uddf8\u26a0\ufe0fWest Texas is under flood emergency. A tornado near Fort Stockton, a building thrown into the street in Odessa, up to 5 inch of \ud83c\udf27\ufe0facross the Rolling Plains",
+      "event_id": "flood_2026-10-15_008",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": true,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 49
+    },
+    {
+      "category": "flood",
+      "n_claims": 3,
+      "n_geocoded": 3,
+      "n_with_date": 3,
+      "checkable_claims": 3,
+      "date_min": "2026-10-15",
+      "date_max": "2026-10-28",
+      "centroid_lat": 41.023,
+      "centroid_lon": -73.962,
+      "bbox": [
+        40.713,
+        -74.119,
+        41.377,
+        -73.761
+      ],
+      "verdicts": {
+        "Inconclusive": 3
+      },
+      "top_locations": [
+        [
+          "Ridgewood",
+          1
+        ],
+        [
+          "out of state",
+          1
+        ],
+        [
+          "New York City",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 1,
+      "n_with_station": 3,
+      "sample_claim_ids": [
+        "2115434712713904542",
+        "2111502979769766243",
+        "2110781426849255906"
+      ],
+      "sample_text": "Fighting Back Against Floodwaters: Inside Ridgewood\u2019s Multi-Million Dollar Blueprint to Protect Homes and Brooks\n\nhttps://t.co/vpiL3QyOs6\n\n#RidgewoodNJ #BergenC",
+      "event_id": "flood_2026-10-15_012",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": true,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 50
+    },
+    {
+      "category": "flood",
+      "n_claims": 3,
+      "n_geocoded": 3,
+      "n_with_date": 3,
+      "checkable_claims": 3,
+      "date_min": "2026-10-24",
+      "date_max": "2026-10-29",
+      "centroid_lat": 31.7617,
+      "centroid_lon": -106.3965,
+      "bbox": [
+        31.739,
+        -106.483,
+        31.807,
+        -106.223
+      ],
+      "verdicts": {
+        "Insufficient evidence": 3
+      },
+      "top_locations": [
+        [
+          "El Paso County, Texas",
+          1
+        ],
+        [
+          "Ciudad Juarez, Mexico",
+          1
+        ],
+        [
+          "Ciudad Ju\u00e1rez, Chihuahua",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2116044924361543731",
+        "2115471401591390406",
+        "2115414528921850169"
+      ],
+      "sample_text": "\ud83d\udea8 UPDATE \u2014 EL PASO COUNTY, TEXAS \u2014 State disaster declaration issued after flooding\n\ud83d\udcc2 Category: Catastrophic flooding / state of emergency\n\ud83d\udcc5 Date: October 29\u201330",
+      "event_id": "flood_2026-10-24_013",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": true,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 51
+    },
+    {
+      "category": "flood",
+      "n_claims": 3,
+      "n_geocoded": 3,
+      "n_with_date": 3,
+      "checkable_claims": 3,
+      "date_min": "2026-10-31",
+      "date_max": "2026-11-01",
+      "centroid_lat": 29.9489,
+      "centroid_lon": -90.1046,
+      "bbox": [
+        29.899,
+        -90.151,
+        29.99,
+        -90.063
+      ],
+      "verdicts": {
+        "Inconclusive": 3
+      },
+      "top_locations": [
+        [
+          "New Orleans",
+          1
+        ],
+        [
+          "Metairie",
+          1
+        ],
+        [
+          "Marrero",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 3,
+      "sample_claim_ids": [
+        "2116390224989442314",
+        "2116938298547679493",
+        "2116703774152544464"
+      ],
+      "sample_text": "@Gunblaze1969 Sept. 2005, New Orleans - After Hurricane Katrina, citywide flooding destroys police comms and infrastructure.  Electrical power out for weeks.  L",
+      "event_id": "flood_2026-10-31_014",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": true,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 52
+    },
+    {
+      "category": "flood",
+      "n_claims": 3,
+      "n_geocoded": 3,
+      "n_with_date": 3,
+      "checkable_claims": 3,
+      "date_min": "2026-10-23",
+      "date_max": "2026-10-30",
+      "centroid_lat": 33.6888,
+      "centroid_lon": -118.0892,
+      "bbox": [
+        33.678,
+        -118.268,
+        33.71,
+        -118.0
+      ],
+      "verdicts": {
+        "Inconclusive": 2,
+        "Insufficient evidence": 1
+      },
+      "top_locations": [
+        [
+          "Huntington Beach",
+          1
+        ],
+        [
+          "Huntington Beach, California",
+          1
+        ],
+        [
+          "Los Angeles Harbor",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 2,
+      "sample_claim_ids": [
+        "2113443546199908365",
+        "2115971985545072828",
+        "2115678847001678074"
+      ],
+      "sample_text": "READY, SET, GO! Know The Water. Know Your Way Out.\n\nFlooding can happen quickly, especially during periods of heavy rain, high tides, and elevated surf. The Hun",
+      "event_id": "flood_2026-10-23_015",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": true,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 53
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 3,
+      "n_geocoded": 3,
+      "n_with_date": 3,
+      "checkable_claims": 3,
+      "date_min": "2026-10-20",
+      "date_max": "2026-10-21",
+      "centroid_lat": 41.6529,
+      "centroid_lon": -83.5378,
+      "bbox": [
+        41.653,
+        -83.538,
+        41.653,
+        -83.538
+      ],
+      "verdicts": {
+        "Supported": 3
+      },
+      "top_locations": [
+        [
+          "Toledo, Ohio",
+          2
+        ],
+        [
+          "Toledo",
+          1
+        ]
+      ],
+      "n_supported": 3,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2114365773590499635",
+        "2113023887743090896",
+        "2113008795269955849"
+      ],
+      "sample_text": "Nearly 1,000 Ohio residents were ordered to evacuate Tuesday night after a hazardous chemical leak sparked explosion fears. \n\nToledo Fire &amp; Rescue ordered r",
+      "event_id": "wildfire_2026-10-20_016",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_NRT",
+          "VIIRS_NOAA20_NRT",
+          "VIIRS_NOAA21_NRT",
+          "VIIRS_SNPP_NRT"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 54
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 3,
+      "n_geocoded": 3,
+      "n_with_date": 3,
+      "checkable_claims": 3,
+      "date_min": "2026-10-20",
+      "date_max": "2026-10-26",
+      "centroid_lat": 40.0429,
+      "centroid_lon": -3.9173,
+      "bbox": [
+        39.856,
+        -4.024,
+        40.417,
+        -3.704
+      ],
+      "verdicts": {
+        "Inconclusive": 1,
+        "Supported": 2
+      },
+      "top_locations": [
+        [
+          "Madrid",
+          1
+        ],
+        [
+          "MC Tank Terminal, 1266 Progress Ave., north Toledo",
+          1
+        ],
+        [
+          "Toledo",
+          1
+        ]
+      ],
+      "n_supported": 2,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2114790678425391415",
+        "2113044713548714372",
+        "2112991129226346832"
+      ],
+      "sample_text": "Firefighters in Madrid trying to extinguish a forest fire that is less than 30km/20mi away from the capital of Spain https://t.co/HEtHyJPxwd",
+      "event_id": "wildfire_2026-10-20_018",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_NRT",
+          "VIIRS_NOAA20_NRT",
+          "VIIRS_NOAA21_NRT",
+          "VIIRS_SNPP_NRT"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 55
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 3,
+      "n_geocoded": 3,
+      "n_with_date": 3,
+      "checkable_claims": 3,
+      "date_min": "2026-10-27",
+      "date_max": "2026-11-01",
+      "centroid_lat": 20.5431,
+      "centroid_lon": 84.6897,
+      "bbox": [
+        20.543,
+        84.69,
+        20.543,
+        84.69
+      ],
+      "verdicts": {
+        "Inconclusive": 3
+      },
+      "top_locations": [
+        [
+          "Odisha",
+          3
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2116854263091753250",
+        "2116553135451938932",
+        "2115011144008306920"
+      ],
+      "sample_text": "Cyclone Murasu: Odisha begins evacuation in landslide-prone areas as Andhra Pradesh braces for landfall\n\n#Odisha\nhttps://t.co/34unU8zKGo",
+      "event_id": "wildfire_2026-10-27_020",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_NRT",
+          "VIIRS_NOAA20_NRT",
+          "VIIRS_NOAA21_NRT",
+          "VIIRS_SNPP_NRT"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 56
+    },
+    {
+      "category": "flood",
+      "n_claims": 3,
+      "n_geocoded": 3,
+      "n_with_date": 3,
+      "checkable_claims": 3,
+      "date_min": "2026-10-31",
+      "date_max": "2026-11-01",
+      "centroid_lat": 28.378,
+      "centroid_lon": 84.0,
+      "bbox": [
+        28.378,
+        84.0,
+        28.378,
+        84.0
+      ],
+      "verdicts": {
+        "Insufficient evidence": 3
+      },
+      "top_locations": [
+        [
+          "Nepal",
+          3
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2116938066543706522",
+        "2116920301841772636",
+        "2116353121903313172"
+      ],
+      "sample_text": "Nepal floods gave us an Odyssean dog? \n\nthis dog survived weeks trapped between a cliff and a raging river in Nepal FOR 20 DAYS\n\nMeet SETI \n\nFloodwaters swept S",
+      "event_id": "flood_2026-10-31_025",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": false,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 57
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 3,
+      "n_geocoded": 3,
+      "n_with_date": 3,
+      "checkable_claims": 3,
+      "date_min": "2025-09-27",
+      "date_max": "2025-10-10",
+      "centroid_lat": 47.4743,
+      "centroid_lon": -120.4729,
+      "bbox": [
+        47.287,
+        -120.628,
+        47.801,
+        -120.213
+      ],
+      "verdicts": {
+        "Inconclusive": 1,
+        "Supported": 2
+      },
+      "top_locations": [
+        [
+          "Washington state",
+          1
+        ],
+        [
+          "Blewett Pass",
+          1
+        ],
+        [
+          "Chelan, WA",
+          1
+        ]
+      ],
+      "n_supported": 2,
+      "n_ambiguous_location": 1,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1976796485237842055",
+        "1976759142875644046",
+        "1972031346072559763"
+      ],
+      "sample_text": "@RedMonkeyIdaho @ChrisVanHollen In August 2025, U.S. Border Patrol (under ICE/DHS) arrested two contracted firefighters aiding the Bear Gulch wildfire in Washin",
+      "event_id": "wildfire_2025-09-27_039",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "BA_MODIS",
+          "BA_VIIRS",
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_SP",
+          "VIIRS_NOAA20_SP"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 58
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 3,
+      "n_geocoded": 3,
+      "n_with_date": 3,
+      "checkable_claims": 3,
+      "date_min": "2025-09-29",
+      "date_max": "2025-09-29",
+      "centroid_lat": 36.0785,
+      "centroid_lon": -119.7956,
+      "bbox": [
+        36.078,
+        -119.796,
+        36.078,
+        -119.796
+      ],
+      "verdicts": {
+        "Inconclusive": 3
+      },
+      "top_locations": [
+        [
+          "Kings County",
+          3
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1972782785988628681",
+        "1972774339604091143",
+        "1972769654549750203"
+      ],
+      "sample_text": "\u201cAn evacuation order has been issued between Kingswood Camp and Fox Mountain campground, Kings County, due to the Lake George wildfire. Avoid the area if not af",
+      "event_id": "wildfire_2025-09-29_041",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "BA_MODIS",
+          "BA_VIIRS",
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_SP",
+          "VIIRS_NOAA20_SP"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 59
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 3,
+      "n_geocoded": 3,
+      "n_with_date": 3,
+      "checkable_claims": 3,
+      "date_min": "2025-09-29",
+      "date_max": "2025-09-30",
+      "centroid_lat": 45.0605,
+      "centroid_lon": -64.5946,
+      "bbox": [
+        45.061,
+        -64.595,
+        45.061,
+        -64.595
+      ],
+      "verdicts": {
+        "Supported": 3
+      },
+      "top_locations": [
+        [
+          "Nova Scotia's Kings County",
+          2
+        ],
+        [
+          "Kings County, Nova Scotia",
+          1
+        ]
+      ],
+      "n_supported": 3,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1972875823767044129",
+        "1972794068787999142",
+        "1972776011033956739"
+      ],
+      "sample_text": "Evacuation order issued in Nova Scotia\u2019s Kings County due to wildfire https://t.co/Uyafrxthj8",
+      "event_id": "wildfire_2025-09-29_042",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "BA_MODIS",
+          "BA_VIIRS",
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_SP",
+          "VIIRS_NOAA20_SP"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 60
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 3,
+      "n_geocoded": 3,
+      "n_with_date": 3,
+      "checkable_claims": 3,
+      "date_min": "2025-09-27",
+      "date_max": "2025-10-06",
+      "centroid_lat": 44.5083,
+      "centroid_lon": -65.3389,
+      "bbox": [
+        44.508,
+        -65.339,
+        44.508,
+        -65.339
+      ],
+      "verdicts": {
+        "Supported": 1,
+        "Inconclusive": 2
+      },
+      "top_locations": [
+        [
+          "Munro Lake",
+          2
+        ],
+        [
+          "Munro Lake #BCWildfire",
+          1
+        ]
+      ],
+      "n_supported": 1,
+      "n_ambiguous_location": 2,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1975261814935200073",
+        "1972070018876920142",
+        "1971757670869692735"
+      ],
+      "sample_text": "Munro Lake Wildfire under control: final evacuation order lifted https://t.co/dOnZJg0szh via @AM 1150",
+      "event_id": "wildfire_2025-09-27_046",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "BA_MODIS",
+          "BA_VIIRS",
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_SP",
+          "VIIRS_NOAA20_SP"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 61
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 3,
+      "n_geocoded": 3,
+      "n_with_date": 3,
+      "checkable_claims": 3,
+      "date_min": "2025-10-16",
+      "date_max": "2025-10-17",
+      "centroid_lat": -34.0276,
+      "centroid_lon": 18.4247,
+      "bbox": [
+        -34.16,
+        18.423,
+        -33.962,
+        18.428
+      ],
+      "verdicts": {
+        "Supported": 3
+      },
+      "top_locations": [
+        [
+          "Table Mountain National Park (TMNP)",
+          1
+        ],
+        [
+          "Glencairn",
+          1
+        ],
+        [
+          "Table Mountain National Park",
+          1
+        ]
+      ],
+      "n_supported": 3,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1979059037707866288",
+        "1979037202672705870",
+        "1978890498052858311"
+      ],
+      "sample_text": "\ud83d\udd25 JONKERSDAM FIRE \u2013 CONTAINMENT EFFORTS CONTINUE AS CONDITIONS IMPROVE \ud83d\udd25\n\nSANParks \u2013 Table Mountain National Park (TMNP), in collaboration with the City of Cape",
+      "event_id": "wildfire_2025-10-16_048",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "BA_MODIS",
+          "BA_VIIRS",
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_SP",
+          "VIIRS_NOAA20_SP"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 62
+    },
+    {
+      "category": "flood",
+      "n_claims": 3,
+      "n_geocoded": 3,
+      "n_with_date": 3,
+      "checkable_claims": 3,
+      "date_min": "2025-10-27",
+      "date_max": "2025-10-31",
+      "centroid_lat": 26.1596,
+      "centroid_lon": -80.1197,
+      "bbox": [
+        25.761,
+        -80.193,
+        26.359,
+        -80.083
+      ],
+      "verdicts": {
+        "Inconclusive": 3
+      },
+      "top_locations": [
+        [
+          "Boca Raton, Florida, US",
+          2
+        ],
+        [
+          "Brickell",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 3,
+      "sample_claim_ids": [
+        "1984341902792278069",
+        "1982861418388160517",
+        "1982861290021486613"
+      ],
+      "sample_text": "@JJeffrey100 @ZohranKMamdani During Hurricane Irma, Brickell suffered severe damage, primarily from significant flooding that turned streets into rivers, submer",
+      "event_id": "flood_2025-10-27_051",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": true,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 63
+    },
+    {
+      "category": "flood",
+      "n_claims": 3,
+      "n_geocoded": 3,
+      "n_with_date": 3,
+      "checkable_claims": 3,
+      "date_min": "2025-10-29",
+      "date_max": "2025-10-30",
+      "centroid_lat": 28.8005,
+      "centroid_lon": -81.6447,
+      "bbox": [
+        28.8,
+        -81.645,
+        28.8,
+        -81.645
+      ],
+      "verdicts": {
+        "Inconclusive": 3
+      },
+      "top_locations": [
+        [
+          "Mount Dora",
+          2
+        ],
+        [
+          "Mount Dora and surrounding areas",
+          1
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 3,
+      "sample_claim_ids": [
+        "1984323598094324220",
+        "1984323403529019826",
+        "1983560205050011840"
+      ],
+      "sample_text": "@RepFine Hey @RepFine your district has been decimated this week by record flooding. Businesses in downtown Mount Dora are suffering from road collapses. Anothe",
+      "event_id": "flood_2025-10-29_055",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": true,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 64
+    },
+    {
+      "category": "flood",
+      "n_claims": 3,
+      "n_geocoded": 3,
+      "n_with_date": 3,
+      "checkable_claims": 3,
+      "date_min": "2025-10-29",
+      "date_max": "2025-10-31",
+      "centroid_lat": 23.0131,
+      "centroid_lon": -80.8329,
+      "bbox": [
+        23.013,
+        -80.833,
+        23.013,
+        -80.833
+      ],
+      "verdicts": {
+        "Insufficient evidence": 3
+      },
+      "top_locations": [
+        [
+          "Cuba",
+          3
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1984377359428964741",
+        "1983685285713211403",
+        "1983556964039938464"
+      ],
+      "sample_text": "Rescues continue in Cuba, where flooding from Hurricane Melissa left many trapped https://t.co/W7ZcN7SqaI",
+      "event_id": "flood_2025-10-29_059",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": false,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 65
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 3,
+      "n_geocoded": 3,
+      "n_with_date": 3,
+      "checkable_claims": 3,
+      "date_min": "2024-10-23",
+      "date_max": "2024-10-28",
+      "centroid_lat": 47.2868,
+      "centroid_lon": -120.2126,
+      "bbox": [
+        47.287,
+        -120.213,
+        47.287,
+        -120.213
+      ],
+      "verdicts": {
+        "Supported": 2,
+        "Inconclusive": 1
+      },
+      "top_locations": [
+        [
+          "Washington State",
+          3
+        ]
+      ],
+      "n_supported": 2,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1983089495861014912",
+        "1981845412370907570",
+        "1981502875533791670"
+      ],
+      "sample_text": "\ud83d\ude92Washington State - Wildfire Update  \n\u23f1\ufe0fIssued - 10/28/2024 1:31 Am  \n\ud83d\uddfa\ufe0fFire burning in the state - \n\ud83d\udd25Non-Controlled Fires - 5\n\ud83d\udd25Controlled Burns - SEVERAL (Un-C",
+      "event_id": "wildfire_2024-10-23_062",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "BA_MODIS",
+          "BA_VIIRS",
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_SP",
+          "VIIRS_NOAA20_SP"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 66
+    },
+    {
+      "category": "flood",
+      "n_claims": 10,
+      "n_geocoded": 0,
+      "n_with_date": 10,
+      "checkable_claims": 0,
+      "date_min": "2026-10-15",
+      "date_max": "2026-10-15",
+      "centroid_lat": null,
+      "centroid_lon": null,
+      "bbox": null,
+      "verdicts": {
+        "Not verifiable using integrated sources": 10
+      },
+      "top_locations": [
+        [
+          "Istanbul, Turkey",
+          10
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2110762272234545631",
+        "2110735559635206538",
+        "2110711482950222143",
+        "2110703958247211415",
+        "2110696507670426015",
+        "2110694803600019620",
+        "2110629703333949551",
+        "2110540959805300893"
+      ],
+      "sample_text": "DRAMATIC RESCUE: Video shows woman being pulled to safety after being swept away by powerful floodwaters in Istanbul, Turkey https://t.co/hqjOdCD1St",
+      "event_id": "flood_2026-10-15_074",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 67
+    },
+    {
+      "category": "flood",
+      "n_claims": 6,
+      "n_geocoded": 0,
+      "n_with_date": 6,
+      "checkable_claims": 0,
+      "date_min": "2025-10-31",
+      "date_max": "2025-10-31",
+      "centroid_lat": null,
+      "centroid_lon": null,
+      "bbox": null,
+      "verdicts": {
+        "Not verifiable using integrated sources": 6
+      },
+      "top_locations": [
+        [
+          "Nueva York",
+          6
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1984400437663920284",
+        "1984398389170024476",
+        "1984391223226896734",
+        "1984385923472077065",
+        "1984382108857778235",
+        "1984379860220068217"
+      ],
+      "sample_text": "Lluvias r\u00e9cord provocan inundaciones y dejan dos muertos en Nueva York\nhttps://t.co/WKoEoBEZNW",
+      "event_id": "flood_2025-10-31_069",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 68
+    },
+    {
+      "category": "flood",
+      "n_claims": 5,
+      "n_geocoded": 0,
+      "n_with_date": 5,
+      "checkable_claims": 0,
+      "date_min": "2025-10-27",
+      "date_max": "2025-10-31",
+      "centroid_lat": null,
+      "centroid_lon": null,
+      "bbox": null,
+      "verdicts": {
+        "Not verifiable using integrated sources": 5
+      },
+      "top_locations": [
+        [
+          "Jamaica",
+          5
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1982949388487143861",
+        "1983592690101928305",
+        "1983521490617368725",
+        "1983521447642325185",
+        "1984295139401990562"
+      ],
+      "sample_text": "@Sparkeysf @tparon Mandatory evacuation orders are for low-lying and flood-prone coastal communities that are at the highest risk of storm surge, flooding, and ",
+      "event_id": "flood_2025-10-27_066",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 69
+    },
+    {
+      "category": "flood",
+      "n_claims": 5,
+      "n_geocoded": 0,
+      "n_with_date": 5,
+      "checkable_claims": 0,
+      "date_min": "2026-10-11",
+      "date_max": "2026-10-17",
+      "centroid_lat": null,
+      "centroid_lon": null,
+      "bbox": null,
+      "verdicts": {
+        "Not verifiable using integrated sources": 5
+      },
+      "top_locations": [
+        [
+          "Nepal",
+          5
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2111440121660674258",
+        "2110321173053538811",
+        "2109724368410755193",
+        "2109641231076823071",
+        "2109613974014611967"
+      ],
+      "sample_text": "Devastating flash floods in Nepal's Gorkha district after a landslide blocked the Budhi Gandaki River. Homes, bridges, and infrastructure washed away while over",
+      "event_id": "flood_2026-10-11_075",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 70
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 5,
+      "n_geocoded": 0,
+      "n_with_date": 5,
+      "checkable_claims": 0,
+      "date_min": "2026-10-17",
+      "date_max": "2026-10-17",
+      "centroid_lat": null,
+      "centroid_lon": null,
+      "bbox": null,
+      "verdicts": {
+        "Not verifiable using integrated sources": 5
+      },
+      "top_locations": [
+        [
+          "San Clemente",
+          5
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2111336119988310463",
+        "2111322987207299385",
+        "2111261082199482772",
+        "2111250976996835574",
+        "2111285485536424444"
+      ],
+      "sample_text": "\ud83d\udea8 CALIFORNIA: The Norte Fire in San Clemente has reportedly forced evacuations and destroyed homes as firefighters battle the blaze. The disaster brings fresh f",
+      "event_id": "wildfire_2026-10-17_076",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_NRT",
+          "VIIRS_NOAA20_NRT",
+          "VIIRS_NOAA21_NRT",
+          "VIIRS_SNPP_NRT"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 71
+    },
+    {
+      "category": "flood",
+      "n_claims": 4,
+      "n_geocoded": 0,
+      "n_with_date": 4,
+      "checkable_claims": 0,
+      "date_min": "2026-10-29",
+      "date_max": "2026-10-31",
+      "centroid_lat": null,
+      "centroid_lon": null,
+      "bbox": null,
+      "verdicts": {
+        "Not verifiable using integrated sources": 4
+      },
+      "top_locations": [
+        [
+          "Ganjam",
+          4
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2116497486068265410",
+        "2115833895853965696",
+        "2115778026172768627",
+        "2115716878559777203"
+      ],
+      "sample_text": "\ud83d\udea8\ud83e\udd8c \ud835\udddb\ud835\uddd8\ud835\uddd4\ud835\udde5\ud835\udde7-\ud835\udde6\ud835\udde7\ud835\udde2\ud835\udde3\ud835\udde3\ud835\udddc\ud835\udde1\ud835\uddda \ud835\udde5\ud835\uddd8\ud835\udde6\ud835\uddd6\ud835\udde8\ud835\uddd8! \ud835\uddd4 \ud835\udddb\ud835\uddd8\ud835\udddf\ud835\udde3\ud835\udddf\ud835\uddd8\ud835\udde6\ud835\udde6 \ud835\uddd5\ud835\uddd4\ud835\uddd5\ud835\uddec \ud835\uddd7\ud835\uddd8\ud835\uddd8\ud835\udde5 \ud835\udde7\ud835\udde5\ud835\uddd4\ud835\udde3\ud835\udde3\ud835\uddd8\ud835\uddd7 \ud835\udddc\ud835\udde1 \ud835\uddd9\ud835\udddf\ud835\udde2\ud835\udde2\ud835\uddd7\ud835\uddea\ud835\uddd4\ud835\udde7\ud835\uddd8\ud835\udde5\ud835\udde6 \ud835\udddc\ud835\udde1 \ud835\udde2\ud835\uddd7\ud835\udddc\ud835\udde6\ud835\udddb\ud835\uddd4 \ud835\udddc\ud835\udde6 \ud835\uddd9\ud835\udddc\ud835\udde1\ud835\uddd4\ud835\udddf\ud835\udddf\ud835\uddec \ud835\udde6\ud835\uddd4\ud835\udde9\ud835\uddd8\ud835\uddd7\ud83c\uddee\ud83c\uddf3\n\nA baby deer caught in dangerous floodwaters in Ganjam was re",
+      "event_id": "flood_2026-10-29_068",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 72
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 4,
+      "n_geocoded": 0,
+      "n_with_date": 4,
+      "checkable_claims": 0,
+      "date_min": "2025-10-24",
+      "date_max": "2025-10-25",
+      "centroid_lat": null,
+      "centroid_lon": null,
+      "bbox": null,
+      "verdicts": {
+        "Not verifiable using integrated sources": 4
+      },
+      "top_locations": [
+        [
+          "Marikina",
+          4
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1982178622929789360",
+        "1981979355581751692",
+        "1981938825422401877",
+        "1981868665349001438"
+      ],
+      "sample_text": "Lalaki nagligtas ng sanggol, patay sa sunog sa Marikina",
+      "event_id": "wildfire_2025-10-24_070",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "BA_MODIS",
+          "BA_VIIRS",
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_SP",
+          "VIIRS_NOAA20_SP"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 73
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 4,
+      "n_geocoded": 0,
+      "n_with_date": 4,
+      "checkable_claims": 0,
+      "date_min": "2026-10-16",
+      "date_max": "2026-10-17",
+      "centroid_lat": null,
+      "centroid_lon": null,
+      "bbox": null,
+      "verdicts": {
+        "Not verifiable using integrated sources": 4
+      },
+      "top_locations": [
+        [
+          "San Clemente, California",
+          4
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2111482397418016808",
+        "2111411916652589194",
+        "2111346492266950690",
+        "2111349335107702800"
+      ],
+      "sample_text": "\ud83c\uddfa\ud83c\uddf8\u203c\ufe0f | Terrifying scenes are unfolding in San Clemente, California, as the fast-moving Norte Fire spreads rapidly, with homes reportedly engulfed in flames and ",
+      "event_id": "wildfire_2026-10-16_072",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_NRT",
+          "VIIRS_NOAA20_NRT",
+          "VIIRS_NOAA21_NRT",
+          "VIIRS_SNPP_NRT"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 74
+    },
+    {
+      "category": "flood",
+      "n_claims": 4,
+      "n_geocoded": 0,
+      "n_with_date": 4,
+      "checkable_claims": 0,
+      "date_min": "2026-10-15",
+      "date_max": "2026-10-15",
+      "centroid_lat": null,
+      "centroid_lon": null,
+      "bbox": null,
+      "verdicts": {
+        "Insufficient evidence": 4
+      },
+      "top_locations": [
+        [
+          "TX",
+          4
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2110783500752191571",
+        "2110783500408197378",
+        "2110783500232130861",
+        "2110783500173377662"
+      ],
+      "sample_text": "MAF issues Flash Flood Warning [flash flood: radar indicated, flash flood damage threat: considerable] for Borden, Dawson, Howard, Martin [TX] till Oct 15, 3:15",
+      "event_id": "flood_2026-10-15_077",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 75
+    },
+    {
+      "category": "flood",
+      "n_claims": 3,
+      "n_geocoded": 0,
+      "n_with_date": 3,
+      "checkable_claims": 0,
+      "date_min": "2026-10-29",
+      "date_max": "2026-10-31",
+      "centroid_lat": null,
+      "centroid_lon": null,
+      "bbox": null,
+      "verdicts": {
+        "Not verifiable using integrated sources": 3
+      },
+      "top_locations": [
+        [
+          "Ganjam, Odisha",
+          3
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2116686248136036755",
+        "2116077652583055524",
+        "2115881361970016739"
+      ],
+      "sample_text": "#WATCH | Ganjam, Odisha: A team of Odisha Fire and Emergency Services rescued 10 people trapped in fast-flowing floodwaters near Tadma in Ganjam district on Sat",
+      "event_id": "flood_2026-10-29_067",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 76
+    },
+    {
+      "category": "wildfire",
+      "n_claims": 3,
+      "n_geocoded": 0,
+      "n_with_date": 3,
+      "checkable_claims": 0,
+      "date_min": "2025-10-24",
+      "date_max": "2025-10-25",
+      "centroid_lat": null,
+      "centroid_lon": null,
+      "bbox": null,
+      "verdicts": {
+        "Not verifiable using integrated sources": 3
+      },
+      "top_locations": [
+        [
+          "Brgy. Ta\u00f1ong, Marikina City",
+          3
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "1981938580391153815",
+        "1981897372482560004",
+        "1981861574643237358"
+      ],
+      "sample_text": "Lalaki, patay sa sunog sa Brgy. Ta\u00f1ong, Marikina City. #SuperBalitaSaTanghali https://t.co/Jl7zdr26Yg",
+      "event_id": "wildfire_2025-10-24_071",
+      "firms": {
+        "status": "covered",
+        "products": [
+          "BA_MODIS",
+          "BA_VIIRS",
+          "GOES_NRT",
+          "LANDSAT_NRT",
+          "MODIS_SP",
+          "VIIRS_NOAA20_SP"
+        ]
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 77
+    },
+    {
+      "category": "flood",
+      "n_claims": 3,
+      "n_geocoded": 0,
+      "n_with_date": 3,
+      "checkable_claims": 0,
+      "date_min": "2026-10-14",
+      "date_max": "2026-10-15",
+      "centroid_lat": null,
+      "centroid_lon": null,
+      "bbox": null,
+      "verdicts": {
+        "Not verifiable using integrated sources": 3
+      },
+      "top_locations": [
+        [
+          "Istanbul",
+          3
+        ]
+      ],
+      "n_supported": 0,
+      "n_ambiguous_location": 0,
+      "n_with_station": 0,
+      "sample_claim_ids": [
+        "2110798568264991210",
+        "2110633912322154955",
+        "2110492847191281864"
+      ],
+      "sample_text": "Rescue teams pull 3,055 people from floodwaters across Istanbul, Interior Minister Ciftci says, while three people are dead and six remain missing\n\nhttps://t.co",
+      "event_id": "flood_2026-10-14_073",
+      "firms": {
+        "status": "n/a"
+      },
+      "usgs_coverage": null,
+      "floodnet_coverage": false,
+      "gibs_imagery": "available_any_date",
+      "rank": 78
+    }
+  ],
+  "selected": {
+    "wildfire": "wildfire_2026-10-15_031",
+    "flood": "flood_2026-10-09_007",
+    "nyc_flood_floodnet": "flood_2025-10-29_060",
+    "wildfire_alternate": "wildfire_2025-09-29_064",
+    "flood_alternate": "flood_2026-10-28_026"
+  },
+  "selection_rationale": [
+    "wildfire: wildfire_2026-10-15_031 -- 279 claims (279 with location+date), 245 already Supported; dates 2026-10-15..2026-10-29; top locations [('San Clemente, California', 132), ('Malibu', 20), ('San Clemente', 19)] -- FIRMS archive covers the event dates",
+    "flood: flood_2026-10-09_007 -- 31 claims (31 with location+date), 0 already Supported; dates 2026-10-09..2026-10-17; top locations [('Istanbul', 17), ('Istanbul, Turkey', 7), ('ISTANBUL', 3)]",
+    "nyc_flood_floodnet: flood_2025-10-29_060 -- 15 claims (15 with location+date), 0 already Supported; dates 2025-10-29..2025-10-31; top locations [('NYC', 5), ('Bed-Stuy, Brooklyn', 3), ('New York City', 3)] -- local case study: FloodNet street sensors cover this footprint",
+    "wildfire_alternate: wildfire_2025-09-29_064 -- 39 claims (39 with location+date), 29 already Supported; dates 2025-09-29..2025-10-31; top locations [('Los Angeles', 7), ('Los Angeles County', 7), ('Orange County', 4)] -- FIRMS archive covers the event dates",
+    "flood_alternate: flood_2026-10-28_026 -- 30 claims (30 with location+date), 0 already Supported; dates 2026-10-28..2026-11-01; top locations [('Odisha', 8), ('Ganjam', 4), ('Ganjam, Odisha, India', 4)]"
+  ]
+}

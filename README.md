@@ -433,6 +433,24 @@ Docs: [audit](docs/DEVELOPMENT_AUDIT.md) · [Week 5](docs/WEEK5_PROGRESS.md) ·
 [validation rules](docs/SCIENTIFIC_VALIDATION.md) · [data pipeline](docs/DATA_PIPELINE.md) ·
 [HPC](docs/HPC_DEPLOYMENT.md) · [tests](docs/TEST_RESULTS.md)
 
+## Weeks 9-10 — Final Pipeline, Verification Outcomes, Experiments
+
+Status: runs and is tested locally; no human truth labels exist yet, so verification accuracy is not reported; HPC scripts are prepared but have not been run on the cluster.
+
+```bash
+python run.py validate-all   # healthcheck + demo pipeline + dataset audit + experiments + tests
+python run.py dashboard      # http://localhost:8501
+make help                    # all commands
+```
+
+- Unified, resumable nine-stage pipeline: `src/pipeline.py` (`--profile demo|research`).
+- Six verification outcomes with explanations: `src/verification_outcomes.py`. An empty satellite result never contradicts a claim.
+- Experiments: `src/final_experiments.py`, `src/firms_controls.py`, `src/dataset_audit.py`; outputs in `data/evaluation/week9_*` and charts in `results/week9_10/`.
+- Dashboard pages: Research overview, Claim investigation (what-if on place, date, radius), Experimental results, Limitations and exports.
+- Reports: `deliverables/week9_10/` and `FINAL_COMPLETION_CHECKLIST.md`.
+
+Outcomes over 3,102 machine-flagged claims: 270 supported, 0 contradicted, 914 insufficient evidence, 1,237 location ambiguous, 49 date ambiguous, 17 source unavailable, 615 out of scope. See `deliverables/week9_10/EXPERIMENTAL_RESULTS.md` and `LIMITATIONS.md` before quoting these.
+
 ## Dataset
 
 `data/wildfire_claims.csv` contains ~30 **synthetic / demo** wildfire-related

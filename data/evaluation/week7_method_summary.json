@@ -1,0 +1,46 @@
+{
+  "n_eligible": 1109,
+  "pipeline": {
+    "Supported": 437,
+    "Inconclusive": 427,
+    "Insufficient evidence": 245
+  },
+  "text_only": {
+    "Supported": 1033,
+    "Not verifiable using integrated sources": 76
+  },
+  "proximity": {
+    "Supported": 437,
+    "Inconclusive": 427,
+    "Insufficient evidence": 245
+  },
+  "quality": {
+    "Inconclusive": 584,
+    "Supported": 280,
+    "Insufficient evidence": 245
+  },
+  "multi_source": {
+    "Inconclusive": 645,
+    "Insufficient evidence": 245,
+    "Supported": 214,
+    "Supported (additional evidence)": 5
+  },
+  "agreement": {
+    "text_only": {
+      "agreement_with_pipeline": 0.372,
+      "n_changed": 696
+    },
+    "proximity": {
+      "agreement_with_pipeline": 1.0,
+      "n_changed": 0
+    },
+    "quality": {
+      "agreement_with_pipeline": 0.858,
+      "n_changed": 157
+    },
+    "multi_source": {
+      "agreement_with_pipeline": 0.794,
+      "n_changed": 228
+    }
+  }
+}

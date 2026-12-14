@@ -1,0 +1,101 @@
+claim_id,difficulty,expected_location,extracted,nominatim_top1_result,nominatim_top1_display,nominatim_top1_dist_km,resolver_result,resolver_display,resolver_dist_km,reranker_result,reranker_display,reranker_dist_km
+1,hard,Ft. Macmurray,,missing,,,missing,,,missing,,
+2,easy,Fort McMurray,Fort,incorrect,"Bihar School of Yoga, Lal Darwaza Main Road, Munger, Bihar, 811201, India",10731.1,incorrect,"Bihar School of Yoga, Lal Darwaza Main Road, Munger, Bihar, 811201, India",10731.1,incorrect,"Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400038, India",11592.5
+3,easy,Fort McMurray,Fort McMurray,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0
+4,easy,Fort McMurray,Fort McMurray,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0
+5,hard,Fort St. John,Fort St.,incorrect,"Fort Street, Britannia Village, Custom House, Silvertown, London Borough of Newham, Greater London, England, E16 2BD, United Kingdom",6866.4,incorrect,"Fort Street, Britannia Village, Custom House, Silvertown, London Borough of Newham, Greater London, England, E16 2BD, United Kingdom",6866.4,incorrect,"Fort Street, Britannia Village, Custom House, Silvertown, London Borough of Newham, Greater London, England, E16 2BD, United Kingdom",6866.4
+6,easy,Fort McMurray,Fort McMurray,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0
+7,easy,Canada,Canada,exact,Canada,0.0,exact,Canada,0.0,exact,Canada,0.0
+8,hard,B.C.,B.C.,incorrect,"British Columbia, Canada",0.0,incorrect,"British Columbia, Canada",0.0,incorrect,"British Columbia, Canada",0.0
+9,hard,British Columbia; Alberta,B.C.,partial,"British Columbia, Canada",0.0,partial,"British Columbia, Canada",0.0,partial,"British Columbia, Canada",0.0
+10,easy,Fort McMurray,Fort McMurray,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0
+11,hard,Fort McMurray; Edmonton,Fort McMurray,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0
+12,hard,#yeg,,missing,,,missing,,,missing,,
+13,hard,"Gold Bar, Wash.",Gold Bar,incorrect,"Gold Bar, Snohomish County, Washington, 98251, United States",0.0,incorrect,"Gold Bar, Snohomish County, Washington, 98251, United States",0.0,incorrect,"Gold Bar, Snohomish County, Washington, 98251, United States",0.0
+14,easy,Alberta,Alberta,partial,"Alberta, Canada",0.0,partial,"Alberta, Canada",0.0,partial,"Alberta, Canada",0.0
+15,easy,Fort McMurray,Fort McMurray,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0
+16,easy,Fort McMurray,Fort McMurray,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0
+17,easy,Alberta,,missing,,,missing,,,missing,,
+18,hard,#FortMacFire,,missing,,,missing,,,missing,,
+19,easy,Fort McMurray,Fort,incorrect,"Bihar School of Yoga, Lal Darwaza Main Road, Munger, Bihar, 811201, India",10731.1,incorrect,"Bihar School of Yoga, Lal Darwaza Main Road, Munger, Bihar, 811201, India",10731.1,incorrect,"Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400038, India",11592.5
+20,easy,Alberta,Alberta,partial,"Alberta, Canada",0.0,partial,"Alberta, Canada",0.0,partial,"Alberta, Canada",0.0
+21,hard,#FortMcMurray,,missing,,,missing,,,missing,,
+22,hard,,,missing,,,missing,,,missing,,
+23,easy,Fort McMurray,Fort McMurray,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0
+24,hard,,,missing,,,missing,,,missing,,
+25,easy,Fort McMurray,Fort McMurray,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0,partial,"Fort McMurray, Wood Buffalo, Alberta, Canada",0.0
+26,hard,,,missing,,,missing,,,missing,,
+27,hard,#Athens,,missing,,,missing,,,missing,,
+28,hard,Greece,,missing,,,missing,,,missing,,
+29,hard,Greece,,missing,,,missing,,,missing,,
+30,easy,Athens,Athens,partial,"Athens, Clarke County, Georgia, United States",9039.5,partial,"Athens, Clarke County, Georgia, United States",9039.5,partial,"Athens, Clarke County, Georgia, United States",9039.5
+31,easy,Greece,Greece,incorrect,Ελλάς,0.0,incorrect,Ελλάς,0.0,incorrect,Ελλάς,0.0
+32,hard,Mati; Athens,Ireland,incorrect,Éire / Ireland,2951.4,incorrect,Éire / Ireland,2951.4,incorrect,Éire / Ireland,2951.4
+33,hard,Chania; Crete,,missing,,,missing,,,missing,,
+34,easy,Attica,,missing,,,missing,,,missing,,
+35,easy,Greece,Greece,incorrect,Ελλάς,0.0,incorrect,Ελλάς,0.0,incorrect,Ελλάς,0.0
+36,easy,Greece,Greece,incorrect,Ελλάς,0.0,incorrect,Ελλάς,0.0,incorrect,Ελλάς,0.0
+37,easy,Greece,Greece,incorrect,Ελλάς,0.0,incorrect,Ελλάς,0.0,incorrect,Ελλάς,0.0
+38,easy,Greece,Greece,incorrect,Ελλάς,0.0,incorrect,Ελλάς,0.0,incorrect,Ελλάς,0.0
+39,easy,Athens,Athens,partial,"Athens, Clarke County, Georgia, United States",9039.5,partial,"Athens, Clarke County, Georgia, United States",9039.5,partial,"Athens, Clarke County, Georgia, United States",9039.5
+40,easy,Athens,Athens,partial,"Athens, Clarke County, Georgia, United States",9039.5,partial,"Athens, Clarke County, Georgia, United States",9039.5,partial,"Athens, Clarke County, Georgia, United States",9039.5
+41,hard,Greece; Portugal,Portugal,exact,Portugal,2579.8,exact,Portugal,2579.8,exact,Portugal,2579.8
+42,hard,Mati; Greece,Greece,incorrect,Ελλάς,204.2,incorrect,Ελλάς,204.2,incorrect,Ελλάς,204.2
+43,hard,Greece; Sweden,Greece,incorrect,Ελλάς,0.0,incorrect,Ελλάς,0.0,incorrect,Ελλάς,0.0
+44,hard,Greece,Greece,incorrect,Ελλάς,0.0,incorrect,Ελλάς,0.0,incorrect,Ελλάς,0.0
+45,hard,Mati; Greece,,missing,,,missing,,,missing,,
+46,easy,Greece,Greece,incorrect,Ελλάς,0.0,incorrect,Ελλάς,0.0,incorrect,Ελλάς,0.0
+47,easy,Athens,Athens,partial,"Athens, Clarke County, Georgia, United States",9039.5,partial,"Athens, Clarke County, Georgia, United States",9039.5,partial,"Athens, Clarke County, Georgia, United States",9039.5
+48,easy,Greece,Greece,incorrect,Ελλάς,0.0,incorrect,Ελλάς,0.0,incorrect,Ελλάς,0.0
+49,hard,Greece,,missing,,,missing,,,missing,,
+50,hard,Greece,,missing,,,missing,,,missing,,
+51,hard,,,missing,,,missing,,,missing,,
+52,hard,,,missing,,,missing,,,missing,,
+53,hard,Sri Lanka,Norway,incorrect,Norge,8308.4,incorrect,Norge,8308.4,incorrect,Norge,8308.4
+54,hard,Sri Lanka; Israel,Israel,incorrect,ישראל,5412.4,incorrect,ישראל,5412.4,incorrect,ישראל,5412.4
+55,easy,Sri Lanka,,missing,,,missing,,,missing,,
+56,hard,Sri Lanka,South-west,incorrect,"Barat Daya, George Town, Pulau Pinang, Malaysia",2171.2,incorrect,"Koonfur Galbeed جنوب غرب, Soomaaliya الصومال",4106.6,incorrect,"Barat Daya, George Town, Pulau Pinang, Malaysia",2171.2
+57,hard,Galle; Neluwa,Galle,partial,"Galle, Galle District, Southern Province, Sri Lanka",0.0,partial,"St. Gallen, Schweiz/Suisse/Svizzera/Svizra",8075.7,partial,"Galle, Galle District, Southern Province, Sri Lanka",0.0
+58,easy,Sri Lanka,,missing,,,missing,,,missing,,
+59,hard,Sri Lanka,,missing,,,missing,,,missing,,
+60,hard,Sri Lanka,,missing,,,missing,,,missing,,
+61,hard,Sri Lanka,,missing,,,missing,,,missing,,
+62,easy,Sri Lanka,Sri Lanka,exact,Sri Lanka,0.0,exact,Sri Lanka,0.0,exact,Sri Lanka,0.0
+63,hard,Sri Lanka,,missing,,,missing,,,missing,,
+64,hard,Sri Lanka; Canada,Canada,exact,Canada,12346.9,exact,Canada,12346.9,exact,Canada,12346.9
+65,hard,Sri Lanka,,missing,,,missing,,,missing,,
+66,easy,Matara,Matara,partial,"Matara, Matara District, Southern Province, 81000, Sri Lanka",0.0,partial,"Matara, Matara District, Southern Province, 81000, Sri Lanka",0.0,partial,"Matara, Matara District, Southern Province, 81000, Sri Lanka",0.0
+67,easy,Kalutara,,missing,,,missing,,,missing,,
+68,easy,Sri Lanka,,missing,,,missing,,,missing,,
+69,easy,Sri Lanka,Sri Lanka,exact,Sri Lanka,0.0,exact,Sri Lanka,0.0,exact,Sri Lanka,0.0
+70,easy,Taiwan,Taiwan,incorrect,臺灣,0.0,incorrect,臺灣,0.0,incorrect,臺灣,0.0
+71,easy,Sri Lanka,,missing,,,missing,,,missing,,
+72,hard,Sri Lanka,,missing,,,missing,,,missing,,
+73,easy,Maharagama,,missing,,,missing,,,missing,,
+74,easy,Sri Lanka,,missing,,,missing,,,missing,,
+75,hard,Sri Lanka,,missing,,,missing,,,missing,,
+76,hard,Ellicott City; Maryland,Ellicott City,partial,"Ellicott City, Howard County, Maryland, United States",0.0,partial,"Ellicott City, Howard County, Maryland, United States",0.0,partial,"Ellicott City, Howard County, Maryland, United States",0.0
+77,easy,Maryland,Maryland,partial,"Maryland, United States",0.0,partial,"Maryland, United States",0.0,partial,"Maryland, United States",0.0
+78,medium,"Ellicott, Maryland",Ellicott,incorrect,"Town of Ellicott, Chautauqua County, New York, United States",376.8,incorrect,"Town of Ellicott, Chautauqua County, New York, United States",376.8,incorrect,"Town of Ellicott, Chautauqua County, New York, United States",376.8
+79,hard,Ellicott City,,missing,,,missing,,,missing,,
+80,easy,Maryland,Maryland,partial,"Maryland, United States",0.0,partial,"Maryland, United States",0.0,partial,"Maryland, United States",0.0
+81,medium,"Ellicott City, Maryland",Ellicott City,incorrect,"Ellicott City, Howard County, Maryland, United States",0.0,incorrect,"Ellicott City, Howard County, Maryland, United States",0.0,incorrect,"Ellicott City, Howard County, Maryland, United States",0.0
+82,hard,Howard County; Baltimore County,Maryland,incorrect,"Maryland, United States",31.8,incorrect,"Maryland, United States",31.8,incorrect,"Maryland, United States",31.8
+83,easy,Maryland,Maryland,partial,"Maryland, United States",0.0,partial,"Maryland, United States",0.0,partial,"Maryland, United States",0.0
+84,easy,Maryland,Maryland,partial,"Maryland, United States",0.0,partial,"Maryland, United States",0.0,partial,"Maryland, United States",0.0
+85,medium,"Ellicott City, Maryland",Maryland,incorrect,"Maryland, United States",28.3,incorrect,"Maryland, United States",28.3,incorrect,"Maryland, United States",28.3
+86,medium,"Cheverly, Maryland",Cheverly,incorrect,"Cheverly, Prince George's County, Maryland, United States",0.0,incorrect,"Cheverly, Prince George's County, Maryland, United States",0.0,incorrect,"Cheverly, Prince George's County, Maryland, United States",0.0
+87,easy,Elliott City,Maryland,incorrect,"Maryland, United States",28.3,incorrect,"Maryland, United States",28.3,incorrect,"Maryland, United States",28.3
+88,medium,"Elicott City, Maryland",Elicott City,missing,,,missing,,,missing,,
+89,medium,"Ellicott City, Maryland",Ellicott City,incorrect,"Ellicott City, Howard County, Maryland, United States",0.0,incorrect,"Ellicott City, Howard County, Maryland, United States",0.0,incorrect,"Ellicott City, Howard County, Maryland, United States",0.0
+90,easy,Maryland,Maryland,partial,"Maryland, United States",0.0,partial,"Maryland, United States",0.0,partial,"Maryland, United States",0.0
+91,easy,Maryland,Maryland,partial,"Maryland, United States",0.0,partial,"Maryland, United States",0.0,partial,"Maryland, United States",0.0
+92,hard,Ellicott City; Maryland,Maryland,partial,"Maryland, United States",28.3,partial,"Maryland, United States",28.3,partial,"Maryland, United States",28.3
+93,medium,"Ellicott City, Maryland",Ellicott City,incorrect,"Ellicott City, Howard County, Maryland, United States",0.0,incorrect,"Ellicott City, Howard County, Maryland, United States",0.0,incorrect,"Ellicott City, Howard County, Maryland, United States",0.0
+94,hard,Maryland; Virginia; Delaware,,missing,,,missing,,,missing,,
+95,easy,Maryland,Maryland,partial,"Maryland, United States",0.0,partial,"Maryland, United States",0.0,partial,"Maryland, United States",0.0
+96,medium,"Ellicott City, Maryland",Ellicott City¸ Maryland,incorrect,"Ellicott City, Howard County, Maryland, United States",0.0,incorrect,"Ellicott City, Howard County, Maryland, United States",0.0,incorrect,"Ellicott City, Howard County, Maryland, United States",0.0
+97,hard,Ellicott City; Maryland,Ellicott City,partial,"Ellicott City, Howard County, Maryland, United States",0.0,partial,"Ellicott City, Howard County, Maryland, United States",0.0,partial,"Ellicott City, Howard County, Maryland, United States",0.0
+98,hard,Ellicott City; Maryland,Ellicott,incorrect,"Town of Ellicott, Chautauqua County, New York, United States",376.8,incorrect,"Town of Ellicott, Chautauqua County, New York, United States",376.8,incorrect,"Town of Ellicott, Chautauqua County, New York, United States",376.8
+99,hard,,,missing,,,missing,,,missing,,
+100,hard,,,missing,,,missing,,,missing,,

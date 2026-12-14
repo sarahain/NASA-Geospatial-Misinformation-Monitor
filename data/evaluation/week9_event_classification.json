@@ -1,0 +1,453 @@
+{
+  "generated_at": "2026-12-14T13:43:23+00:00",
+  "status": "ok",
+  "labels": "HumAID event of collection (dataset-provided); class = hazard type of that event",
+  "tweets": 43401,
+  "events": {
+    "canada_wildfires_2016": 2242,
+    "cyclone_idai_2019": 3933,
+    "ecuador_earthquake_2016": 1563,
+    "greece_wildfires_2018": 1515,
+    "hurricane_harvey_2017": 9112,
+    "hurricane_irma_2017": 9399,
+    "hurricane_maria_2017": 7277,
+    "hurricane_matthew_2016": 1654,
+    "italy_earthquake_aug_2016": 1201,
+    "kaikoura_earthquake_2016": 2195,
+    "maryland_floods_2018": 742,
+    "puebla_mexico_earthquake_2017": 2008,
+    "srilanka_floods_2017": 560
+  },
+  "class_counts": {
+    "wildfire": 3757,
+    "tropical_cyclone": 31375,
+    "earthquake": 6967,
+    "flood": 1302
+  },
+  "split": {
+    "method": "leave-one-event-out; every tweet is tested exactly once by a model that never saw its event; 10% of each training fold is held out for validation",
+    "exact_duplicate_texts_removed_before_splitting": true,
+    "hyperparameters_tuned": false,
+    "shared_events_between_train_and_test": 0,
+    "shared_texts_between_train_and_test": 0
+  },
+  "systems": {
+    "rule_based_env_terms": {
+      "trained": false,
+      "n": 43401,
+      "accuracy": 0.425,
+      "macro_f1": 0.4,
+      "weighted_f1": 0.54,
+      "per_class": {
+        "wildfire": {
+          "precision": 0.727,
+          "recall": 0.579,
+          "f1": 0.644,
+          "support": 3757
+        },
+        "flood": {
+          "precision": 0.191,
+          "recall": 0.699,
+          "f1": 0.3,
+          "support": 1302
+        },
+        "tropical_cyclone": {
+          "precision": 0.995,
+          "recall": 0.49,
+          "f1": 0.657,
+          "support": 31375
+        },
+        "earthquake": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 6967
+        }
+      },
+      "confusion_matrix": {
+        "wildfire": {
+          "wildfire": 2174,
+          "flood": 14,
+          "tropical_cyclone": 11,
+          "earthquake": 0,
+          "none": 1558
+        },
+        "flood": {
+          "wildfire": 6,
+          "flood": 910,
+          "tropical_cyclone": 23,
+          "earthquake": 0,
+          "none": 363
+        },
+        "tropical_cyclone": {
+          "wildfire": 723,
+          "flood": 3795,
+          "tropical_cyclone": 15378,
+          "earthquake": 0,
+          "none": 11479
+        },
+        "earthquake": {
+          "wildfire": 89,
+          "flood": 50,
+          "tropical_cyclone": 50,
+          "earthquake": 0,
+          "none": 6778
+        },
+        "none": {
+          "wildfire": 0,
+          "flood": 0,
+          "tropical_cyclone": 0,
+          "earthquake": 0,
+          "none": 0
+        }
+      },
+      "abstained_none": 20178,
+      "note": "earthquake is outside the rule taxonomy, so its recall is 0 by design"
+    },
+    "tfidf_logreg_event_holdout_test": {
+      "trained": true,
+      "n": 43401,
+      "accuracy": 0.753,
+      "macro_f1": 0.455,
+      "weighted_f1": 0.731,
+      "per_class": {
+        "wildfire": {
+          "precision": 0.779,
+          "recall": 0.349,
+          "f1": 0.482,
+          "support": 3757
+        },
+        "flood": {
+          "precision": 0.013,
+          "recall": 0.009,
+          "f1": 0.011,
+          "support": 1302
+        },
+        "tropical_cyclone": {
+          "precision": 0.788,
+          "recall": 0.913,
+          "f1": 0.846,
+          "support": 31375
+        },
+        "earthquake": {
+          "precision": 0.616,
+          "recall": 0.393,
+          "f1": 0.48,
+          "support": 6967
+        }
+      },
+      "confusion_matrix": {
+        "wildfire": {
+          "wildfire": 1310,
+          "flood": 17,
+          "tropical_cyclone": 2286,
+          "earthquake": 144
+        },
+        "flood": {
+          "wildfire": 5,
+          "flood": 12,
+          "tropical_cyclone": 1267,
+          "earthquake": 18
+        },
+        "tropical_cyclone": {
+          "wildfire": 301,
+          "flood": 889,
+          "tropical_cyclone": 28637,
+          "earthquake": 1548
+        },
+        "earthquake": {
+          "wildfire": 66,
+          "flood": 22,
+          "tropical_cyclone": 4138,
+          "earthquake": 2741
+        }
+      },
+      "accuracy_ci95": [
+        0.749,
+        0.757
+      ]
+    },
+    "tfidf_logreg_validation_seen_events": {
+      "trained": true,
+      "n": 52074,
+      "accuracy": 0.976,
+      "macro_f1": 0.962,
+      "weighted_f1": 0.976,
+      "per_class": {
+        "wildfire": {
+          "precision": 0.988,
+          "recall": 0.957,
+          "f1": 0.972,
+          "support": 4643
+        },
+        "flood": {
+          "precision": 0.951,
+          "recall": 0.936,
+          "f1": 0.944,
+          "support": 1652
+        },
+        "tropical_cyclone": {
+          "precision": 0.985,
+          "recall": 0.982,
+          "f1": 0.984,
+          "support": 37454
+        },
+        "earthquake": {
+          "precision": 0.934,
+          "recall": 0.967,
+          "f1": 0.95,
+          "support": 8325
+        }
+      },
+      "confusion_matrix": {
+        "wildfire": {
+          "wildfire": 4442,
+          "flood": 0,
+          "tropical_cyclone": 188,
+          "earthquake": 13
+        },
+        "flood": {
+          "wildfire": 1,
+          "flood": 1547,
+          "tropical_cyclone": 94,
+          "earthquake": 10
+        },
+        "tropical_cyclone": {
+          "wildfire": 49,
+          "flood": 76,
+          "tropical_cyclone": 36782,
+          "earthquake": 547
+        },
+        "earthquake": {
+          "wildfire": 6,
+          "flood": 4,
+          "tropical_cyclone": 264,
+          "earthquake": 8051
+        }
+      },
+      "note": "validation tweets come from events also in training"
+    },
+    "tfidf_logreg_random_split_for_comparison": {
+      "trained": true,
+      "n": 8681,
+      "accuracy": 0.97,
+      "macro_f1": 0.954,
+      "weighted_f1": 0.97,
+      "per_class": {
+        "wildfire": {
+          "precision": 0.985,
+          "recall": 0.951,
+          "f1": 0.968,
+          "support": 774
+        },
+        "flood": {
+          "precision": 0.949,
+          "recall": 0.913,
+          "f1": 0.93,
+          "support": 286
+        },
+        "tropical_cyclone": {
+          "precision": 0.983,
+          "recall": 0.976,
+          "f1": 0.979,
+          "support": 6237
+        },
+        "earthquake": {
+          "precision": 0.915,
+          "recall": 0.967,
+          "f1": 0.94,
+          "support": 1384
+        }
+      },
+      "confusion_matrix": {
+        "wildfire": {
+          "wildfire": 736,
+          "flood": 0,
+          "tropical_cyclone": 37,
+          "earthquake": 1
+        },
+        "flood": {
+          "wildfire": 0,
+          "flood": 261,
+          "tropical_cyclone": 25,
+          "earthquake": 0
+        },
+        "tropical_cyclone": {
+          "wildfire": 11,
+          "flood": 13,
+          "tropical_cyclone": 6089,
+          "earthquake": 124
+        },
+        "earthquake": {
+          "wildfire": 0,
+          "flood": 1,
+          "tropical_cyclone": 45,
+          "earthquake": 1338
+        }
+      },
+      "note": "tweets from the same event on both sides; optimistic, shown only to expose leakage",
+      "shared_events_between_train_and_test": 13
+    }
+  },
+  "per_event": {
+    "canada_wildfires_2016": {
+      "class": "wildfire",
+      "n": 2242,
+      "train_n": 37044,
+      "validation_n": 4115,
+      "trained_on_events_of_same_class": [
+        "greece_wildfires_2018"
+      ],
+      "recall_on_held_out_event": 0.251
+    },
+    "cyclone_idai_2019": {
+      "class": "tropical_cyclone",
+      "n": 3933,
+      "train_n": 35522,
+      "validation_n": 3946,
+      "trained_on_events_of_same_class": [
+        "hurricane_harvey_2017",
+        "hurricane_irma_2017",
+        "hurricane_maria_2017",
+        "hurricane_matthew_2016"
+      ],
+      "recall_on_held_out_event": 0.817
+    },
+    "ecuador_earthquake_2016": {
+      "class": "earthquake",
+      "n": 1563,
+      "train_n": 37655,
+      "validation_n": 4183,
+      "trained_on_events_of_same_class": [
+        "italy_earthquake_aug_2016",
+        "kaikoura_earthquake_2016",
+        "puebla_mexico_earthquake_2017"
+      ],
+      "recall_on_held_out_event": 0.601
+    },
+    "greece_wildfires_2018": {
+      "class": "wildfire",
+      "n": 1515,
+      "train_n": 37698,
+      "validation_n": 4188,
+      "trained_on_events_of_same_class": [
+        "canada_wildfires_2016"
+      ],
+      "recall_on_held_out_event": 0.493
+    },
+    "hurricane_harvey_2017": {
+      "class": "tropical_cyclone",
+      "n": 9112,
+      "train_n": 30861,
+      "validation_n": 3428,
+      "trained_on_events_of_same_class": [
+        "cyclone_idai_2019",
+        "hurricane_irma_2017",
+        "hurricane_maria_2017",
+        "hurricane_matthew_2016"
+      ],
+      "recall_on_held_out_event": 0.974
+    },
+    "hurricane_irma_2017": {
+      "class": "tropical_cyclone",
+      "n": 9399,
+      "train_n": 30602,
+      "validation_n": 3400,
+      "trained_on_events_of_same_class": [
+        "cyclone_idai_2019",
+        "hurricane_harvey_2017",
+        "hurricane_maria_2017",
+        "hurricane_matthew_2016"
+      ],
+      "recall_on_held_out_event": 0.87
+    },
+    "hurricane_maria_2017": {
+      "class": "tropical_cyclone",
+      "n": 7277,
+      "train_n": 32512,
+      "validation_n": 3612,
+      "trained_on_events_of_same_class": [
+        "cyclone_idai_2019",
+        "hurricane_harvey_2017",
+        "hurricane_irma_2017",
+        "hurricane_matthew_2016"
+      ],
+      "recall_on_held_out_event": 0.928
+    },
+    "hurricane_matthew_2016": {
+      "class": "tropical_cyclone",
+      "n": 1654,
+      "train_n": 37573,
+      "validation_n": 4174,
+      "trained_on_events_of_same_class": [
+        "cyclone_idai_2019",
+        "hurricane_harvey_2017",
+        "hurricane_irma_2017",
+        "hurricane_maria_2017"
+      ],
+      "recall_on_held_out_event": 0.976
+    },
+    "italy_earthquake_aug_2016": {
+      "class": "earthquake",
+      "n": 1201,
+      "train_n": 37980,
+      "validation_n": 4220,
+      "trained_on_events_of_same_class": [
+        "ecuador_earthquake_2016",
+        "kaikoura_earthquake_2016",
+        "puebla_mexico_earthquake_2017"
+      ],
+      "recall_on_held_out_event": 0.368
+    },
+    "kaikoura_earthquake_2016": {
+      "class": "earthquake",
+      "n": 2195,
+      "train_n": 37086,
+      "validation_n": 4120,
+      "trained_on_events_of_same_class": [
+        "ecuador_earthquake_2016",
+        "italy_earthquake_aug_2016",
+        "puebla_mexico_earthquake_2017"
+      ],
+      "recall_on_held_out_event": 0.336
+    },
+    "maryland_floods_2018": {
+      "class": "flood",
+      "n": 742,
+      "train_n": 38394,
+      "validation_n": 4265,
+      "trained_on_events_of_same_class": [
+        "srilanka_floods_2017"
+      ],
+      "recall_on_held_out_event": 0.004
+    },
+    "puebla_mexico_earthquake_2017": {
+      "class": "earthquake",
+      "n": 2008,
+      "train_n": 37254,
+      "validation_n": 4139,
+      "trained_on_events_of_same_class": [
+        "ecuador_earthquake_2016",
+        "italy_earthquake_aug_2016",
+        "kaikoura_earthquake_2016"
+      ],
+      "recall_on_held_out_event": 0.309
+    },
+    "srilanka_floods_2017": {
+      "class": "flood",
+      "n": 560,
+      "train_n": 38557,
+      "validation_n": 4284,
+      "trained_on_events_of_same_class": [
+        "maryland_floods_2018"
+      ],
+      "recall_on_held_out_event": 0.016
+    }
+  },
+  "seconds": 193.2,
+  "limitations": [
+    "The label is the disaster a tweet was collected for. A tweet that never names the hazard still carries the event's label, which penalises the rule classifier.",
+    "Only two wildfire and two flood events exist, so each is tested by a model trained on a single event of its class.",
+    "These are labels of event type, not of whether a claim is true."
+  ]
+}

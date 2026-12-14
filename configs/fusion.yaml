@@ -1,0 +1,40 @@
+# Evidence fusion configuration (src/evidence_fusion.py).
+# All scores are heuristic and uncalibrated: they rank evidence strength, they
+# are not probabilities that a claim is true. Changing a value changes the
+# config hash stored with every verdict.
+version: fusion-1.0
+
+# Categories that at least one evidence source can address.
+checkable_categories: [wildfire, flood, hydrology, drought, severe_weather]
+
+# Matching window and source reliability per independence group.
+# radius_km / hours: an observation at the edge of the window scores 0 on that
+# component. reliability: how directly the source observes the hazard.
+groups:
+  satellite_active_fire: {radius_km: 25.0, hours: 48.0, reliability: 0.90}
+  stream_gauge:          {radius_km: 25.0, hours: 72.0, reliability: 0.95}
+  street_flood_sensor:   {radius_km: 0.8,  hours: 48.0, reliability: 0.95}
+  storm_report:          {radius_km: 40.0, hours: 48.0, reliability: 0.85}
+  weather_reanalysis:    {radius_km: 55.0, hours: 48.0, reliability: 0.60}
+  air_quality_monitor:   {radius_km: 50.0, hours: 24.0, reliability: 0.85}
+  aerial_imagery:        {radius_km: 2.0,  hours: 24.0, reliability: 0.90}
+
+# record score = reliability * quality * (base + proximity_w * proximity + temporal_w * temporal)
+record_score: {base: 0.5, proximity_w: 0.25, temporal_w: 0.25, unknown_component: 0.5}
+
+# Products in the same group are correlated (e.g. VIIRS and MODIS both sense
+# heat; ERA5 and MERRA-2 assimilate the same observations). The best family
+# counts fully, further families in the group add only this fraction.
+within_group_credit: 0.5
+# Context evidence (conditions consistent with the hazard) is down-weighted
+# and can never produce SUPPORTED on its own.
+context_weight: 0.4
+
+thresholds: {supported: 0.50, partial: 0.25, contradicted: 0.50}
+
+# Geographic uncertainty of the resolved place (km) by granularity. A place
+# vaguer than region_cap_km cannot be SUPPORTED: a match at the centroid of a
+# state says little about "a fire in California".
+granularity_km: {provided: 1.0, local: 5.0, county: 30.0, region: 200.0, unknown: 50.0}
+granularity_factor: {provided: 1.0, local: 1.0, county: 0.85, region: 0.6, unknown: 0.8}
+region_cap_km: 100.0

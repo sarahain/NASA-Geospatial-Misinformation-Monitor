@@ -1,0 +1,6 @@
+device,batch_size,status,records,model,dimensions,model_load_seconds,seconds,records_per_second,speedup_vs_cpu,accelerator_memory_mb,peak_rss_mb,data
+cpu,32,ok,1000,sentence-transformers/all-MiniLM-L6-v2,384,6.731,18.042,55.4,1.0,None,582.9,real posts (text not stored)
+cpu,128,ok,1000,sentence-transformers/all-MiniLM-L6-v2,384,0.582,17.901,55.9,1.01,None,677.9,real posts (text not stored)
+mps,32,ok,1000,sentence-transformers/all-MiniLM-L6-v2,384,1.441,29.782,33.6,0.61,1108.0,677.9,real posts (text not stored)
+mps,128,ok,1000,sentence-transformers/all-MiniLM-L6-v2,384,16.321,27.588,36.2,0.65,1108.0,677.9,real posts (text not stored)
+cuda,,not available on this machine,,,,,,,,,,

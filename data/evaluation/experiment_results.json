@@ -1,0 +1,194 @@
+{
+  "config_hash": "ad7d98e0ee04",
+  "human_labels": {
+    "claims_in_queue": 200,
+    "labelled_by_reviewer1": 0,
+    "labelled_by_reviewer2": 0,
+    "labelled_by_both": 0,
+    "adjudicated": 0,
+    "gold_labels": 0,
+    "status": "blocked: no claim has labels from two reviewers"
+  },
+  "experiments": {
+    "A_text_only": {
+      "description": "Text only",
+      "claims": 3102,
+      "verdicts": {
+        "SUPPORTED": 2843,
+        "CONTRADICTED": 0,
+        "PARTIALLY_SUPPORTED": 0,
+        "INSUFFICIENT_EVIDENCE": 0,
+        "UNVERIFIABLE": 259
+      },
+      "abstention_rate": 0.083,
+      "supported_rate": 0.917,
+      "agreement_with_full_fusion": 0.102,
+      "human_evaluation": {
+        "status": "blocked: no human gold labels",
+        "n": 0
+      }
+    },
+    "B_text_geo": {
+      "description": "Text + place resolved",
+      "claims": 3102,
+      "verdicts": {
+        "SUPPORTED": 2587,
+        "CONTRADICTED": 0,
+        "PARTIALLY_SUPPORTED": 0,
+        "INSUFFICIENT_EVIDENCE": 286,
+        "UNVERIFIABLE": 229
+      },
+      "abstention_rate": 0.166,
+      "supported_rate": 0.834,
+      "agreement_with_full_fusion": 0.148,
+      "human_evaluation": {
+        "status": "blocked: no human gold labels",
+        "n": 0
+      }
+    },
+    "C_text_geo_time": {
+      "description": "Text + place + date resolved",
+      "claims": 3102,
+      "verdicts": {
+        "SUPPORTED": 2587,
+        "CONTRADICTED": 0,
+        "PARTIALLY_SUPPORTED": 0,
+        "INSUFFICIENT_EVIDENCE": 286,
+        "UNVERIFIABLE": 229
+      },
+      "abstention_rate": 0.166,
+      "supported_rate": 0.834,
+      "agreement_with_full_fusion": 0.148,
+      "human_evaluation": {
+        "status": "blocked: no human gold labels",
+        "n": 0
+      }
+    },
+    "D_satellite": {
+      "description": "Satellite evidence only",
+      "claims": 3102,
+      "verdicts": {
+        "SUPPORTED": 122,
+        "CONTRADICTED": 0,
+        "PARTIALLY_SUPPORTED": 287,
+        "INSUFFICIENT_EVIDENCE": 2061,
+        "UNVERIFIABLE": 632
+      },
+      "abstention_rate": 0.868,
+      "supported_rate": 0.039,
+      "agreement_with_full_fusion": 0.79,
+      "human_evaluation": {
+        "status": "blocked: no human gold labels",
+        "n": 0
+      }
+    },
+    "E_ground": {
+      "description": "Ground observations only",
+      "claims": 3102,
+      "verdicts": {
+        "SUPPORTED": 149,
+        "CONTRADICTED": 0,
+        "PARTIALLY_SUPPORTED": 167,
+        "INSUFFICIENT_EVIDENCE": 2154,
+        "UNVERIFIABLE": 632
+      },
+      "abstention_rate": 0.898,
+      "supported_rate": 0.048,
+      "agreement_with_full_fusion": 0.76,
+      "human_evaluation": {
+        "status": "blocked: no human gold labels",
+        "n": 0
+      }
+    },
+    "F_all_naive": {
+      "description": "All evidence, naive counting",
+      "claims": 3102,
+      "verdicts": {
+        "SUPPORTED": 684,
+        "CONTRADICTED": 0,
+        "PARTIALLY_SUPPORTED": 387,
+        "INSUFFICIENT_EVIDENCE": 1399,
+        "UNVERIFIABLE": 632
+      },
+      "abstention_rate": 0.655,
+      "supported_rate": 0.221,
+      "agreement_with_full_fusion": 0.863,
+      "human_evaluation": {
+        "status": "blocked: no human gold labels",
+        "n": 0
+      }
+    },
+    "G_full_fusion": {
+      "description": "Full evidence fusion",
+      "claims": 3102,
+      "verdicts": {
+        "SUPPORTED": 270,
+        "CONTRADICTED": 0,
+        "PARTIALLY_SUPPORTED": 790,
+        "INSUFFICIENT_EVIDENCE": 1410,
+        "UNVERIFIABLE": 632
+      },
+      "abstention_rate": 0.658,
+      "supported_rate": 0.087,
+      "agreement_with_full_fusion": 1.0,
+      "human_evaluation": {
+        "status": "blocked: no human gold labels",
+        "n": 0
+      }
+    }
+  },
+  "supported_threshold_sensitivity": {
+    "0.4": {
+      "PARTIALLY_SUPPORTED": 720,
+      "SUPPORTED": 340,
+      "INSUFFICIENT_EVIDENCE": 1410,
+      "UNVERIFIABLE": 632
+    },
+    "0.5": {
+      "PARTIALLY_SUPPORTED": 790,
+      "SUPPORTED": 270,
+      "INSUFFICIENT_EVIDENCE": 1410,
+      "UNVERIFIABLE": 632
+    },
+    "0.6": {
+      "PARTIALLY_SUPPORTED": 854,
+      "INSUFFICIENT_EVIDENCE": 1410,
+      "SUPPORTED": 206,
+      "UNVERIFIABLE": 632
+    }
+  },
+  "review_queue_subset": {
+    "A_text_only": {
+      "SUPPORTED": 176,
+      "UNVERIFIABLE": 24
+    },
+    "B_text_geo": {
+      "SUPPORTED": 176,
+      "UNVERIFIABLE": 24
+    },
+    "C_text_geo_time": {
+      "SUPPORTED": 176,
+      "UNVERIFIABLE": 24
+    },
+    "D_satellite": {
+      "PARTIALLY_SUPPORTED": 31,
+      "SUPPORTED": 11,
+      "INSUFFICIENT_EVIDENCE": 158
+    },
+    "E_ground": {
+      "INSUFFICIENT_EVIDENCE": 150,
+      "SUPPORTED": 26,
+      "PARTIALLY_SUPPORTED": 24
+    },
+    "F_all_naive": {
+      "SUPPORTED": 84,
+      "INSUFFICIENT_EVIDENCE": 109,
+      "PARTIALLY_SUPPORTED": 7
+    },
+    "G_full_fusion": {
+      "PARTIALLY_SUPPORTED": 55,
+      "SUPPORTED": 36,
+      "INSUFFICIENT_EVIDENCE": 109
+    }
+  }
+}

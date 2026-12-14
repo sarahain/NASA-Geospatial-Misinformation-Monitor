@@ -1,0 +1,204 @@
+outcome,category,reason,claims
+LOCATION_AMBIGUOUS,severe_weather,"'...' is a state- or country-sized area, too coarse to match against point observations",661
+INSUFFICIENT_EVIDENCE,severe_weather,"sources returned data but no observation matches the claimed place and time; missing observations are not evidence that the event did not occur",211
+OUT_OF_SCOPE,none,"the post is not an asserted, checkable environmental claim (not_environmental)",180
+INSUFFICIENT_EVIDENCE,wildfire,"sources returned data but no observation matches the claimed place and time; missing observations are not evidence that the event did not occur",167
+INSUFFICIENT_EVIDENCE,wildfire,"some observations are consistent with the claim but the post is a forecast, warning or question rather than a report",164
+INSUFFICIENT_EVIDENCE,flood,"sources returned data but no observation matches the claimed place and time; missing observations are not evidence that the event did not occur",159
+SUPPORTED,wildfire,"observations from satellite_active_fire match the claimed place and time",121
+LOCATION_AMBIGUOUS,flood,"'...' is a state- or country-sized area, too coarse to match against point observations",112
+LOCATION_AMBIGUOUS,severe_weather,"the place '...' could not be resolved to coordinates",103
+LOCATION_AMBIGUOUS,wildfire,"'...' is a state- or country-sized area, too coarse to match against point observations",84
+OUT_OF_SCOPE,land_change,"the post is not an asserted, checkable environmental claim (unverifiable_mention)",82
+INSUFFICIENT_EVIDENCE,wildfire,"some observations are consistent with the claim but they are indirect or too weak to decide",77
+OUT_OF_SCOPE,flood,"the post is not an asserted, checkable environmental claim (not_environmental)",75
+OUT_OF_SCOPE,severe_weather,"the post is not an asserted, checkable environmental claim (hypothetical_or_forecast)",72
+SUPPORTED,flood,"observations from storm_report match the claimed place and time",64
+INSUFFICIENT_EVIDENCE,severe_weather,"some observations are consistent with the claim but the post is a forecast, warning or question rather than a report",62
+SUPPORTED,severe_weather,"observations from storm_report match the claimed place and time",58
+INSUFFICIENT_EVIDENCE,severe_weather,"some observations are consistent with the claim but they are indirect or too weak to decide",58
+OUT_OF_SCOPE,severe_weather,"the post is not an asserted, checkable environmental claim (not_environmental)",57
+OUT_OF_SCOPE,wildfire,"the post is not an asserted, checkable environmental claim (not_environmental)",42
+LOCATION_AMBIGUOUS,flood,"the place '...' could not be resolved to coordinates",27
+LOCATION_AMBIGUOUS,wildfire,"the place '...' could not be resolved to coordinates",24
+DATE_AMBIGUOUS,severe_weather,"the post refers to an earlier event without a resolvable date, so evidence could only be matched to the posting date",23
+SUPPORTED,flood,"observations from storm_report, stream_gauge match the claimed place and time",19
+OUT_OF_SCOPE,wildfire,"the post is not an asserted, checkable environmental claim (question_or_rumor)",19
+DATE_AMBIGUOUS,wildfire,"the post refers to an earlier event without a resolvable date, so evidence could only be matched to the posting date",16
+OUT_OF_SCOPE,flood,"the post is not an asserted, checkable environmental claim (question_or_rumor)",15
+OUT_OF_SCOPE,flood,"the post is not an asserted, checkable environmental claim (unverifiable_mention)",14
+OUT_OF_SCOPE,severe_weather,"the post is not an asserted, checkable environmental claim (question_or_rumor)",14
+INSUFFICIENT_EVIDENCE,flood,"some observations are consistent with the claim but the post is a forecast, warning or question rather than a report",14
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Heber\u2013Overgaard, Arizona, Navajo County, Arizona, United States) may not be the place meant",12
+OUT_OF_SCOPE,wildfire,"the post is not an asserted, checkable environmental claim (hypothetical_or_forecast)",11
+OUT_OF_SCOPE,severe_weather,"the post is not an asserted, checkable environmental claim (negated_or_denial)",11
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Palisades, Sparkill, Town of Orangetown, Rockland County, New York, 10964, United States) may not be the place meant",10
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Bay Of Bengal, Fox Lane, Frecheville, Sheffield, South Yorkshire, England, S12 3DX, United Kingdom) may not be the place meant",10
+SOURCE_UNAVAILABLE,land_change,"no integrated evidence source addresses the category '...'",10
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (East Coast Energies PVT LTD, Vadditandra, Santhabommali Mandal, Srikakulam  District, Andhra Pradesh, India) may not be the place meant",8
+DATE_AMBIGUOUS,flood,"the post refers to an earlier event without a resolvable date, so evidence could only be matched to the posting date",8
+SOURCE_UNAVAILABLE,air_quality,"no integrated evidence source addresses the category '...'",7
+SUPPORTED,flood,"observations from storm_report, street_flood_sensor match the claimed place and time",5
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Munro Lake, Area A (Nass Valley/Bell Irving), Regional District of Kitimat-Stikine, British Columbia, Canada) may not be the place meant",5
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (Martin Luther King Jr. Circle, Westridge Park, Midland, Midland County, Texas, 77906, United States) may not be the place meant",5
+OUT_OF_SCOPE,flood,"the post is not an asserted, checkable environmental claim (hypothetical_or_forecast)",4
+OUT_OF_SCOPE,wildfire,"the post is not an asserted, checkable environmental claim (negated_or_denial)",4
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (\u0130stanbul, Fatih, \u0130stanbul, Marmara B\u00f6lgesi, 34122, T\u00fcrkiye) may not be the place meant",4
+OUT_OF_SCOPE,wildfire,"the post is not an asserted, checkable environmental claim (figurative)",4
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (\u0635\u0639\u062f\u0629, \u0645\u062f\u064a\u0631\u064a\u0629 \u0635\u0639\u062f\u0629, \u0645\u062d\u0627\u0641\u0638\u0629 \u0635\u0639\u062f\u0629, \u0627\u0644\u064a\u0645\u0646) may not be the place meant",4
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Creamery Road, Johnson, Town of Minisink, Orange County, New York, 10933, United States) may not be the place meant",3
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Central, Iredell County, North Carolina, United States) may not be the place meant",3
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (West Texas, San Juan South Estates Colonia, San Juan, Hidalgo County, Texas, 78589, United States) may not be the place meant",3
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Bahamas, Col\u00f4nia de Pescadores de Itapu\u00e3, Itapu\u00e3, Regi\u00e3o 01 - Centro, Vila Velha, Esp\u00edrito Santo, Regi\u00e3o Sudeste, Brasil) may not be the place meant",3
+OUT_OF_SCOPE,severe_weather,"the post is not an asserted, checkable environmental claim (figurative)",3
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (\u0e1a\u0e49\u0e32\u0e19\u0e2b\u0e19\u0e2d\u0e07\u0e21\u0e13\u0e11\u0e32, \u0e2d\u0e33\u0e40\u0e20\u0e2d\u0e41\u0e21\u0e48\u0e27\u0e32\u0e07, \u0e08\u0e31\u0e07\u0e2b\u0e27\u0e31\u0e14\u0e40\u0e0a\u0e35\u0e22\u0e07\u0e43\u0e2b\u0e21\u0e48, \u0e1b\u0e23\u0e30\u0e40\u0e17\u0e28\u0e44\u0e17\u0e22) may not be the place meant",2
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Warangal, Warangal mandal, Warangal, Telangana, 506002, India) may not be the place meant",2
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Cuba, Mnquma Local Municipality, Amathole District Municipality, Eastern Cape, 4960, South Africa) may not be the place meant",2
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Munro Lake, Municipality of the County of Annapolis, Annapolis County, Nova Scotia, B0S 1A0, Canada) may not be the place meant",2
+SUPPORTED,flood,"observations from stream_gauge match the claimed place and time",2
+OUT_OF_SCOPE,land_change,"the post is not an asserted, checkable environmental claim (question_or_rumor)",2
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Uppada, Pothukal, Nilambur, Malappuram, Kerala, India) may not be the place meant",2
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (South Of The Border Sombrero Tower, I 95, South of the Border, Dillon County, South Carolina, 29547, United States) may not be the place meant",2
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (Gorkha District Hospital, Gorkha-Ghyampesal Road, Gorkha-06, \u0917\u094b\u0930\u0916\u093e, \u0917\u0923\u094d\u0921\u0915\u0940 \u092a\u094d\u0930\u0926\u0947\u0936, \u0928\u0947\u092a\u093e\u0932) may not be the place meant",2
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (San Gabriel, Pallua Sur, Tuguegarao, Cagayan, Cagayan Valley, 3500, Philippines) may not be the place meant",2
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Ragged Island, Burgeo, Newfoundland, Newfoundland and Labrador, Canada) may not be the place meant",2
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (Palisades, Sparkill, Town of Orangetown, Rockland County, New York, 10964, United States) may not be the place meant",2
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Andhrapradesh Forest Departement Head Office , Jilledu Makivalasa, Tamarapalle, Narasannapeta Mandal, Srikakulam  District, Andhra Pradesh, India) may not be the place meant",2
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Hyderabad, Bahadurpura mandal, Hyderabad, Telangana, India) may not be the place meant",2
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Andhra Pradesh, India) may not be the place meant",2
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Toledo, Yancey County, North Carolina, United States) may not be the place meant",2
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Visakhapatnam, Visakhapatnam Urban Mandal, Visakhapatnam District, Andhra Pradesh, 530001, India) may not be the place meant",2
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Panhandle Key, Monroe County, Florida, United States) may not be the place meant",2
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Southern, Midland, Midland County, Texas, 79701, United States) may not be the place meant",2
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Uttar Pradesh, India) may not be the place meant",2
+OUT_OF_SCOPE,flood,"the post is not an asserted, checkable environmental claim (negated_or_denial)",1
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (The Lowlands, Cookeville, Putnam County, Middle Tennessee, Tennessee, 38503, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Skunk Canyon, Flagstaff, Coconino County, Arizona, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (North Shore Road, North Frontenac, Frontenac County, Eastern Ontario, Ontario, Canada) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Aliso and Wood Canyons Wilderness Park, Aliso Viejo, Orange County, California, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...'s east coast'...",1
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (Eu, Dieppe, Seine-Maritime, Normandie, France m\u00e9tropolitaine, 76260, France) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Lavington, Kilimani division, Westlands, Nairobi, 54102, Kenya) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Park Gables Apartments, 2438-2484, West Estes Avenue, West Ridge, Chicago, Rogers Park Township, Cook County, Illinois, 60645, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Great Abaco, The Bahamas) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Jamaica Street, Westmount, London, Southwestern Ontario, Ontario, N6K 1M6, Canada) may not be the place meant",1
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (\u0645\u062f\u064a\u0646\u0629 \u062e\u0644\u064a\u0641\u0629, \u0623\u0628\u0648\u0638\u0628\u064a, \u0623\u0628\u0648 \u0638\u0628\u064a, \u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062a \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0627\u0644\u0645\u062a\u062d\u062f\u0629) may not be the place meant",1
+OUT_OF_SCOPE,hydrology,"the post is not an asserted, checkable environmental claim (unverifiable_mention)",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (The Triangle, Austin, Travis County, Texas, 78756, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (coastal area, Karaitivu, Ampara District, Eastern Province, Sri Lanka) may not be the place meant",1
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (Bank of the Philippine Islands, North Bay Boulevard, Cocomo Island, NBBS Kaunlaran, Navotas, Northern Manila District, Metro Manila, 1472, Philippines) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Rajamahendravaram, Rajamahendravaram Urban Mandal, East Godavari District, Andhra Pradesh, 533101, India) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"no place name was found in the post",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Bluff'...",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Garland Court, Eden Prairie, Hennepin County, Minnesota, 55347, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Socal, Registro, S\u00e3o Paulo, Regi\u00e3o Sudeste, 11900-000, Brasil) may not be the place meant",1
+DATE_AMBIGUOUS,severe_weather,"the date expression '...' is vague (+/- 3 days)",1
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (Gorkha, Morena Tahsil, Morena, Madhya Pradesh, India) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Perdido Beach Boulevard, Orange Beach, Baldwin County, Alabama, 36561, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (JPS, Seksyen 17, Shah Alam, Petaling, Selangor, Malaysia) may not be the place meant",1
+OUT_OF_SCOPE,land_change,"the post is not an asserted, checkable environmental claim (hypothetical_or_forecast)",1
+LOCATION_AMBIGUOUS,flood,"'...'s coast'...",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Lavington, Regional District of North Okanagan, British Columbia, V1B 3C7, Canada) may not be the place meant",1
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (Andhrapradesh Forest Departement Head Office , Jilledu Makivalasa, Tamarapalle, Narasannapeta Mandal, Srikakulam  District, Andhra Pradesh, India) may not be the place meant",1
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (adventure club of andhra pradesh, Kavadiguda, Ward 148 Ramgopalpet, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Musheerabad mandal, Hyderabad, Telangana, 500080, India) may not be the place meant",1
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (Spalding Street, Jamaica Plain, Boston, Suffolk County, Massachusetts, 02130, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Montserrat) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (5, States Avenue, Park Place, Midlothian, Ellis County, Texas, 76065, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...'s North Shore'...",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Blewett Pass, Chelan County, Washington, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Houghton Lake, Roscommon County, Michigan, 48630, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Central Avenue, Strawn, Palo Pinto County, Texas, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (Crossroads, George County, Mississippi, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Wetmore Pond, Templeton, Worcester County, Massachusetts, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,flood,"the place '...'s St. Johns River Basin'...",1
+INSUFFICIENT_EVIDENCE,flood,"some observations are consistent with the claim but they are indirect or too weak to decide",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Yanam, Yanam Taluk, Puducherry, 533464, India) may not be the place meant",1
+LOCATION_AMBIGUOUS,flood,"'...'s Srikakulam'...",1
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (Bhanjanagar, Ganjam, Odisha, India) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (South, Plainview, Yell County, Arkansas, 72857, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Palisades, Wapadrand Security Village, Tshwane Ward 85, Pretoria, City of Tshwane Metropolitan Municipality, Gauteng, South Africa) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Az\u0259rbaycan) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (South Central Avenue, Safford, Graham County, Arizona, 85546, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Yanam Taluk, Puducherry, 533464, India) may not be the place meant",1
+OUT_OF_SCOPE,land_change,"the post is not an asserted, checkable environmental claim (not_environmental)",1
+INSUFFICIENT_EVIDENCE,hydrology,"sources returned data but no observation matches the claimed place and time; missing observations are not evidence that the event did not occur",1
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (Out of the Woods Lane, Mahopac Falls, Town of Carmel, Putnam County, New York, 10542, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Alpine County, California, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (Nepal Nepalese Cuisine, 14-18, \u58eb\u4e39\u9813\u8857 Staunton Street, \u8607\u8c6a SoHo, \u4e2d\u74b0 Central, \u4e2d\u897f\u5340 Central and Western District, \u9999\u6e2f\u5cf6 Hong Kong Island, \u9999\u6e2f Hong Kong, \u4e2d\u56fd) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Bayson Lake, Unorganized West Timiskaming, Timiskaming District, Northeastern Ontario, Ontario, Canada) may not be the place meant",1
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (North Carolina, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (West Cumberland Street, Dunn, Harnett County, North Carolina, 28334, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Calle La Gaviota, Santa Mar\u00eda 10ma Etapa, Santa Mar\u00eda, San Pedro de Carabayllo, Carabayllo, Lima, Lima Metropolitana, Lima, 15121, Per\u00fa) may not be the place meant",1
+SUPPORTED,wildfire,"observations from satellite_active_fire, storm_report match the claimed place and time",1
+LOCATION_AMBIGUOUS,severe_weather,"'...'s East Coast'...",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (North Western Drive, Bishopville, Lee County, South Carolina, 29010, United States) may not be the place meant",1
+OUT_OF_SCOPE,land_change,"the post is not an asserted, checkable environmental claim (negated_or_denial)",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Service NSW, 114, Old Pittwater Road, Brookvale, Northern Beaches, Sydney, New South Wales, 2100, Australia) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Caribbean Mews, Cape Town Ward 63, Cape Town, City of Cape Town, Western Cape, South Africa) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Goni, Casteddu/Cagliari, Sardigna/Sardegna, 09040, Italia) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"no place name was found in the post",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Skull Rock Trail, Jeff Davis County, Texas, 79734, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (Topanga Canyon Boulevard, Chatsworth Neighborhood Council District, Los Angeles, Los Angeles County, California, 91311, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (South St @ Spalding St, South Street, Jamaica Plain, Boston, Suffolk County, Massachusetts, 02130, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Gulf Coast, Collier County, Florida, 34110, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Am Pfad, Marenbach, Oberirsen, Altenkirchen-Flammersfeld, Landkreis Altenkirchen (Westerwald), Rheinland-Pfalz, Deutschland) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (East Coast Energies PVT LTD, Vadditandra, Santhabommali Mandal, Srikakulam  District, Andhra Pradesh, India) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"the place '...'s eastern coast'...",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Canada) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Fire Station Close, Great Crosby, Crosby, Sefton, Liverpool City Region, England, L23 7TH, United Kingdom) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Lake Creek, Round Rock, Williamson County, Texas, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Oklahoma, Rua Santo Estanislau, Campo Grande, Rio de Janeiro, Regi\u00e3o Sudeste, 23090-045, Brasil) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Haiti Avenue, Mona, Saint Andrew, Surrey County, Jamaica) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Urbanizacion Calaceite, El Pe\u00f1oncillo, Torrox Park, Torrox, La Axarqu\u00eda, M\u00e1laga, Andaluc\u00eda, 29770, Espa\u00f1a) may not be the place meant",1
+DATE_AMBIGUOUS,flood,"the date expression '...' is vague (+/- 3 days)",1
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (Tucson Mountain Wildlife Area, Pima County, Arizona, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Asika, Ganjam, Odisha, 761110, India) may not be the place meant",1
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (Nawa Khola, \u092e\u093f\u0915\u094d\u0932\u093e\u091c\u0941\u0919 \u0917\u093e\u0909\u0901\u092a\u093e\u0932\u093f\u0915\u093e, \u092a\u093e\u0901\u091a\u0925\u0930 \u091c\u093f\u0932\u094d\u0932\u093e, \u0915\u094b\u0936\u0940 \u092a\u094d\u0930\u0926\u0947\u0936, \u0928\u0947\u092a\u093e\u0932) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Bayfront Market, 644, Southwest Bay Boulevard, Nye Beach, Newport, Lincoln County, Oregon, 97365, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Summit Ridge, Louisville, Jefferson County, Kentucky, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Elephant Butte, Sierra County, New Mexico, 87935, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Bapatla District, Andhra Pradesh, India) may not be the place meant",1
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (Berhampur, Baleshwar, Odisha, India) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (West Coast, Town of Goshen, Orange County, New York, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (CFB Wainwright, Municipal District of Wainwright, Alberta, Canada) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (East Southern Avenue, Apache Junction, Pinal County, Arizona, 85119, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (Cavender'...",1
+LOCATION_AMBIGUOUS,flood,"'...'s Coastline'...",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Raionul Ocni\u021ba, Moldova) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"the place '...'s Pacific coast'...",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (\u0422\u0440\u0443\u0434\u0438, \u0421\u0442\u0435\u043f\u0430\u043d\u0441\u044c\u043a\u0430 \u0441\u0435\u043b\u0438\u0449\u043d\u0430 \u0433\u0440\u043e\u043c\u0430\u0434\u0430, \u0421\u0430\u0440\u043d\u0435\u043d\u0441\u044c\u043a\u0438\u0439 \u0440\u0430\u0439\u043e\u043d, \u0420\u0456\u0432\u043d\u0435\u043d\u0441\u044c\u043a\u0430 \u043e\u0431\u043b\u0430\u0441\u0442\u044c, 34560, \u0423\u043a\u0440\u0430\u0457\u043d\u0430) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (North Carolina, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,flood,"the place '...'s Gorkha district'...",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (UiTM Puncak Perdana, Jalan Pulau Angsa A U10/A, Puncak Perdana, Seksyen U10, Shah Alam, Petaling, Selangor, 40170, Malaysia) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Yoder, Goshen County, Wyoming, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Big Springs, Coconino County, Arizona, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Visitor Center/Campground Trail, Borrego Springs, San Diego County, California, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Atlantic Basin, Kings County, New York, 11231, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Sandals Royal Caribbean Resort, Northern Coastal Highway, Saint James, Cornwall County, Jamaica) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Indian, Reiter, Snohomish County, Washington, 98251, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Glen Waverley South Pre-School, Fraser Street, Glen Waverley, Melbourne, Victoria, 3150, Australia) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (UDC Southern Carpark, Ocean Boulevard, Kingston, Surrey County, Jamaica) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Old Harbour Bay, Saint Catherine, Middlesex County, Jamaica) may not be the place meant",1
+OUT_OF_SCOPE,flood,"the post is not an asserted, checkable environmental claim (figurative)",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Explorers Way Northern Linear Park, Highland Park, Gold Coast, Queensland, Australia) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Hobble Creek Drive, Copper Canyon, Safford, Graham County, Arizona, 85546, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Rua Padre Roberto Landall de Moura, Barra, Muria\u00e9, Minas Gerais, Regi\u00e3o Sudeste, 36883-159, Brasil) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Wildfire, New South Wales, 2535, Australia) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Rancho, Oranjestad Oost, Oranjestad, Aruba, Nederland) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Metcalf Gap, Palo Pinto County, Texas, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (Sedona Suite- Arizona Grand Resort, South Pointe Parkway West, South Mountain, Phoenix, Maricopa County, Arizona, 85076, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Western Massachusetts Electric, Hubbard Corner, Agawam, Hampden County, Massachusetts, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,flood,"'...' matches several places; the one used (Central Park at East Bay, 301, Largo, Pinellas County, Florida, 33771, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Nellore Bus Stand ,Ongole, MDR052, Ongole Urban, Ongole, Ongole Mandal, Prakasam District, Andhra Pradesh, 523002, India) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Dwarapudi, Mandapeta Mandal, East Godavari District, Andhra Pradesh, 533341, India) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (16, National Highway, Thomasville, Davidson County, North Carolina, 27360, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (South Alabama, Town of Alabama, Genesee County, New York, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (ZIP, Villanueva, Cort\u00e9s, Honduras) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Palm Coast Beach Resorts, MDR082, Ramapuram, Vetapalem Mandal, Bapatla District, Andhra Pradesh, India) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (State Route 62, State Line, Washington Parish, Louisiana, 70438, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Champi, Neemuch Tehsil, Neemuch, Madhya Pradesh, India) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Isaias, Turbo, Urab\u00e1, Antioquia, RAP del Agua y la Monta\u00f1a, Colombia) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Oregon Crescent, Saldanha Bay Ward 11, Saint Helena Bay, Saldanha Bay Local Municipality, West Coast District Municipality, Western Cape, 7390, South Africa) may not be the place meant",1
+LOCATION_AMBIGUOUS,wildfire,"'...' matches several places; the one used (Malibu Hills, Unincorporated Santa Monica Mountains, Los Angeles County, California, 90265, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (West Jackson Boulevard, Erwin, Harnett County, North Carolina, 28339, United States) may not be the place meant",1
+LOCATION_AMBIGUOUS,severe_weather,"'...' matches several places; the one used (Durham Freeway, Fayetteville Street Corridor Neighborhood Boundary, Durham, Durham County, North Carolina, 27701, United States) may not be the place meant",1

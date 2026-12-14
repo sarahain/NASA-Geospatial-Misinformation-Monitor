@@ -1,0 +1,36 @@
+# Unified pipeline configuration (src/pipeline.py). One pipeline, several
+# profiles: a profile only changes how much data is read and how many
+# resources are used. Override any value on the command line.
+version: pipeline-1.0
+
+profiles:
+  demo:                      # small demonstration run, a few seconds on a laptop
+    limit: 200               # posts sampled reproducibly from the input
+    seed: 0
+    workers: 2
+    batch_size: 64
+  research:                  # every annotated post
+    limit: null
+    seed: 0
+    workers: auto            # all local cores, or the Slurm allocation
+    batch_size: 256
+
+# Input posts. If the private corpus is absent (clean checkout), the pipeline
+# runs on the synthetic fixture and labels every output SYNTHETIC.
+input: data/processed/x_llm_annotated.csv
+fallback_input: tests/fixtures/synthetic_posts.csv
+
+compute:
+  device: auto               # auto | cpu | mps | cuda (accelerators fall back to cpu when absent)
+  ner_model: spacy_sm        # spacy_sm (CPU) | distilbert_ner | bert_base_ner (GPU helps)
+  transformer_batch_size: 32
+  max_memory_gb: null        # stop before a stage if resident memory exceeds this
+  parallel_min_records: 5000 # below this, worker start-up costs more than it saves
+
+network:
+  online: false              # false = cached geocodes and stored historical evidence only
+  retries: 3
+
+matching:
+  radius_km: null            # null = values in configs/fusion.yaml (25 km / 48 h for FIRMS)
+  hours: null

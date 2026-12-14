@@ -1,0 +1,132 @@
+metric,value
+totals_by_provenance.LIVE_API_posts_collected,8429
+totals_by_provenance.LIVE_API_posts_in_analysis_corpus,3329
+totals_by_provenance.PUBLIC_DATASET_posts,43409
+totals_by_provenance.SYNTHETIC_records,138
+totals_by_provenance.ID_ONLY_references,16
+totals_by_provenance.HUMAN_place_labels,93
+totals_by_provenance.HUMAN_veracity_labels,0
+corpora.x_raw_candidates.provenance,LIVE_API
+corpora.x_raw_candidates.source,X API v2 search (4 collection passes)
+corpora.x_raw_candidates.records,8429
+corpora.x_raw_candidates.unique_ids,8429
+corpora.x_raw_candidates.duplicate_ids,0
+corpora.x_raw_candidates.with_text,8429
+corpora.x_raw_candidates.unique_texts,7556
+corpora.x_raw_candidates.exact_duplicate_texts,873
+corpora.x_raw_candidates.per_file.x_raw_candidates.csv,3687
+corpora.x_raw_candidates.per_file.x_raw_candidates_gap.csv,1899
+corpora.x_raw_candidates.per_file.x_raw_candidates_intl.csv,291
+corpora.x_raw_candidates.per_file.x_raw_candidates_recent.csv,2552
+corpora.x_raw_candidates.origin_field.LIVE_API,8429
+corpora.x_raw_candidates.relevance_labels.POSSIBLY_RELEVANT,4416
+corpora.x_raw_candidates.relevance_labels.RELEVANT,3329
+corpora.x_raw_candidates.relevance_labels.IRRELEVANT,684
+corpora.x_annotated.provenance,LIVE_API
+corpora.x_annotated.source,relevance-filtered X posts with machine (local LLM) annotation
+corpora.x_annotated.records,3329
+corpora.x_annotated.unique_ids,3329
+corpora.x_annotated.duplicate_ids,0
+corpora.x_annotated.with_text,3329
+corpora.x_annotated.unique_texts,2880
+corpora.x_annotated.exact_duplicate_texts,449
+corpora.x_annotated.label_method,machine (local LLM); not human-reviewed
+corpora.x_annotated.llm_hazard_claims,3102
+corpora.x_annotated.hazard_types.hurricane,834
+corpora.x_annotated.hazard_types.wildfire,787
+corpora.x_annotated.hazard_types.flood,595
+corpora.x_annotated.hazard_types.other,428
+corpora.x_annotated.hazard_types.tornado,314
+corpora.x_annotated.hazard_types.earthquake,181
+corpora.x_annotated.hazard_types.none,105
+corpora.x_annotated.hazard_types.typhoon,42
+corpora.x_annotated.hazard_types.mudslide,32
+corpora.x_annotated.hazard_types.severe_weather,11
+corpora.x_annotated.with_location_text,3280
+corpora.x_annotated.missing_location_text,49
+corpora.x_annotated.with_timestamp,3329
+corpora.x_annotated.with_api_coordinates,1
+corpora.x_post_ids_tracked_in_git.provenance,ID_ONLY
+corpora.x_post_ids_tracked_in_git.source,post ids of the annotated X corpus (shareable; no text)
+corpora.x_post_ids_tracked_in_git.records,3329
+corpora.x_post_ids_tracked_in_git.unique_ids,3329
+corpora.humaid.provenance,PUBLIC_DATASET
+corpora.humaid.source,"HumAID (Alam, Ofli & Imran, 2021), events_set1"
+corpora.humaid.records,43409
+corpora.humaid.unique_ids,43409
+corpora.humaid.duplicate_ids,0
+corpora.humaid.with_text,43409
+corpora.humaid.unique_texts,43401
+corpora.humaid.exact_duplicate_texts,8
+corpora.humaid.label_method,dataset annotations (event and humanitarian category); no veracity labels
+corpora.humaid.events.hurricane_irma_2017,9399
+corpora.humaid.events.hurricane_harvey_2017,9112
+corpora.humaid.events.hurricane_maria_2017,7278
+corpora.humaid.events.cyclone_idai_2019,3933
+corpora.humaid.events.canada_wildfires_2016,2242
+corpora.humaid.events.kaikoura_earthquake_2016,2195
+corpora.humaid.events.puebla_mexico_earthquake_2017,2015
+corpora.humaid.events.hurricane_matthew_2016,1654
+corpora.humaid.events.ecuador_earthquake_2016,1563
+corpora.humaid.events.greece_wildfires_2018,1515
+corpora.humaid.events.italy_earthquake_aug_2016,1201
+corpora.humaid.events.maryland_floods_2018,742
+corpora.humaid.events.srilanka_floods_2017,560
+corpora.humaid.restriction,tweet text may not be redistributed; ids only
+corpora.week3_location_test.provenance,PUBLIC_DATASET + HUMAN_ANNOTATED
+corpora.week3_location_test.source,100 HumAID tweets with place labels written by the project annotator
+corpora.week3_location_test.records,100
+corpora.week3_location_test.tracked_form,ID_ONLY (tweet ids + labels; text rehydrated locally)
+corpora.week3_location_test.with_expected_location,93
+corpora.week3_location_test.categories.wildfire,52
+corpora.week3_location_test.categories.flood,48
+corpora.week3_location_test.label_method,human (single project annotator; not double-annotated)
+corpora.wildfire_tweet_refs.provenance,ID_ONLY
+corpora.wildfire_tweet_refs.source,curated wildfire tweet references (spreadsheet import)
+corpora.wildfire_tweet_refs.records,16
+corpora.wildfire_tweet_refs.needs_api_hydration,16
+corpora.wildfire_tweet_refs.label_reliability.unreliable_llm_output,16
+corpora.synthetic.provenance,SYNTHETIC
+corpora.synthetic.files.wildfire_claims.csv (Week 2 prototype),30
+corpora.synthetic.files.week3_location_test_synthetic.csv,100
+corpora.synthetic.files.tests/fixtures/synthetic_posts.csv,8
+corpora.synthetic.records,138
+corpora.synthetic.note,authored by the project; never counted as real posts or used as evidence
+verification_funnel.claims_processed,3102
+verification_funnel.checkable_claims,2487
+verification_funnel.not_checkable,615
+verification_funnel.categories_checkable.severe_weather,1297
+verification_funnel.categories_checkable.wildfire,721
+verification_funnel.categories_checkable.flood,451
+verification_funnel.categories_checkable.land_change,10
+verification_funnel.categories_checkable.air_quality,7
+verification_funnel.categories_checkable.hydrology,1
+verification_funnel.geocoded,2321
+verification_funnel.geocoded_ambiguous,222
+verification_funnel.missing_coordinates,166
+verification_funnel.with_valid_event_date,2487
+verification_funnel.date_from_text,1060
+verification_funnel.date_from_posting_time,1427
+verification_funnel.with_place_and_date,2321
+verification_funnel.wildfire_claims,721
+verification_funnel.wildfire_with_firms_data_returned,692
+verification_funnel.wildfire_with_matching_detection_25km_48h,410
+verification_funnel.with_any_observation,2033
+verification_funnel.suitable_for_evaluation.definition,"checkable claim with resolved place and date, at least one observation retrieved, counted once per distinct text"
+verification_funnel.suitable_for_evaluation.claims,2033
+verification_funnel.suitable_for_evaluation.distinct_texts,1685
+verification_funnel.outcomes.SUPPORTED,270
+verification_funnel.outcomes.INSUFFICIENT_EVIDENCE,914
+verification_funnel.outcomes.OUT_OF_SCOPE,615
+verification_funnel.outcomes.LOCATION_AMBIGUOUS,1237
+verification_funnel.outcomes.DATE_AMBIGUOUS,49
+verification_funnel.outcomes.SOURCE_UNAVAILABLE,17
+human_annotation.review_queue_claims,200
+human_annotation.reviewer1_verdict,0
+human_annotation.reviewer2_verdict,0
+human_annotation.adjudicated_verdict,0
+human_annotation.gold_labels,0
+human_annotation.awaiting_review,200
+human_annotation.manual_labels_file_present,False
+human_annotation.veracity_labels_human_verified,0
+human_annotation.place_labels_human,93

@@ -1,0 +1,4 @@
+model,device,exact_pct,extracted_any_pct,hf_name,incorrect_pct,inference_seconds,load_seconds,missing_pct,n,params_millions,partial_pct,status,tweets_per_second
+spacy_sm,cpu,52.0,64.0,en_core_web_sm,7.0,0.281,0.244,29.0,100,12,12.0,ok,356.0
+distilbert_ner,mps,54.0,84.0,dslim/distilbert-NER,11.0,2.877,20.982,9.0,100,66,26.0,ok,34.8
+bert_base_ner,mps,58.0,82.0,dslim/bert-base-NER,15.0,0.757,0.981,11.0,100,108,16.0,ok,132.1
