@@ -267,3 +267,17 @@ def test_view_bbox_is_ordered_and_bounded():
     assert -180 <= w < e <= 180 and -85 <= s < n <= 85
     w, s, e, n = mv.view_bbox(47.4, -120.3, 8.5)
     assert e - w < mv.USGS_MAX_SPAN_DEG
+
+
+def test_claim_columns_count_every_claim_once():
+    import pandas as pd
+    import dashboard.mapview as mv
+    claims = pd.DataFrame({"lon": [-100.2, -100.4, -100.3, -90.1], "lat": [40.2, 40.4, 40.1, 30.5],
+                           "outcome": ["SUPPORTED", "INSUFFICIENT_EVIDENCE", "INSUFFICIENT_EVIDENCE", "SUPPORTED"]})
+    cols = mv.claim_columns(claims, 1.0)
+    assert cols.n.sum() == 4 and sorted(cols.n) == [1, 3]
+    big = cols[cols.n == 3].iloc[0]
+    assert (big.lon, big.lat) == (-100.5, 40.5) and big.color[:3] == mv._rgb(mv.HEX["INSUFFICIENT_EVIDENCE"])[:3]
+    fires = pd.DataFrame({"longitude": [-100.2, -100.21, -90.0], "latitude": [40.2, 40.21, 30.0]})
+    assert sorted(mv.fire_columns(fires, 0.5).n) == [1, 2]
+    assert mv.cell_size(3.4) == 0.5 and mv.cell_size(9) == 0.03

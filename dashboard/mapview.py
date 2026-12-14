@@ -53,7 +53,53 @@ BASEMAPS = {"Dark": "dark", "Satellite imagery": SATELLITE_URL, "Streets": "road
 L_STORED, L_LIVE_FIRE, L_GAUGE_EV, L_GAUGE_LIVE, L_HEAT = (
     "Fire detections matched to claims (FIRMS archive)", "Live fires, last 2 days (FIRMS)",
     "USGS gauges used as evidence", "Live USGS river gauges", "Claim density")
-DATA_LAYERS = [L_STORED, L_LIVE_FIRE, L_GAUGE_EV, L_GAUGE_LIVE, L_HEAT]
+L_COL_CLAIMS, L_COL_FIRES = "3D columns: number of claims", "3D columns: number of fire detections"
+DATA_LAYERS = [L_COL_CLAIMS, L_COL_FIRES, L_STORED, L_LIVE_FIRE, L_GAUGE_EV, L_GAUGE_LIVE, L_HEAT]
+
+
+def cell_size(zoom):
+    """Grid cell (degrees) for the 3D columns at a given zoom."""
+    return 2.0 if zoom < 2.5 else 0.5 if zoom < 4.5 else 0.25 if zoom < 6 else 0.1 if zoom < 8 else 0.03
+
+
+def claim_columns(claims, cell):
+    """One column per grid cell: height = number of claims, colour = most common
+    outcome, tooltip = the count of every outcome in the cell."""
+    if not len(claims):
+        return pd.DataFrame()
+    g = claims.assign(cx=(claims.lon // cell) * cell + cell / 2, cy=(claims.lat // cell) * cell + cell / 2)
+    rows = []
+    for (cx, cy), part in g.groupby(["cx", "cy"]):
+        counts = part.outcome.value_counts()
+        top = counts.index[0]
+        lines = "".join(f"<div><span style='color:{HEX[o]}'>&#9679;</span> {_e(SHORT[o])}: <b>{int(counts[o])}</b></div>"
+                        for o in ORDER if o in counts)
+        rows.append({"lon": cx, "lat": cy, "n": len(part), "color": _rgb(HEX[top], 215), "cell": f"{cx:.3f},{cy:.3f}",
+                     "tip": f"<div style='font-weight:700;font-size:15px'>{len(part):,} claims in this area</div>{lines}"
+                            "<div style='color:#7fb3ff;margin-top:5px'>Click the column to list them</div>"})
+    return pd.DataFrame(rows)
+
+
+def fire_columns(points, cell):
+    """One column per grid cell: height = number of satellite fire detections."""
+    if points is None or not len(points):
+        return pd.DataFrame()
+    g = points.assign(cx=(points.longitude // cell) * cell + cell / 2, cy=(points.latitude // cell) * cell + cell / 2)
+    out = g.groupby(["cx", "cy"]).size().reset_index(name="n").rename(columns={"cx": "lon", "cy": "lat"})
+    out["tip"] = [f"<div style='font-weight:700;font-size:15px;color:#ff8a50'>{n:,} satellite fire detections</div>"
+                  "<div style='color:#aab4c3'>NASA FIRMS pixels in this grid cell (layers switched on)</div>"
+                  for n in out.n]
+    return out
+
+
+def _column_layer(id_, data, cell, color, pickable=True):
+    radius = cell * 111_000 * 0.33
+    data = data.assign(h=data.n ** 0.5)
+    scale = cell * 111_000 * 7.0 / max(1.0, float(data.h.quantile(0.95)))
+    return pdk.Layer("ColumnLayer", id=id_, data=data, get_position="[lon, lat]", get_elevation="h",
+                     elevation_scale=scale, radius=radius, disk_resolution=16, get_fill_color=color,
+                     extruded=True, pickable=pickable, auto_highlight=True, opacity=0.85,
+                     material={"ambient": 0.55, "diffuse": 0.6, "shininess": 24, "specularColor": [60, 64, 70]})
 LIVE_PRODUCTS = ("VIIRS_NOAA20_NRT", "VIIRS_NOAA21_NRT", "VIIRS_SNPP_NRT", "MODIS_NRT")
 MAX_LIVE_FIRES = 8000
 USGS_MAX_SPAN_DEG = 14.0
@@ -227,6 +273,7 @@ def _select(cid):
 def _clear():
     st.session_state["vm_sel"] = None
     st.session_state["vm_seen"] = None
+    st.session_state["vm_cell"] = st.session_state["vm_cell_seen"] = None
     st.session_state["vm_n"] = st.session_state.get("vm_n", 0) + 1
     st.session_state.pop("vm_find", None)
 
@@ -275,6 +322,8 @@ def _deck(claims, sel_row, res, radius, layers_on, d, view, style, notes):
     if sel_row is not None and pd.notna(sel_row.lat):
         lat, lon, zoom = float(sel_row.lat), float(sel_row.lon), ZOOM_FOR_RADIUS[radius]
     bbox = view_bbox(lat, lon, zoom)
+    cell = cell_size(zoom)
+    fire_points = []
     if L_HEAT in layers_on and len(claims):
         layers.append(pdk.Layer("HeatmapLayer", id="heat", data=claims[["lon", "lat"]], get_position="[lon, lat]",
                                 radius_pixels=45, opacity=0.45))
@@ -292,12 +341,14 @@ def _deck(claims, sel_row, res, radius, layers_on, d, view, style, notes):
                          + (f" (strongest {MAX_LIVE_FIRES:,} drawn)" if total > MAX_LIVE_FIRES else "")
                          + (f"; unavailable: {', '.join(bad)}" if bad else "") + ".")
             if len(lf):
+                fire_points.append(lf[["longitude", "latitude"]])
                 layers.append(pdk.Layer("ScatterplotLayer", id="live_fires", data=lf,
                                         get_position="[longitude, latitude]", get_fill_color=[255, 183, 77, 200],
                                         get_radius=500, radius_min_pixels=2, radius_max_pixels=7, pickable=True))
     if L_STORED in layers_on:
         fires = ex.fires_frame(d.get("detections"), set(claims.claim_id))
         if len(fires):
+            fire_points.append(fires[["longitude", "latitude"]])
             layers.append(pdk.Layer("ScatterplotLayer", id="fires",
                                     data=fires[["longitude", "latitude", "color", "tip"]],
                                     get_position="[longitude, latitude]", get_fill_color="color", get_radius=380,
@@ -329,6 +380,26 @@ def _deck(claims, sel_row, res, radius, layers_on, d, view, style, notes):
                                     get_line_color=[255, 255, 255, 255], stroked=True, line_width_min_pixels=1.5,
                                     get_radius=1500, radius_min_pixels=5, radius_max_pixels=11, pickable=True))
         notes.append(f"USGS evidence gauges: {len(ge):,} stations whose readings were used to check a claim shown.")
+    three_d = False
+    if L_COL_FIRES in layers_on:
+        if not fire_points:
+            notes.append("3D fire columns: switch on a fire layer (archive or live) to give the columns data.")
+        else:
+            fc = fire_columns(pd.concat(fire_points, ignore_index=True), cell / 2)
+            if len(fc):
+                three_d = True
+                layers.append(_column_layer("fire_columns", fc, cell / 2, [255, 110, 40, 200]))
+                notes.append(f"3D fire columns: {int(fc.n.sum()):,} detections in {len(fc):,} cells of "
+                             f"{cell / 2:g} degrees; the tallest holds {int(fc.n.max()):,}.")
+    if L_COL_CLAIMS in layers_on and sel_row is None:
+        cc = claim_columns(claims, cell)
+        if len(cc):
+            three_d = True
+            layers.append(_column_layer("columns", cc, cell, "color"))
+            notes.append(f"3D claim columns: {int(cc.n.sum()):,} claims in {len(cc):,} cells of {cell:g} degrees; "
+                         f"taller columns hold more claims (tallest: {int(cc.n.max()):,}), colour is the "
+                         "most common outcome in the cell. Heights use a square-root scale so that small cells stay "
+                         "visible; hover a column for the exact count.")
     data = claims.assign(color=[_rgb(HEX.get(o, "#607d8b"), 90 if sel_row is not None else 235)
                                 for o in claims.outcome])
     layers.append(pdk.Layer("ScatterplotLayer", id="claims", data=data[["claim_id", "lon", "lat", "color", "tip"]],
@@ -361,7 +432,8 @@ def _deck(claims, sel_row, res, radius, layers_on, d, view, style, notes):
                                 stroked=True, line_width_min_pixels=3, get_radius=600, radius_min_pixels=9,
                                 radius_max_pixels=14, pickable=True))
     return pdk.Deck(layers=layers, map_provider="carto", map_style=style,
-                    initial_view_state=pdk.ViewState(latitude=lat, longitude=lon, zoom=zoom, pitch=0),
+                    initial_view_state=pdk.ViewState(latitude=lat, longitude=lon, zoom=zoom,
+                                                     pitch=48 if three_d else 0, bearing=-12 if three_d else 0),
                     tooltip=TOOLTIP)
 
 
@@ -370,8 +442,10 @@ def _panel_overview(view, counts_view):
                 "<div class='vm-step'>1. Each dot is one real post that makes an environmental claim, placed where "
                 "the post says the event happened.</div>"
                 "<div class='vm-step'>2. The colour is the verification outcome. Hover for a summary.</div>"
-                "<div class='vm-step'>3. Click a dot to zoom in and see the satellite and ground observations it "
-                "was compared with.</div></div>", unsafe_allow_html=True)
+                "<div class='vm-step'>3. Columns show how many claims fall in each area: taller means more. "
+                "Hover for the exact count, click a column to list its claims.</div>"
+                "<div class='vm-step'>4. Click a dot to zoom in and see the satellite and ground observations it "
+                "was compared with. Right-click and drag (or Ctrl + drag) to tilt and rotate the view.</div></div>", unsafe_allow_html=True)
     rows = "".join(f"<div class='vm-row'><span><i style='background:{HEX[o]}'></i>{_e(SHORT[o])}</span>"
                    f"<b>{int(counts_view.get(o, 0)):,}</b></div>" for o in ORDER if counts_view.get(o, 0))
     st.markdown(f"<div class='vm-panel'><b>Shown on the map now</b>{rows}</div>", unsafe_allow_html=True)
@@ -453,7 +527,7 @@ def map_page(d=None):
     place = c3.text_input("Search place", key="vm_place", placeholder="e.g. California")
     basemap = c4.selectbox("Basemap", list(BASEMAPS), key="vm_base")
     f1, f2 = st.columns([3.4, 1.0])
-    layers_on = f1.pills("Data layers", DATA_LAYERS, selection_mode="multi", default=[L_STORED, L_GAUGE_EV],
+    layers_on = f1.pills("Data layers", DATA_LAYERS, selection_mode="multi", default=[L_COL_CLAIMS, L_STORED, L_GAUGE_EV],
                          key="vm_layers")
     fly = f2.selectbox("Go to region", list(VIEWS), key="vm_view")
 
@@ -532,8 +606,26 @@ def map_page(d=None):
         if picked_id != cid:
             _select(picked_id)
             st.rerun()
+    col = (((event or {}).get("selection") or {}).get("objects") or {}).get("columns") or []
+    if col and col[0].get("cell") != st.session_state.get("vm_cell_seen"):
+        st.session_state["vm_cell_seen"] = st.session_state["vm_cell"] = col[0]["cell"]
     with right:
         if sel_row is None:
+            cell_id = st.session_state.get("vm_cell")
+            if cell_id and L_COL_CLAIMS in (layers_on or []):
+                size = cell_size(VIEWS[fly][2])
+                cx, cy = (float(v) for v in cell_id.split(","))
+                inside = view[((view.lon // size) * size + size / 2).round(3).eq(round(cx, 3))
+                              & ((view.lat // size) * size + size / 2).round(3).eq(round(cy, 3))]
+                if len(inside):
+                    inside = inside.sort_values(["n_records", "claim_id"], ascending=[False, True])
+                    labels = dict(zip(inside.claim_id, (_label(r) for r in inside.itertuples())))
+                    st.markdown(f"<div class='vm-panel'><b>{len(inside):,} claims in the column you clicked</b>"
+                                "<div class='vm-step'>Pick one to zoom in and open its evidence.</div></div>",
+                                unsafe_allow_html=True)
+                    st.selectbox("Claims in this column", [None] + list(labels), key=f"vm_cellpick_{cell_id}",
+                                 format_func=lambda c: "Choose a claim..." if c is None else labels[c],
+                                 on_change=lambda k=f"vm_cellpick_{cell_id}": _select(st.session_state.get(k)))
             _panel_overview(view, view.outcome.value_counts())
         else:
             same = located[(located.lat.round(3) == round(float(sel_row.lat), 3))
