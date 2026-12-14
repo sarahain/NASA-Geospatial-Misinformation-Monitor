@@ -10,6 +10,9 @@ import base64
 import html
 import json
 
+import os
+from datetime import date, datetime, timedelta, timezone
+
 import pandas as pd
 import pydeck as pdk
 import streamlit as st
@@ -17,6 +20,10 @@ import streamlit as st
 from dashboard import data as dd
 from dashboard import explorer as ex
 from dashboard import final
+from dashboard import satellite_stack as ss
+
+import firms  # noqa: E402
+import usgs_water as uw  # noqa: E402
 
 import evidence_fusion as ef  # noqa: E402
 import verification_outcomes as vo  # noqa: E402
@@ -43,6 +50,111 @@ SATELLITE_STYLE = {
 }
 SATELLITE_URL = "data:application/json;base64," + base64.b64encode(json.dumps(SATELLITE_STYLE).encode()).decode()
 BASEMAPS = {"Dark": "dark", "Satellite imagery": SATELLITE_URL, "Streets": "road", "Light": "light"}
+L_STORED, L_LIVE_FIRE, L_GAUGE_EV, L_GAUGE_LIVE, L_HEAT = (
+    "Fire detections matched to claims (FIRMS archive)", "Live fires, last 2 days (FIRMS)",
+    "USGS gauges used as evidence", "Live USGS river gauges", "Claim density")
+DATA_LAYERS = [L_STORED, L_LIVE_FIRE, L_GAUGE_EV, L_GAUGE_LIVE, L_HEAT]
+LIVE_PRODUCTS = ("VIIRS_NOAA20_NRT", "VIIRS_NOAA21_NRT", "VIIRS_SNPP_NRT", "MODIS_NRT")
+MAX_LIVE_FIRES = 8000
+USGS_MAX_SPAN_DEG = 14.0
+
+
+def map_style(basemap, imagery, overlays, day):
+    """Basemap for the deck. With NASA GIBS layers selected, a raster style is
+    composed: base tiles, the chosen daily satellite image, overlays, labels."""
+    if not imagery and not overlays:
+        return BASEMAPS[basemap]
+    base = ESRI.format("World_Imagery") if basemap == "Satellite imagery" else ESRI.format(
+        "Canvas/World_Dark_Gray_Base")
+    labels = ESRI.format("Reference/World_Boundaries_and_Places" if basemap == "Satellite imagery" or imagery
+                         else "Canvas/World_Dark_Gray_Reference")
+    sources = {"base": {"type": "raster", "tiles": [base], "tileSize": 256, "attribution": "Esri"}}
+    layers = [{"id": "base", "type": "raster", "source": "base"}]
+    specs = ([(imagery, ss.IMAGERY[imagery], 1.0)] if imagery else []) + [
+        (o, ss.OVERLAYS[o], ss.OVERLAYS[o][4]) for o in overlays]
+    for i, (_, spec, opacity) in enumerate(specs):
+        layer, lvl, ext, kind = spec[:4]
+        t = "default" if kind == "latest" else day.isoformat()
+        sources[f"g{i}"] = {"type": "raster", "tiles": [ss.GIBS.format(layer=layer, time=t, lvl=lvl, ext=ext)],
+                            "tileSize": 256, "maxzoom": lvl, "attribution": "NASA GIBS / EOSDIS"}
+        layers.append({"id": f"g{i}", "type": "raster", "source": f"g{i}", "paint": {"raster-opacity": opacity}})
+    sources["labels"] = {"type": "raster", "tiles": [labels], "tileSize": 256}
+    layers.append({"id": "labels", "type": "raster", "source": "labels"})
+    style = {"version": 8, "sources": sources, "layers": layers}
+    return "data:application/json;base64," + base64.b64encode(json.dumps(style).encode()).decode()
+
+
+def view_bbox(lat, lon, zoom):
+    """Approximate (west, south, east, north) of the map view."""
+    half = min(170.0, 360.0 / (2 ** zoom) * 1.3)
+    return (max(-180.0, lon - half), max(-85.0, lat - half * 0.6), min(180.0, lon + half), min(85.0, lat + half * 0.6))
+
+
+@st.cache_data(ttl=900, show_spinner=False)
+def live_fires(bbox, day, _key_fingerprint):
+    """FIRMS near-real-time detections in ``bbox`` for the two days ending ``day``.
+    Returns (frame, {product: status})."""
+    start = (date.fromisoformat(day) - timedelta(days=1)).isoformat()
+    box = ",".join(f"{v:.2f}" for v in bbox)
+    frames, status = [], {}
+    for p in LIVE_PRODUCTS:
+        dets, st_, msg = firms.fetch_area_status(box, start, source=p, day_range=2)
+        status[p] = st_ if st_ == "ok" else f"{st_}: {msg}"[:120]
+        if dets:
+            f = pd.DataFrame(dets)
+            f["product"] = p
+            frames.append(f)
+    if not frames:
+        return pd.DataFrame(), status
+    df = pd.concat(frames, ignore_index=True)
+    for c in ("latitude", "longitude", "frp"):
+        df[c] = pd.to_numeric(df.get(c), errors="coerce")
+    df = df.dropna(subset=["latitude", "longitude"]).sort_values("frp", ascending=False)
+    total = len(df)
+    df = df.head(MAX_LIVE_FIRES)
+    df["tip"] = [f"<div style='font-weight:700;color:#ffb74d'>Live fire detection (NASA FIRMS)</div>"
+                 f"<div>{_e(p)} &middot; {_e(d_)} {_e(str(t).zfill(4))} UTC</div>"
+                 f"<div style='color:#aab4c3'>fire radiative power {_e(frp)} MW &middot; not linked to any claim</div>"
+                 for p, d_, t, frp in zip(df["product"], df.acq_date, df.acq_time, df.frp)]
+    status["_total"] = total
+    return df[["longitude", "latitude", "tip"]], status
+
+
+@st.cache_data(ttl=900, show_spinner=False)
+def live_gauges(bbox):
+    """Latest USGS stream readings in ``bbox``. Returns (frame, error or None)."""
+    try:
+        obs, _ = uw.USGSClient().latest_continuous(bbox=bbox, max_items=3000)
+    except Exception as exc:  # noqa: BLE001 - the map still renders without this layer
+        return pd.DataFrame(), f"{type(exc).__name__}: {exc}"[:160]
+    df = pd.DataFrame(obs)
+    if df.empty:
+        return df, None
+    df["lat"] = pd.to_numeric(df.latitude, errors="coerce")
+    df["lon"] = pd.to_numeric(df.longitude, errors="coerce")
+    df = df.dropna(subset=["lat", "lon"])
+    df["reading"] = [f"{n or 'reading'} {v if v is not None else '?'} {u or ''}".strip()
+                     for n, v, u in zip(df.parameter_name, df.value, df.unit_of_measure)]
+    g = df.groupby("monitoring_location_id").agg(lat=("lat", "first"), lon=("lon", "first"),
+                                                 reading=("reading", lambda x: "; ".join(sorted({str(v) for v in x}))),
+                                                 time=("time", "max")).reset_index()
+    g["tip"] = [f"<div style='font-weight:700;color:#4fc3f7'>USGS gauge {_e(i)}</div><div>{_e(r, 120)}</div>"
+                f"<div style='color:#aab4c3'>latest reading {_e(str(t)[:16])} UTC (provisional)</div>"
+                for i, r, t in zip(g.monitoring_location_id, g.reading, g.time)]
+    return g[["lon", "lat", "tip"]], None
+
+
+def evidence_gauges(claim_ids):
+    rec = ex.load_records(ex._mtime(ex.RECORDS), None)
+    if rec is None:
+        return pd.DataFrame()
+    cf = ex.claims_frame(rec)
+    cf = cf[cf.claim_id.astype(str).isin(claim_ids) & cf.station_id.notna()] if len(cf) else cf
+    if not len(cf):
+        return pd.DataFrame()
+    return ex.gauges_frame(cf, ex.station_coords(tuple(cf.station_id.dropna().unique())))
+
+
 ZOOM_FOR_RADIUS = {5: 10.6, 10: 9.7, 25: 8.5, 50: 7.6}
 TOOLTIP = {"html": "{tip}", "style": {"backgroundColor": "#0f141c", "color": "#e6ebf2", "fontSize": "13px",
                                       "border": "1px solid #2a3a52", "borderRadius": "8px", "padding": "9px 11px",
@@ -157,18 +269,66 @@ def _observation_frame(res):
     return pd.DataFrame(rows)
 
 
-def _deck(claims, sel_row, res, radius, layers_on, d, view, basemap):
+def _deck(claims, sel_row, res, radius, layers_on, d, view, style, notes):
     layers = []
-    if "Density heatmap" in layers_on and len(claims):
+    lat, lon, zoom = VIEWS[view]
+    if sel_row is not None and pd.notna(sel_row.lat):
+        lat, lon, zoom = float(sel_row.lat), float(sel_row.lon), ZOOM_FOR_RADIUS[radius]
+    bbox = view_bbox(lat, lon, zoom)
+    if L_HEAT in layers_on and len(claims):
         layers.append(pdk.Layer("HeatmapLayer", id="heat", data=claims[["lon", "lat"]], get_position="[lon, lat]",
                                 radius_pixels=45, opacity=0.45))
-    if "All fire detections" in layers_on:
+    if L_LIVE_FIRE in layers_on:
+        key = firms.get_map_key()
+        if not key:
+            notes.append("Live fires: FIRMS_MAP_KEY is not set (Setup > Data sources & keys).")
+        else:
+            today = datetime.now(timezone.utc).date().isoformat()
+            with st.spinner("Querying NASA FIRMS..."):
+                lf, status = live_fires(tuple(round(v, 1) for v in bbox), today, key[:4])
+            bad = {p: v for p, v in status.items() if p != "_total" and v != "ok"}
+            total = status.get("_total", 0)
+            notes.append(f"Live fires: {total:,} detections in view from NASA FIRMS near-real-time products"
+                         + (f" (strongest {MAX_LIVE_FIRES:,} drawn)" if total > MAX_LIVE_FIRES else "")
+                         + (f"; unavailable: {', '.join(bad)}" if bad else "") + ".")
+            if len(lf):
+                layers.append(pdk.Layer("ScatterplotLayer", id="live_fires", data=lf,
+                                        get_position="[longitude, latitude]", get_fill_color=[255, 183, 77, 200],
+                                        get_radius=500, radius_min_pixels=2, radius_max_pixels=7, pickable=True))
+    if L_STORED in layers_on:
         fires = ex.fires_frame(d.get("detections"), set(claims.claim_id))
         if len(fires):
             layers.append(pdk.Layer("ScatterplotLayer", id="fires",
                                     data=fires[["longitude", "latitude", "color", "tip"]],
                                     get_position="[longitude, latitude]", get_fill_color="color", get_radius=380,
                                     radius_min_pixels=1.5, radius_max_pixels=6, pickable=True))
+        notes.append(f"Archive fire detections: {len(fires):,} FIRMS pixels retrieved for the claims shown.")
+    if L_GAUGE_LIVE in layers_on:
+        if bbox[2] - bbox[0] > USGS_MAX_SPAN_DEG:
+            notes.append("Live USGS gauges: choose a smaller region or click a claim (the view is too wide to "
+                         "request every gauge).")
+        else:
+            with st.spinner("Querying USGS Water Data..."):
+                lg, err = live_gauges(tuple(round(v, 1) for v in bbox))
+            notes.append(f"Live USGS gauges: {err}" if err else
+                         f"Live USGS gauges: {len(lg):,} stations in view with a current reading (United States only).")
+            if len(lg):
+                layers.append(pdk.Layer("ScatterplotLayer", id="live_gauges", data=lg, get_position="[lon, lat]",
+                                        get_fill_color=[79, 195, 247, 210], get_line_color=[10, 30, 50, 255],
+                                        stroked=True, line_width_min_pixels=1, get_radius=900, radius_min_pixels=3,
+                                        radius_max_pixels=9, pickable=True))
+    if L_GAUGE_EV in layers_on:
+        try:
+            ge = evidence_gauges(set(claims.claim_id))
+        except Exception as exc:  # noqa: BLE001
+            ge = pd.DataFrame()
+            notes.append(f"USGS evidence gauges: {type(exc).__name__}")
+        if len(ge):
+            layers.append(pdk.Layer("ScatterplotLayer", id="gauges", data=ge[["lon", "lat", "tip"]],
+                                    get_position="[lon, lat]", get_fill_color=ex.GAUGE_RGB,
+                                    get_line_color=[255, 255, 255, 255], stroked=True, line_width_min_pixels=1.5,
+                                    get_radius=1500, radius_min_pixels=5, radius_max_pixels=11, pickable=True))
+        notes.append(f"USGS evidence gauges: {len(ge):,} stations whose readings were used to check a claim shown.")
     data = claims.assign(color=[_rgb(HEX.get(o, "#607d8b"), 90 if sel_row is not None else 235)
                                 for o in claims.outcome])
     layers.append(pdk.Layer("ScatterplotLayer", id="claims", data=data[["claim_id", "lon", "lat", "color", "tip"]],
@@ -176,14 +336,12 @@ def _deck(claims, sel_row, res, radius, layers_on, d, view, basemap):
                             stroked=True, line_width_min_pixels=1, get_radius=7000, radius_min_pixels=5,
                             radius_max_pixels=16, pickable=True, auto_highlight=True,
                             highlight_color=[255, 255, 255, 120]))
-    lat, lon, zoom = VIEWS[view]
     if sel_row is not None and pd.notna(sel_row.lat):
-        lat, lon, zoom = float(sel_row.lat), float(sel_row.lon), ZOOM_FOR_RADIUS[radius]
         outcome = res["outcome"] if res else sel_row.outcome
         here = pd.DataFrame([{"lon": lon, "lat": lat, "tip": f"<b>Claimed place</b><br>{_e(sel_row.place, 80)}<br>"
                                                               f"dashed ring: {radius} km matching radius"}])
         layers.append(pdk.Layer("ScatterplotLayer", id="radius", data=here, get_position="[lon, lat]",
-                                get_radius=radius * 1000, filled=True, get_fill_color=_rgb(HEX[outcome], 28),
+                                get_radius=radius * 1000, filled=True, get_fill_color=_rgb(HEX[outcome], 14),
                                 stroked=True, get_line_color=_rgb(HEX[outcome], 230), line_width_min_pixels=2))
         obs = _observation_frame(res) if res else pd.DataFrame()
         if len(obs):
@@ -202,7 +360,7 @@ def _deck(claims, sel_row, res, radius, layers_on, d, view, basemap):
                                 get_fill_color=_rgb(HEX[outcome], 255), get_line_color=[255, 255, 255, 255],
                                 stroked=True, line_width_min_pixels=3, get_radius=600, radius_min_pixels=9,
                                 radius_max_pixels=14, pickable=True))
-    return pdk.Deck(layers=layers, map_provider="carto", map_style=BASEMAPS[basemap],
+    return pdk.Deck(layers=layers, map_provider="carto", map_style=style,
                     initial_view_state=pdk.ViewState(latitude=lat, longitude=lon, zoom=zoom, pitch=0),
                     tooltip=TOOLTIP)
 
@@ -295,8 +453,8 @@ def map_page(d=None):
     place = c3.text_input("Search place", key="vm_place", placeholder="e.g. California")
     basemap = c4.selectbox("Basemap", list(BASEMAPS), key="vm_base")
     f1, f2 = st.columns([3.4, 1.0])
-    layers_on = f1.pills("Extra layers", ["All fire detections", "Density heatmap"], selection_mode="multi",
-                         default=[], key="vm_layers")
+    layers_on = f1.pills("Data layers", DATA_LAYERS, selection_mode="multi", default=[L_STORED, L_GAUGE_EV],
+                         key="vm_layers")
     fly = f2.selectbox("Go to region", list(VIEWS), key="vm_view")
 
     view = located[located.category.isin(cat_sel or []) & located.outcome.isin(out_sel or [])]
@@ -311,6 +469,23 @@ def map_page(d=None):
     if cid is not None and (df.claim_id == cid).any():
         sel_row = df[df.claim_id == cid].iloc[0]
 
+    yesterday = datetime.now(timezone.utc).date() - timedelta(days=1)
+    try:
+        claim_day = date.fromisoformat(str(sel_row.event_date)[:10]) if sel_row is not None else None
+    except (TypeError, ValueError):
+        claim_day = None
+    g1, g2, g3 = st.columns([1.6, 0.9, 2.5])
+    imagery = g1.selectbox("NASA satellite image of the day", [None] + list(ss.IMAGERY), key="vm_img",
+                           format_func=lambda x: "Off" if x is None else x)
+    day = g2.date_input("Image date", value=min(claim_day or yesterday, yesterday), max_value=yesterday,
+                        min_value=date(2012, 1, 20), key=f"vm_day_{cid}",
+                        help="Defaults to the selected claim's event date, so the image shows what the satellite "
+                             "saw that day.")
+    overlays = g3.multiselect("NASA satellite overlays", list(ss.OVERLAYS), key="vm_ov",
+                              placeholder="Flood water, rainfall, smoke, fire temperature, NO2")
+    style = map_style(basemap, imagery, overlays or [], day)
+    notes = []
+
     left, right = st.columns([2.5, 1.0], gap="medium")
     rec = res = None
     radius = 25
@@ -321,16 +496,35 @@ def map_page(d=None):
             with st.spinner("Loading observations..."):
                 rec, res = _assessment(cid, radius)
     with left:
-        deck = _deck(view, sel_row, res, radius, layers_on or [], d, fly, basemap)
+        deck = _deck(view, sel_row, res, radius, layers_on or [], d, fly, style, notes)
         event = st.pydeck_chart(deck, height=660, on_select="rerun", selection_mode="single-object",
                                 key=f"vm_map_{st.session_state.get('vm_n', 0)}")
         legend = "".join(f"<span><i style='background:{HEX[o]}'></i>{_e(SHORT[o])}</span>" for o in present)
         legend += ("<span><i style='background:#ff523c'></i>Observation supporting the claim</span>"
-                   "<span><i style='background:#96a5b4'></i>Observation outside the matching window</span>")
+                   "<span><i style='background:#96a5b4'></i>Observation outside the matching window</span>"
+                   "<span><i style='background:#ffb74d'></i>Live fire</span>"
+                   "<span><i style='background:#29b6f6'></i>USGS gauge</span>")
         st.markdown(f"<div class='legend'>{legend}</div>", unsafe_allow_html=True)
         st.caption(f"{len(view):,} of {len(located):,} located claims shown. "
                    f"{len(df) - len(located):,} claims have no resolvable place and cannot be mapped. "
                    "Scroll to zoom, drag to pan, click a dot for its evidence.")
+        if imagery or overlays:
+            notes.append(f"NASA GIBS imagery for {day.isoformat()}: " + ", ".join(([imagery] if imagery else [])
+                                                                                  + list(overlays or [])) + ".")
+        keys = (f"NASA FIRMS key {'set' if firms.get_map_key() else 'missing'} · USGS key "
+                f"{'set' if os.environ.get('USGS_API_KEY') else 'not set (public rate limit)'} · NASA GIBS imagery "
+                "needs no key")
+        with st.expander("What is on this map and where it comes from", expanded=bool(notes)):
+            for n in notes:
+                st.markdown(f"- {n}")
+            st.markdown(
+                f"- **Claims:** posts collected earlier through the X API; no new posts are collected here.\n"
+                "- **When a claim is selected:** every stored observation with coordinates that it was compared "
+                "with: NASA FIRMS (VIIRS, MODIS), NWS storm reports, FloodNet sensors, USGS gauges. Weather "
+                "reanalysis (NASA POWER, ERA5) has no point location and appears in the evidence table only.\n"
+                "- Live layers show current conditions for context. Claims are only ever compared with "
+                "observations from their own dates.\n"
+                f"- Connections: {keys}. Key values are never displayed.")
     picked = (((event or {}).get("selection") or {}).get("objects") or {}).get("claims") or []
     picked_id = str(picked[0]["claim_id"]) if picked else None
     if picked_id and picked_id != st.session_state.get("vm_seen"):

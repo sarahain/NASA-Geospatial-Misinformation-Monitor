@@ -19,6 +19,8 @@ At the start of Weeks 9–10 the suite had one failing test (`test_fusion_page_s
 
 `dashboard/mapview.py`, served at `/`. Checked in headless Chrome: landing view (2,816 located claims drawn), a selected claim (zoom, radius ring, observations, evidence panel), satellite basemap, and radius 25 → 5 km changing the outcome from Supported to Insufficient evidence; 0 exceptions. Clicking a dot directly on the map canvas was not automated; selection was driven through the `?claim=<id>` link and session state.
 
+The map also carries, as switchable layers: FIRMS archive detections for the claims, live FIRMS detections (key), USGS gauges used as evidence, live USGS gauge readings (key), and NASA GIBS daily imagery and overlays (no key). Checked in headless Chrome with 0 exceptions: live fires over the United States (2,119 detections at the time), and a selected claim with the VIIRS image of its event date plus live gauges (108 stations). Not checked in a browser: the GIBS overlays (flood, rainfall, aerosol, GOES, TEMPO), claim density, and live fires at world scale.
+
 ## Full validation command
 
 `python run.py validate-all` ran healthcheck, demo pipeline, dataset audit, experiments and tests: **ALL STEPS PASSED**, exit 0 (log: `logs/validate_all.log`, not committed).

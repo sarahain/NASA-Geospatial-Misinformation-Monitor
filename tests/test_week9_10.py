@@ -245,3 +245,25 @@ def test_verification_map_radius_changes_outcome_for_a_supported_wildfire():
     _, narrow = mv._assessment("1972031346072559763", 5)
     assert rec is not None and wide["outcome"] == "SUPPORTED" and narrow["outcome"] == "INSUFFICIENT_EVIDENCE"
     assert len(mv._observation_frame(wide)) > 0
+
+
+def test_map_style_composes_gibs_layers_for_the_requested_day():
+    import base64, json
+    from datetime import date
+    import dashboard.mapview as mv
+    from dashboard import satellite_stack as ss
+    assert mv.map_style("Dark", None, [], date(2025, 9, 27)) == "dark"
+    img, ov = list(ss.IMAGERY)[0], list(ss.OVERLAYS)[0]
+    url = mv.map_style("Dark", img, [ov], date(2025, 9, 27))
+    style = json.loads(base64.b64decode(url.split(",", 1)[1]))
+    tiles = [src["tiles"][0] for src in style["sources"].values()]
+    assert sum("gibs.earthdata.nasa.gov" in t and "2025-09-27" in t for t in tiles) == 2
+    assert [l["id"] for l in style["layers"]][0] == "base" and style["layers"][-1]["id"] == "labels"
+
+
+def test_view_bbox_is_ordered_and_bounded():
+    import dashboard.mapview as mv
+    w, s, e, n = mv.view_bbox(39, -97, 3.4)
+    assert -180 <= w < e <= 180 and -85 <= s < n <= 85
+    w, s, e, n = mv.view_bbox(47.4, -120.3, 8.5)
+    assert e - w < mv.USGS_MAX_SPAN_DEG
