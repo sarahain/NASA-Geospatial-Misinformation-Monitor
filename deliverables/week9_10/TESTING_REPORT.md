@@ -13,6 +13,12 @@ New in Weeks 9–10: `tests/test_week9_10.py`, 22 tests covering the six outcome
 
 At the start of Weeks 9–10 the suite had one failing test (`test_fusion_page_shows_counts_from_the_output_file`) and hung on the Streamlit page tests; both were fixed.
 
+| 2026-12-14 ~14:10 UTC (after adding the verification map) | same | 394 | 391 | 0 | 3 | 50.2 s |
+
+## Verification map (landing page)
+
+`dashboard/mapview.py`, served at `/`. Checked in headless Chrome: landing view (2,816 located claims drawn), a selected claim (zoom, radius ring, observations, evidence panel), satellite basemap, and radius 25 → 5 km changing the outcome from Supported to Insufficient evidence; 0 exceptions. Clicking a dot directly on the map canvas was not automated; selection was driven through the `?claim=<id>` link and session state.
+
 ## Full validation command
 
 `python run.py validate-all` ran healthcheck, demo pipeline, dataset audit, experiments and tests: **ALL STEPS PASSED**, exit 0 (log: `logs/validate_all.log`, not committed).

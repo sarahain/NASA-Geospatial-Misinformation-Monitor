@@ -219,3 +219,29 @@ def test_dashboard_final_pages_exist():
     import dashboard.final as df
     for name in ("overview", "investigate", "results", "limitations"):
         assert callable(getattr(df, name))
+
+
+def test_verification_map_frame_uses_outcomes_and_real_coordinates():
+    import pytest
+    import dashboard.mapview as mv
+    from dashboard import data as dd
+    path = dd.PROCESSED / "fusion_verdicts.jsonl"
+    if not path.exists():
+        pytest.skip("local corpus (data/processed) is not present")
+    df = mv.claims_frame(str(path), dd._mtime(path))
+    assert len(df) > 3000 and set(df.outcome) <= set(mv.HEX)
+    located = df.dropna(subset=["lat", "lon"])
+    assert located.lat.between(-90, 90).all() and located.lon.between(-180, 180).all()
+    assert (df.outcome == "CONTRADICTED").sum() == 0
+
+
+def test_verification_map_radius_changes_outcome_for_a_supported_wildfire():
+    import pytest
+    import dashboard.mapview as mv
+    from dashboard import data as dd
+    if not (dd.PROCESSED / "claim_verification.jsonl").exists():
+        pytest.skip("local corpus (data/processed) is not present")
+    rec, wide = mv._assessment("1972031346072559763", 25)
+    _, narrow = mv._assessment("1972031346072559763", 5)
+    assert rec is not None and wide["outcome"] == "SUPPORTED" and narrow["outcome"] == "INSUFFICIENT_EVIDENCE"
+    assert len(mv._observation_frame(wide)) > 0

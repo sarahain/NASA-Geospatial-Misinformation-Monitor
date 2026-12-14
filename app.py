@@ -44,6 +44,15 @@ st.markdown("""
 summary = load_summary()
 stats = (f"{summary.get('annotated_posts', 0):,} posts · {summary.get('wildfire_posts_verified', 0):,} wildfire claims "
          f"checked · {summary.get('supported', 0):,} with satellite support") if summary else ""
+try:
+    from dashboard import final as _final  # noqa: E402
+    _rows = _final._fusion_rows()
+    if _rows and "outcome" in _rows[0]:
+        stats = (f"{summary.get('annotated_posts', 0):,} posts · {len(_rows):,} claims assessed · "
+                 f"{sum(r['outcome'] == 'SUPPORTED' for r in _rows):,} supported by observations · "
+                 "0 human-reviewed")
+except Exception:  # noqa: BLE001 - the header falls back to the Week 6 summary
+    pass
 st.markdown(f"<div class='site-header'><span class='title'>NASA Geospatial Misinformation Monitor "
             f"<span class='sub'>&nbsp; undergraduate research project</span></span>"
             f"<span class='sub'>{stats}</span></div>", unsafe_allow_html=True)
@@ -51,13 +60,15 @@ st.markdown(f"<div class='site-header'><span class='title'>NASA Geospatial Misin
 
 NAV = {
     "Final results": [
-        st.Page("views/overview_final.py", title="Research overview", url_path="research", default=True),
+        st.Page("views/map_final.py", title="Verification map", url_path="verification-map", default=True,
+                icon=":material/public:"),
+        st.Page("views/overview_final.py", title="Research overview", url_path="research"),
         st.Page("views/investigate.py", title="Claim investigation", url_path="investigate"),
         st.Page("views/results.py", title="Experimental results", url_path="results"),
         st.Page("views/limitations.py", title="Limitations and exports", url_path="limitations"),
     ],
     "Explore": [
-        st.Page("views/explorer.py", title="Evidence map", url_path="map-explorer", icon=":material/public:"),
+        st.Page("views/explorer.py", title="Evidence map (Week 6)", url_path="map-explorer"),
         st.Page("views/satellites.py", title="Satellite layers", url_path="satellites", icon=":material/satellite_alt:"),
         st.Page("views/pipeline.py", title="Pipeline", url_path="pipeline", icon=":material/account_tree:"),
     ],
